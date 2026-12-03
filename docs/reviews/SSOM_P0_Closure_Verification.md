@@ -2,13 +2,13 @@
 
 ## Review scope
 
-This is the post-remediation P0 gate rerun for the private repository `LastMile-Inc/Singularity-Semantic-Object-Model-SSOM` after completion of Prompt 6.6 and Prompt 6.7.
+This is the post-remediation P0 gate rerun for the private repository `LastMile-Inc/Standardized-Semantic-Object-Model-SSOM` after completion of Prompt 6.6 and Prompt 6.7.
 
 This audit is non-normative. It does not introduce normative schema, RFC, example, or implementation changes.
 
 Repository reviewed:
 
-- `LastMile-Inc/Singularity-Semantic-Object-Model-SSOM`
+- `LastMile-Inc/Standardized-Semantic-Object-Model-SSOM`
 
 Audit artifact location:
 

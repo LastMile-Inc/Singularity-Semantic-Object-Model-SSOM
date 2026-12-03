@@ -1,7 +1,7 @@
 # SSOM v1.0 Release Acceptance Audit
 
 - Date: 2026-06-30
-- Repository: `LastMile-Inc/Singularity-Semantic-Object-Model-SSOM`
+- Repository: `LastMile-Inc/Standardized-Semantic-Object-Model-SSOM`
 - Branch audited: `feature/ssom-equipment-device-roles`
 - Audit basis: repository state after Workstreams 1 through 4 of the v1.0 promotion program
 
