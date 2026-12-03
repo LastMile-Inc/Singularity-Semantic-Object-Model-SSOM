@@ -6,6 +6,7 @@ Nothing under this heading is part of a release. SSOM Core v1.0.0 is unchanged.
 
 ### Added: RFC-0003 Draft, Telemetry Coverage And Extensions (Not Part Of The Standard; Open For Comment)
 
+- Proposed, as a draft section that is not in force, an amendment to `docs/last-mile-platform-operations-and-ssom-master-profile-v1.0.md` that would admit an origin-free release (RFC-0003 P6, at base level, with the reserve options available and not applied by default) as a cross-tenant learning input. The profile's rules, schema, and fixtures are unchanged.
 - Added `RFC-0003-SSOM-Telemetry-Coverage-and-Extensions.md`, a draft with sixteen proposals: ten additions to the core model (C1 to C10) and six profiles (P1 to P6).
 - Added draft schemas and a draft quantity kind and unit registry under `schemas/draft/rfc-0003/`. A draft schema that changes a published schema has the same file name and `$id` and replaces it only inside the draft harness.
 - Added draft fixtures, a draft harness, a draft checklist, coverage examples, and measurement scripts under `conformance/draft/rfc-0003/`.
