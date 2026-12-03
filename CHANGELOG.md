@@ -1,5 +1,22 @@
 # Changelog
 
+## Unreleased / draft
+
+Nothing under this heading is part of a release. SSOM Core v1.0.0 is unchanged.
+
+### Added: RFC-0003 Draft, Telemetry Coverage And Extensions (Not Part Of The Standard; Open For Comment)
+
+- Added `RFC-0003-SSOM-Telemetry-Coverage-and-Extensions.md`, a draft with sixteen proposals: ten additions to the core model (C1 to C10) and six profiles (P1 to P6).
+- Added draft schemas and a draft quantity kind and unit registry under `schemas/draft/rfc-0003/`. A draft schema that changes a published schema has the same file name and `$id` and replaces it only inside the draft harness.
+- Added draft fixtures, a draft harness, a draft checklist, coverage examples, and measurement scripts under `conformance/draft/rfc-0003/`.
+- Added a draft standards crosswalk, `docs/standards-crosswalk-matrix-rfc-0003-draft.json`, in which every source and every mapping states its basis.
+- Added the review `docs/reviews/SSOM_RFC_0003_Telemetry_Coverage_And_Standards_Alignment_Review.md`.
+- Added the scripts `npm run validate:draft` and `npm run examples:rfc-0003`.
+
+### Unchanged
+
+- The published schemas, registry, fixtures, checklists, and `conformance/validate-schemas.mjs` are byte-for-byte unchanged. `npm run validate` gives the same 102 results.
+
 ## v1.0.0 - 2026-06-30
 
 ### Changed: Final Release Gate And Promotion Decision
