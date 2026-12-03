@@ -2,6 +2,8 @@
 
 This document is the release-discovery index for SSOM Core `v1.0.0` and its bounded adjacent release surfaces. It complements the final release acceptance audit and identifies the artifacts that must remain coherent, discoverable, and validation-backed after promotion.
 
+The current release is SSOM Core `v1.0.1`, a patch release of `v1.0.0` that corrects the schema identifier base and changes no meaning. This index applies to it unchanged. Each schema listed below is identified by `https://openssom.org/schema/<file>.json`.
+
 ## Core normative specification
 
 - `RFC-0001-SSOM.md`
@@ -130,6 +132,8 @@ This document is the release-discovery index for SSOM Core `v1.0.0` and its boun
 
 ## Release-readiness surfaces
 
+- `docs/migration-v1.0.1.md`
+- `docs/releases/SSOM_v1_0_1_Release_Notes.md`
 - `docs/migration-v1.0.md`
 - `docs/candidate-specification-package-v0.9.md`
 - `docs/release-readiness-assessment-v0.9.md`

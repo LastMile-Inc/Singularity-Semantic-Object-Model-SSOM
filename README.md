@@ -135,10 +135,13 @@ The placeholder XSD files under `schemas/` are deprecated, non-normative compati
 
 ## Current release version
 
+- SSOM Core v1.0.1: the current release. It is a patch release of SSOM Core v1.0.0 that corrects the schema identifier base and changes no meaning: a record valid under v1.0.0 is valid under v1.0.1
 - SSOM Core v1.0.0: stable release of the audited portable semantic core, conformance surface, and bounded profile family
 - RFC-0001: Draft / Experimental foundation
-- RFC-0002: Accepted / Standards Track for v1.0.0
+- RFC-0002: Accepted / Standards Track for v1.0.0, and unchanged as the specification of v1.0.1
 - RFC-0003: Draft, not part of the standard, open for comment
+
+Each published schema is identified by `https://openssom.org/schema/<file>.json`. [.github/workflows/pages.yml](.github/workflows/pages.yml) builds the site that serves each schema at that address, and the build fails if an identifier and an address differ. The earlier base, `https://ssom.dev/schema/`, was a placeholder address that the project never registered and does not control; see the [v1.0.1 release notes](docs/releases/SSOM_v1_0_1_Release_Notes.md).
 
 ## Read next
 
@@ -149,6 +152,8 @@ The placeholder XSD files under `schemas/` are deprecated, non-normative compati
 - Candidate specification package: [docs/candidate-specification-package-v0.9.md](docs/candidate-specification-package-v0.9.md)
 - Release readiness assessment: [docs/release-readiness-assessment-v0.9.md](docs/release-readiness-assessment-v0.9.md)
 - Final v1.0 release acceptance audit: [docs/reviews/SSOM_v1_0_Release_Acceptance_Audit.md](docs/reviews/SSOM_v1_0_Release_Acceptance_Audit.md)
+- v1.0.1 release notes: [docs/releases/SSOM_v1_0_1_Release_Notes.md](docs/releases/SSOM_v1_0_1_Release_Notes.md)
+- v1.0.1 migration note: [docs/migration-v1.0.1.md](docs/migration-v1.0.1.md)
 - v1.0 migration guide: [docs/migration-v1.0.md](docs/migration-v1.0.md)
 - v1.0 release execution guide: [docs/releases/SSOM_v1_0_Release_Execution_Guide.md](docs/releases/SSOM_v1_0_Release_Execution_Guide.md)
 - v1.0 pull-request summary: [docs/releases/SSOM_v1_0_GitHub_Pull_Request_Summary.md](docs/releases/SSOM_v1_0_GitHub_Pull_Request_Summary.md)
@@ -197,7 +202,7 @@ The placeholder XSD files under `schemas/` are deprecated, non-normative compati
 
 ## Drafts open for comment
 
-- [RFC-0003-SSOM-Telemetry-Coverage-and-Extensions.md](RFC-0003-SSOM-Telemetry-Coverage-and-Extensions.md) is a draft. It is not part of the standard and changes nothing in SSOM Core v1.0.0.
+- [RFC-0003-SSOM-Telemetry-Coverage-and-Extensions.md](RFC-0003-SSOM-Telemetry-Coverage-and-Extensions.md) is a draft. It is not part of the standard and changes nothing in SSOM Core v1.0.1.
 - Review and evidence: [docs/reviews/SSOM_RFC_0003_Telemetry_Coverage_And_Standards_Alignment_Review.md](docs/reviews/SSOM_RFC_0003_Telemetry_Coverage_And_Standards_Alignment_Review.md)
 - Draft schemas: [schemas/draft/rfc-0003/](schemas/draft/rfc-0003/README.md). Draft fixtures, harness, and examples: [conformance/draft/rfc-0003/](conformance/draft/rfc-0003/README.md)
 - Design decisions and their rationale: [docs/design-decision-register.md](docs/design-decision-register.md). It states what SSOM is intended to be, indexes the released ADRs, records the decisions behind the draft, which can change through comment, and lists what the design asks of an implementation for integrity, safety, security and performance.

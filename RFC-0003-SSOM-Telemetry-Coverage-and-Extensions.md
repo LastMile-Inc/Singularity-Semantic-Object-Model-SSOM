@@ -17,6 +17,8 @@ The evidence and the method are in `docs/reviews/SSOM_RFC_0003_Telemetry_Coverag
 
 Nothing in this RFC changes the v1.0.0 release surface. The published schemas, registry, fixtures, checklists and validation harness are byte-for-byte unchanged, and `conformance/validate-schemas.mjs` gives the same 102 results as before.
 
+Note, 2026-12-03: the current release is SSOM Core v1.0.1, a patch release of v1.0.0 that corrects the base address of the schema identifiers and changes no meaning. Where this RFC says v1.0.0 or v1.0, the statement holds for v1.0.1. That release, and not this RFC, changed the `$id` line of each published schema; nothing else in the published schemas, registry, fixtures, checklists or validation harness has changed since v1.0.0. The draft schemas carry the same base, so the rule in the paragraph after the table still holds.
+
 The draft material sits beside the published material, in clearly named draft locations:
 
 | Material | Location |

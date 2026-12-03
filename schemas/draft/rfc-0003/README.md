@@ -2,7 +2,7 @@
 
 Status: DRAFT. Not part of the standard. Open for comment.
 
-This directory holds the schemas and the registry proposed by `RFC-0003-SSOM-Telemetry-Coverage-and-Extensions.md`. Nothing here is part of SSOM v1.0.0. The published schemas in `schemas/jsonschema/` and the published registry in `schemas/registry/` are unchanged.
+This directory holds the schemas and the registry proposed by `RFC-0003-SSOM-Telemetry-Coverage-and-Extensions.md`. Nothing here is part of SSOM v1.0.0 or of its patch release v1.0.1. This directory changes nothing in the published schemas in `schemas/jsonschema/` or in the published registry in `schemas/registry/`.
 
 ## The overlay rule
 
@@ -31,6 +31,15 @@ The files in `jsonschema/` are of two kinds.
 To use the draft schemas, load every file in `schemas/jsonschema/` and then let each file in this directory replace the published file of the same name. Do not load a changed copy beside the published file it replaces: the two share one `$id`.
 
 `conformance/draft/rfc-0003/validate-draft.mjs` does exactly this. It then runs every v1.0.0 check again under the overlay, and adds the draft checks. The published harness, `conformance/validate-schemas.mjs`, never reads this directory.
+
+## Identifiers and the served site
+
+The `$id` of a draft schema is the address the schema would have if it were published, `https://openssom.org/schema/<file>.json`. The site that serves the published schemas serves the draft files only under `/draft/rfc-0003/schema/`, so that a draft is never served at a published address.
+
+- For a changed copy, the `$id` address serves the published schema of the same name.
+- For a new schema, the `$id` address serves nothing until the schema is released.
+
+A draft schema is therefore not to be fetched alone by its `$id`. Its references would resolve to the published files, which lack the draft definitions. Load the draft schemas as a set, by the overlay rule above.
 
 ## What the changed copies change
 

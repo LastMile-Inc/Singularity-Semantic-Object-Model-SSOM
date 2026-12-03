@@ -2,7 +2,7 @@
 
 Status: DRAFT. Not part of the standard. Open for comment.
 
-This directory holds the fixtures, the validation harness, the worked examples, and the measurement scripts that go with `RFC-0003-SSOM-Telemetry-Coverage-and-Extensions.md`. Nothing here is part of SSOM v1.0.0. The published harness (`conformance/validate-schemas.mjs`), the published fixtures (`conformance/fixtures/`), and `conformance/checklist-v1.0.md` are unchanged and do not read this directory.
+This directory holds the fixtures, the validation harness, the worked examples, and the measurement scripts that go with `RFC-0003-SSOM-Telemetry-Coverage-and-Extensions.md`. Nothing here is part of SSOM v1.0.0 or of its patch release v1.0.1. The published harness (`conformance/validate-schemas.mjs`), the published fixtures (`conformance/fixtures/`), and `conformance/checklist-v1.0.md` are unchanged and do not read this directory.
 
 The review that explains the figures is `docs/reviews/SSOM_RFC_0003_Telemetry_Coverage_And_Standards_Alignment_Review.md`.
 
