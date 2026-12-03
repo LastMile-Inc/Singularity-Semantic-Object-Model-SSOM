@@ -6,7 +6,9 @@
 //   - a published schema's `$id` is not exactly the address the schema is served at;
 //   - a draft schema's `$id` breaks the overlay rule of schemas/draft/rfc-0003/README.md;
 //   - a `$ref` in a served schema does not resolve to a served schema and an existing location in it;
-//   - a draft file would be served under /schema/.
+//   - a draft file would be served under /schema/;
+//   - CONTRIBUTING.md does not state the comment period in its one line, or README.md states a
+//     different closing date.
 //
 // No dependencies. Schema and registry files are copied byte for byte.
 
@@ -36,6 +38,36 @@ const draft = {
 
 const failures = [];
 const fail = (message) => failures.push(message);
+
+// The comment period is stated in one line of CONTRIBUTING.md. The landing page takes its dates
+// from that line, and README.md, which repeats the closing date, must agree with it.
+const months = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"];
+function parseDay(text) {
+  const match = /^(\d{1,2}) ([A-Z][a-z]+) (\d{4})$/.exec(text);
+  if (!match || !months.includes(match[2])) return null;
+  const date = new Date(Date.UTC(Number(match[3]), months.indexOf(match[2]), Number(match[1])));
+  return date.getUTCDate() === Number(match[1]) ? date : null;
+}
+const commentPeriod = { start: "", end: "", days: 0 };
+{
+  const contributing = fs.readFileSync(path.join(repoRoot, "CONTRIBUTING.md"), "utf8");
+  const lines = contributing.split("\n").filter((line) => line.startsWith("**Comment period:**"));
+  const match = lines.length === 1 ? /^\*\*Comment period:\*\* (.+) to (.+)\.$/.exec(lines[0]) : null;
+  const start = match && parseDay(match[1]);
+  const end = match && parseDay(match[2]);
+  if (!start || !end || end <= start) {
+    fail('CONTRIBUTING.md: expected exactly one line of the form "**Comment period:** 3 December 2026 to 3 March 2027." with the end after the start.');
+  } else {
+    commentPeriod.start = match[1];
+    commentPeriod.end = match[2];
+    commentPeriod.days = Math.round((end - start) / 86400000);
+    const readme = fs.readFileSync(path.join(repoRoot, "README.md"), "utf8");
+    const stated = [...readme.matchAll(/Comments are open until ([^.*]+)\./g)].map((found) => found[1]);
+    if (stated.length !== 1 || stated[0] !== commentPeriod.end) {
+      fail(`README.md: expected exactly one "Comments are open until ${commentPeriod.end}." to agree with the comment period in CONTRIBUTING.md; found ${JSON.stringify(stated)}.`);
+    }
+  }
+}
 
 function jsonFiles(directory) {
   return fs
@@ -200,8 +232,20 @@ function fileList(names, titles) {
   return `<ul>\n${items.join("\n")}\n</ul>`;
 }
 
-for (const name of ["index.html", "404.html", "CNAME"]) copy(`site/static/${name}`, name);
+{
+  const template = fs.readFileSync(path.join(repoRoot, "site/static/index.html"), "utf8");
+  const landing = template
+    .replaceAll("{{comment_period_start}}", escapeHtml(commentPeriod.start))
+    .replaceAll("{{comment_period_end}}", escapeHtml(commentPeriod.end));
+  if (landing === template || landing.includes("{{")) {
+    console.error("SSOM site build failed:\n- site/static/index.html: the comment period placeholders are missing, or an unknown placeholder is left.");
+    process.exit(1);
+  }
+  write("index.html", landing);
+}
+for (const name of ["404.html", "CNAME"]) copy(`site/static/${name}`, name);
 copy("LICENSE", "LICENSE.txt");
+copy("NOTICE", "NOTICE.txt");
 
 const publishedTitles = new Map();
 for (const name of publishedNames) {
@@ -275,4 +319,5 @@ console.log(`- ${publishedNames.length} published schemas, each with an "$id" eq
 console.log(`- ${publishedRefCount} references in the published schemas resolve to a served published schema and an existing location in it`);
 console.log(`- ${draftNames.length} draft schemas served only under /${draft.schemas.to}/, each with the "$id" the overlay rule requires`);
 console.log(`- ${draftRefCount} references in the draft schemas resolve within the overlay of the published and the draft schemas`);
+console.log(`- comment period ${commentPeriod.start} to ${commentPeriod.end} (${commentPeriod.days} days), read from CONTRIBUTING.md; README.md states the same closing date`);
 console.log(`- ${written.length} files written to ${path.relative(repoRoot, outDir) || "."}/`);

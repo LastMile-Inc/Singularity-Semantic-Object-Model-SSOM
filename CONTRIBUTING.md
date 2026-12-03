@@ -4,6 +4,7 @@ SSOM is open for public review. This page says how to comment, what a useful com
 
 ## Comment period
 
+<!-- The site build reads the next line and fills the landing page from it. If the dates change, change them here and in the one sentence of README.md that repeats the closing date. The build fails if the two differ. -->
 **Comment period:** 3 December 2026 to 3 March 2027.
 
 The period covers the released core (SSOM Core v1.0.1, specified by RFC-0002) and the draft RFC-0003. It is 90 days. Comments made after it are still read; the period fixes what is considered before the stability commitments for the released core are confirmed.
