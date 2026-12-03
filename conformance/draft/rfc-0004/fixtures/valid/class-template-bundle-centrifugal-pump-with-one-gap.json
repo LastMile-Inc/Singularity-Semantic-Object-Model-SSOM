@@ -1,0 +1,248 @@
+{
+  "asset_classes": [
+    {
+      "class_id": "urn:ssom:asset-class:example-centrifugal-pump",
+      "display_name": "Centrifugal pump (example class)",
+      "class_scheme": "example-class-scheme",
+      "class_code": "centrifugal_pump",
+      "ssom_version": "1.1.0-draft",
+      "provenance": {
+        "source_platform": "shared_vocabulary",
+        "source_authority_id": "urn:ssom:authority:example-shared-vocabulary",
+        "source_reference": "asset-class/centrifugal_pump",
+        "lineage_id": "lineage:asset-class/centrifugal_pump",
+        "ingest_time": "2026-12-01T00:00:00Z",
+        "processing_time": "2026-12-01T00:00:00Z"
+      }
+    },
+    {
+      "class_id": "urn:ssom:asset-class:example-induction-motor",
+      "display_name": "Induction motor (example class)",
+      "class_scheme": "example-class-scheme",
+      "class_code": "induction_motor",
+      "ssom_version": "1.1.0-draft",
+      "provenance": {
+        "source_platform": "shared_vocabulary",
+        "source_authority_id": "urn:ssom:authority:example-shared-vocabulary",
+        "source_reference": "asset-class/induction_motor",
+        "lineage_id": "lineage:asset-class/induction_motor",
+        "ingest_time": "2026-12-01T00:00:00Z",
+        "processing_time": "2026-12-01T00:00:00Z"
+      }
+    }
+  ],
+  "class_template": {
+    "template_id": "urn:ssom:class-template:example-centrifugal-pump",
+    "ssom_version": "1.1.0-draft",
+    "asset_class_ref": "urn:ssom:asset-class:example-centrifugal-pump",
+    "template_version": "0.1.0",
+    "template_status": "proposed",
+    "expected_signals": [
+      {
+        "metric": "discharge_pressure",
+        "expectation": "expected",
+        "value_kind": "instantaneous",
+        "signal_role": "measured",
+        "quantity_kind": "pressure",
+        "unit": {
+          "unit_code": "KPA",
+          "vocabulary_id": "ssom-core-quantity-kind-unit-vocabulary"
+        }
+      },
+      {
+        "metric": "suction_pressure",
+        "expectation": "expected",
+        "value_kind": "instantaneous",
+        "signal_role": "measured",
+        "quantity_kind": "pressure",
+        "unit": {
+          "unit_code": "KPA",
+          "vocabulary_id": "ssom-core-quantity-kind-unit-vocabulary"
+        }
+      },
+      {
+        "metric": "flow_rate",
+        "expectation": "optional",
+        "value_kind": "instantaneous",
+        "signal_role": "measured",
+        "quantity_kind": "volumetric_flow_rate",
+        "unit": {
+          "unit_code": "M3_PER_H",
+          "vocabulary_id": "ssom-core-quantity-kind-unit-vocabulary"
+        }
+      },
+      {
+        "metric": "bearing_vibration_velocity",
+        "expectation": "optional",
+        "value_kind": "instantaneous",
+        "signal_role": "measured",
+        "quantity_kind": "vibration_velocity",
+        "unit": {
+          "unit_code": "MM_PER_S",
+          "vocabulary_id": "ssom-core-quantity-kind-unit-vocabulary"
+        }
+      },
+      {
+        "metric": "run_state",
+        "expectation": "expected",
+        "value_kind": "state"
+      }
+    ],
+    "expected_relationships": [
+      {
+        "relationship_type": "is_driven_by",
+        "template_class_end": "from",
+        "other_class_ref": "urn:ssom:asset-class:example-induction-motor",
+        "expectation": "expected"
+      }
+    ],
+    "provenance": {
+      "source_platform": "shared_vocabulary",
+      "source_authority_id": "urn:ssom:authority:example-shared-vocabulary",
+      "source_reference": "class-template/example-centrifugal-pump/0.1.0",
+      "lineage_id": "lineage:class-template/example-centrifugal-pump/0.1.0",
+      "ingest_time": "2026-12-01T00:00:00Z",
+      "processing_time": "2026-12-01T00:00:00Z"
+    }
+  },
+  "assets": [
+    {
+      "asset_id": "urn:ssom:asset:pump-p101",
+      "asset_type": "centrifugal_pump",
+      "display_name": "P-101",
+      "lifecycle_state": "in_service",
+      "ssom_version": "1.1.0-draft",
+      "asset_class_ref": "urn:ssom:asset-class:example-centrifugal-pump",
+      "identity": {
+        "source_references": [
+          {
+            "source_platform": "example_asset_register",
+            "source_reference": "P-101"
+          }
+        ],
+        "confidence": 1
+      }
+    },
+    {
+      "asset_id": "urn:ssom:asset:motor-m101",
+      "asset_type": "induction_motor",
+      "display_name": "M-101",
+      "lifecycle_state": "in_service",
+      "ssom_version": "1.1.0-draft",
+      "asset_class_ref": "urn:ssom:asset-class:example-induction-motor",
+      "identity": {
+        "source_references": [
+          {
+            "source_platform": "example_asset_register",
+            "source_reference": "M-101"
+          }
+        ],
+        "confidence": 1
+      }
+    }
+  ],
+  "signals": [
+    {
+      "signal_id": "urn:ssom:signal:pump-p101-discharge-pressure",
+      "ssom_version": "1.1.0-draft",
+      "subject_ref": "urn:ssom:asset:pump-p101",
+      "metric": "discharge_pressure",
+      "signal_context": {
+        "measurement_target_ref": "urn:ssom:asset:pump-p101",
+        "value_kind": "instantaneous",
+        "engineering_unit": {
+          "unit_code": "PSI",
+          "vocabulary_id": "ssom-core-quantity-kind-unit-vocabulary"
+        }
+      },
+      "provenance": {
+        "source_platform": "example_maintenance_system",
+        "source_authority_id": "urn:ssom:authority:example-plant",
+        "source_reference": "historian/pump-p101-discharge-pressure",
+        "lineage_id": "lineage:historian/pump-p101-discharge-pressure",
+        "ingest_time": "2026-10-09T14:05:00Z",
+        "processing_time": "2026-10-09T14:05:01Z"
+      },
+      "quantity_kind": "pressure"
+    },
+    {
+      "signal_id": "urn:ssom:signal:pump-p101-run-state",
+      "ssom_version": "1.1.0-draft",
+      "subject_ref": "urn:ssom:asset:pump-p101",
+      "metric": "run_state",
+      "signal_context": {
+        "measurement_target_ref": "urn:ssom:asset:pump-p101",
+        "value_kind": "state",
+        "state_set": [
+          {
+            "state": "running",
+            "source_value": 1
+          },
+          {
+            "state": "stopped",
+            "source_value": 0
+          }
+        ]
+      },
+      "provenance": {
+        "source_platform": "example_maintenance_system",
+        "source_authority_id": "urn:ssom:authority:example-plant",
+        "source_reference": "historian/pump-p101-run-state",
+        "lineage_id": "lineage:historian/pump-p101-run-state",
+        "ingest_time": "2026-10-09T14:05:00Z",
+        "processing_time": "2026-10-09T14:05:01Z"
+      }
+    },
+    {
+      "signal_id": "urn:ssom:signal:pump-p101-seal-flush-flow",
+      "ssom_version": "1.1.0-draft",
+      "subject_ref": "urn:ssom:asset:pump-p101",
+      "metric": "seal_flush_flow",
+      "signal_context": {
+        "measurement_target_ref": "urn:ssom:asset:pump-p101",
+        "value_kind": "instantaneous",
+        "engineering_unit": {
+          "unit_code": "L_PER_MIN",
+          "vocabulary_id": "ssom-core-quantity-kind-unit-vocabulary"
+        }
+      },
+      "provenance": {
+        "source_platform": "example_maintenance_system",
+        "source_authority_id": "urn:ssom:authority:example-plant",
+        "source_reference": "historian/pump-p101-seal-flush-flow",
+        "lineage_id": "lineage:historian/pump-p101-seal-flush-flow",
+        "ingest_time": "2026-10-09T14:05:00Z",
+        "processing_time": "2026-10-09T14:05:01Z"
+      },
+      "quantity_kind": "volumetric_flow_rate"
+    }
+  ],
+  "relationships": [
+    {
+      "relationship_id": "urn:ssom:relationship:pump-p101-is-driven-by-motor-m101",
+      "relationship_type": "is_driven_by",
+      "from_ref": "urn:ssom:asset:pump-p101",
+      "to_ref": "urn:ssom:asset:motor-m101",
+      "confidence": 1,
+      "provenance": {
+        "source_platform": "example_maintenance_system",
+        "source_authority_id": "urn:ssom:authority:example-plant",
+        "source_reference": "asset-register/pump-p101/is_driven_by",
+        "lineage_id": "lineage:asset-register/pump-p101/is_driven_by",
+        "ingest_time": "2026-10-09T14:05:00Z",
+        "processing_time": "2026-10-09T14:05:01Z"
+      }
+    }
+  ],
+  "expected_report": {
+    "subject_ref": "urn:ssom:asset:pump-p101",
+    "template_ref": "urn:ssom:class-template:example-centrifugal-pump",
+    "expected_signals_absent": [
+      "suction_pressure"
+    ],
+    "signals_outside_the_template": [
+      "seal_flush_flow"
+    ],
+    "expected_relationships_absent": []
+  }
+}
