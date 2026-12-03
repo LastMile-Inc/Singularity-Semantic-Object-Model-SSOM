@@ -1,0 +1,261 @@
+{
+  "relationships": [
+    {
+      "relationship_id": "urn:ssom:relationship:motor-m101-drives-pump-p101",
+      "relationship_type": "drives",
+      "from_ref": "urn:ssom:asset:motor-m101",
+      "to_ref": "urn:ssom:asset:pump-p101",
+      "confidence": 1,
+      "provenance": {
+        "source_platform": "example_maintenance_system",
+        "source_authority_id": "urn:ssom:authority:example-plant",
+        "source_reference": "asset-register/motor-m101/drives",
+        "lineage_id": "lineage:asset-register/motor-m101/drives",
+        "ingest_time": "2026-10-09T14:05:00Z",
+        "processing_time": "2026-10-09T14:05:01Z"
+      }
+    }
+  ],
+  "signals": [
+    {
+      "signal_id": "urn:ssom:signal:motor-m101-de-bearing-vibration",
+      "ssom_version": "1.1.0-draft",
+      "subject_ref": "urn:ssom:asset:motor-m101",
+      "metric": "bearing_vibration_velocity",
+      "quantity_kind": "vibration_velocity",
+      "signal_context": {
+        "measurement_target_ref": "urn:ssom:asset:motor-m101",
+        "value_kind": "instantaneous",
+        "engineering_unit": {
+          "unit_code": "MM_PER_S",
+          "vocabulary_id": "ssom-core-quantity-kind-unit-vocabulary"
+        }
+      },
+      "provenance": {
+        "source_platform": "example_maintenance_system",
+        "source_authority_id": "urn:ssom:authority:example-plant",
+        "source_reference": "historian/M101.DE.VIB",
+        "lineage_id": "lineage:historian/M101.DE.VIB",
+        "ingest_time": "2026-10-09T14:05:00Z",
+        "processing_time": "2026-10-09T14:05:01Z"
+      }
+    }
+  ],
+  "alarms": [
+    {
+      "alarm_id": "urn:ssom:alarm:m101-vibration-high-2026-10-05",
+      "semantic_truth_state": "alarm",
+      "ssom_version": "1.1.0-draft",
+      "subject_ref": "urn:ssom:asset:motor-m101",
+      "alarm_type": "bearing_vibration_high",
+      "alarm_state": "cleared",
+      "raised_at": "2026-10-05T11:42:00Z",
+      "cleared_at": "2026-10-08T16:30:00Z",
+      "derivation_type": "observation_threshold_breach",
+      "threshold": {
+        "threshold_type": "high",
+        "threshold_value": 7.1,
+        "unit": {
+          "unit_code": "MM_PER_S",
+          "vocabulary_id": "ssom-core-quantity-kind-unit-vocabulary"
+        }
+      },
+      "provenance": {
+        "source_platform": "example_maintenance_system",
+        "source_authority_id": "urn:ssom:authority:example-plant",
+        "source_reference": "alarm-journal/88213",
+        "lineage_id": "lineage:alarm-journal/88213",
+        "ingest_time": "2026-10-09T14:05:00Z",
+        "processing_time": "2026-10-09T14:05:01Z"
+      },
+      "temporal_integrity": {
+        "event_time": "2026-10-05T11:42:00Z",
+        "receive_time": "2026-10-05T11:42:00Z",
+        "processing_time": "2026-10-05T11:42:00Z",
+        "delivery_classification": "live"
+      }
+    },
+    {
+      "alarm_id": "urn:ssom:alarm:p101-discharge-pressure-low-2026-10-06",
+      "semantic_truth_state": "alarm",
+      "ssom_version": "1.1.0-draft",
+      "subject_ref": "urn:ssom:asset:pump-p101",
+      "alarm_type": "discharge_pressure_low",
+      "alarm_state": "cleared",
+      "raised_at": "2026-10-06T02:15:00Z",
+      "cleared_at": "2026-10-06T02:40:00Z",
+      "derivation_type": "observation_threshold_breach",
+      "threshold": {
+        "threshold_type": "low",
+        "threshold_value": 250,
+        "unit": {
+          "unit_code": "KPA",
+          "vocabulary_id": "ssom-core-quantity-kind-unit-vocabulary"
+        }
+      },
+      "provenance": {
+        "source_platform": "example_maintenance_system",
+        "source_authority_id": "urn:ssom:authority:example-plant",
+        "source_reference": "alarm-journal/88240",
+        "lineage_id": "lineage:alarm-journal/88240",
+        "ingest_time": "2026-10-09T14:05:00Z",
+        "processing_time": "2026-10-09T14:05:01Z"
+      },
+      "temporal_integrity": {
+        "event_time": "2026-10-06T02:15:00Z",
+        "receive_time": "2026-10-06T02:15:00Z",
+        "processing_time": "2026-10-06T02:15:00Z",
+        "delivery_classification": "live"
+      }
+    }
+  ],
+  "failure_events": [
+    {
+      "failure_event_id": "urn:ssom:failure-event:m101-bearing-2026-10-05",
+      "ssom_version": "1.1.0-draft",
+      "subject_ref": "urn:ssom:asset:motor-m101",
+      "failure_mode_ref": {
+        "scheme": "example-failure-vocabulary",
+        "code": "abnormal_vibration"
+      },
+      "event_status": "resolved",
+      "occurred_at": "2026-10-05T11:42:00Z",
+      "evidence_refs": [
+        "urn:ssom:alarm:m101-vibration-high-2026-10-05"
+      ],
+      "provenance": {
+        "source_platform": "example_maintenance_system",
+        "source_authority_id": "urn:ssom:authority:example-plant",
+        "source_reference": "notification/40071",
+        "lineage_id": "lineage:notification/40071",
+        "ingest_time": "2026-10-09T14:05:00Z",
+        "processing_time": "2026-10-09T14:05:01Z"
+      },
+      "temporal_integrity": {
+        "event_time": "2026-10-05T11:42:00Z",
+        "receive_time": "2026-10-05T11:42:00Z",
+        "processing_time": "2026-10-05T11:42:00Z",
+        "delivery_classification": "live"
+      }
+    }
+  ],
+  "actions": [
+    {
+      "action_id": "urn:ssom:action:m101-bearing-replacement-2026-10-08",
+      "semantic_truth_state": "action",
+      "ssom_version": "1.1.0-draft",
+      "action_type": "bearing_replacement",
+      "target_ref": "urn:ssom:asset:motor-m101",
+      "action_status": "completed",
+      "basis_refs": [
+        "urn:ssom:failure-event:m101-bearing-2026-10-05"
+      ],
+      "executed_at": "2026-10-08T16:30:00Z",
+      "provenance": {
+        "source_platform": "example_maintenance_system",
+        "source_authority_id": "urn:ssom:authority:example-plant",
+        "source_reference": "work-order/771203",
+        "lineage_id": "lineage:work-order/771203",
+        "ingest_time": "2026-10-09T14:05:00Z",
+        "processing_time": "2026-10-09T14:05:01Z"
+      },
+      "temporal_integrity": {
+        "event_time": "2026-10-08T16:30:00Z",
+        "receive_time": "2026-10-08T16:30:00Z",
+        "processing_time": "2026-10-08T16:30:00Z",
+        "delivery_classification": "live"
+      }
+    }
+  ],
+  "outcomes": [
+    {
+      "outcome_id": "urn:ssom:outcome:m101-vibration-reduced-2026-10-09",
+      "semantic_truth_state": "outcome",
+      "ssom_version": "1.1.0-draft",
+      "outcome_type": "function_restored_check",
+      "subject_ref": "urn:ssom:asset:motor-m101",
+      "action_ref": "urn:ssom:action:m101-bearing-replacement-2026-10-08",
+      "intended_outcome": {
+        "description": "Bearing vibration below 4.5 mm/s after replacement.",
+        "target_metric": "bearing_vibration_velocity",
+        "target_value": 4.5,
+        "unit": "MM_PER_S"
+      },
+      "observed_outcome": {
+        "description": "Vibration 1.9 mm/s at the first check after restart.",
+        "result_class": "improved",
+        "measured_metric": "bearing_vibration_velocity",
+        "measured_value": 1.9,
+        "unit": "MM_PER_S"
+      },
+      "assessed_at": "2026-10-09T14:00:00Z",
+      "evidence_refs": [
+        "urn:ssom:signal:motor-m101-de-bearing-vibration"
+      ],
+      "confidence": 0.9,
+      "provenance": {
+        "source_platform": "example_maintenance_system",
+        "source_authority_id": "urn:ssom:authority:example-plant",
+        "source_reference": "work-order/771203/verification",
+        "lineage_id": "lineage:work-order/771203/verification",
+        "ingest_time": "2026-10-09T14:05:00Z",
+        "processing_time": "2026-10-09T14:05:01Z"
+      },
+      "temporal_integrity": {
+        "event_time": "2026-10-09T14:00:00Z",
+        "receive_time": "2026-10-09T14:00:00Z",
+        "processing_time": "2026-10-09T14:00:00Z",
+        "delivery_classification": "live"
+      }
+    }
+  ],
+  "episodes": [
+    {
+      "episode_id": "urn:ssom:episode:m101-bearing-failure-and-repair-2026-10",
+      "ssom_version": "1.1.0-draft",
+      "subject_ref": "urn:ssom:asset:motor-m101",
+      "related_subject_refs": [
+        "urn:ssom:asset:pump-p101"
+      ],
+      "episode_type": "failure_and_repair",
+      "start_time": "2026-10-02T00:00:00Z",
+      "end_time": "2026-10-09T14:00:00Z",
+      "boundary": {
+        "rule": "three_days_before_first_alarm_to_outcome_assessed",
+        "start_ref": "urn:ssom:alarm:m101-vibration-high-2026-10-05",
+        "end_ref": "urn:ssom:outcome:m101-vibration-reduced-2026-10-09"
+      },
+      "members": {
+        "signal_refs": [
+          "urn:ssom:signal:motor-m101-de-bearing-vibration"
+        ],
+        "alarm_refs": [
+          "urn:ssom:alarm:m101-vibration-high-2026-10-05",
+          "urn:ssom:alarm:p101-discharge-pressure-low-2026-10-06"
+        ],
+        "failure_event_refs": [
+          "urn:ssom:failure-event:m101-bearing-2026-10-05"
+        ],
+        "action_refs": [
+          "urn:ssom:action:m101-bearing-replacement-2026-10-08"
+        ]
+      },
+      "membership_state": "complete",
+      "outcome_state": "known",
+      "outcome_ref": "urn:ssom:outcome:m101-vibration-reduced-2026-10-09",
+      "assembly": {
+        "method": "rule",
+        "rule_ref": "urn:ssom:rule:example-episode-rule-v1",
+        "assembled_at": "2026-10-09T14:05:01Z"
+      },
+      "provenance": {
+        "source_platform": "example_maintenance_system",
+        "source_authority_id": "urn:ssom:authority:example-plant",
+        "source_reference": "episode-rule/v1/m101/2026-10-05",
+        "lineage_id": "lineage:episode-rule/v1/m101/2026-10-05",
+        "ingest_time": "2026-10-09T14:05:00Z",
+        "processing_time": "2026-10-09T14:05:01Z"
+      }
+    }
+  ]
+}
