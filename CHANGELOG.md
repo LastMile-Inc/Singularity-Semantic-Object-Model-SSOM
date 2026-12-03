@@ -15,6 +15,15 @@ Nothing under this heading is part of a release. It changes nothing in SSOM Core
 - Added the scripts `npm run validate:draft` and `npm run examples:rfc-0003`.
 - Added `docs/design-decision-register.md`, a living register that states what SSOM is intended to be, indexes ADR-0001 to ADR-0003, records the design decisions behind the RFC-0003 draft with their rationale, alternatives, cost, and compatibility impact, and lists what the design asks of an implementation for integrity, safety, security, and performance. The entries are the proposer's decisions and the editor's rulings while drafting; none is an accepted change to the standard.
 
+### Added: RFC-0004 First Draft, Operating History, Episodes And Class Templates (Not Part Of The Standard)
+
+- Added `RFC-0004-SSOM-Operating-History-Episodes-and-Class-Templates.md`, a first draft with three proposals that follow from RFC-0003: closed forms of Alarm, Failure Event, Action and Outcome for an origin-free release (H1); the Episode record (H2); and the Asset Class Template record (H3). Nothing has been built against it.
+- Added seven draft schemas under `schemas/draft/rfc-0004/`. Every one is new; none replaces a published schema or a schema of the RFC-0003 draft.
+- Added 4 valid and 24 invalid draft fixtures and a draft harness under `conformance/draft/rfc-0004/`, and the script `npm run validate:draft:rfc-0004` (28 results).
+- The site serves the RFC-0004 draft schemas only under `/draft/rfc-0004/schema/`. The site build fails if one of them has the name of a published schema or of an RFC-0003 draft schema.
+- Added `docs/opentelemetry-and-ssom.md`, a study paper on where SSOM meets OpenTelemetry: how programs and hosts are described apart from plant assets, where a trace context is carried, and what survives when an Observation is expressed as a metric point and back. It proposes no field.
+- Added a fourth batch to `docs/design-decision-register.md`: DD-58, which records the RFC-0004 draft and replaces the planned items DD-43 to DD-45, and DD-59 to DD-65, seven open points on the RFC-0003 draft.
+
 ### Changed: Draft Schema Identifiers Follow The Published Base
 
 - The `$id` of each of the 22 draft schemas under `schemas/draft/rfc-0003/jsonschema/` moves from `https://ssom.dev/schema/<file>.json` to `https://openssom.org/schema/<file>.json`, with the published schemas (see v1.0.1). The `$id` line is the only line that changes in each file. A draft schema that replaces a published schema still has the same file name and the same `$id`. `npm run validate:draft` gives the same 151 results.
