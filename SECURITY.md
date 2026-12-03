@@ -4,7 +4,7 @@ This repository includes semantic models and example artifacts that may describe
 
 ## How to report
 
-- Report security-sensitive findings privately to the maintainer.
+- Report security-sensitive findings privately to the maintainer. Use the private report form of this repository: on the repository's page, open "Security" and choose "Report a vulnerability".
 - Include the affected artifact, a concise impact statement, and the minimum evidence needed to reproduce the concern.
 - Do not disclose credentials, secrets, live tenant data, or exploit detail in the initial report.
 
