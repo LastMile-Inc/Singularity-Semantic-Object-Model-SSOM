@@ -17,6 +17,12 @@ Nothing under this heading is part of a release. SSOM Core v1.0.0 is unchanged.
 
 - The published schemas, registry, fixtures, checklists, and `conformance/validate-schemas.mjs` are byte-for-byte unchanged. `npm run validate` gives the same 102 results.
 
+### Changed: Two Standards Crosswalk Claims Lowered To What Is Shown
+
+- `docs/standards-crosswalk-matrix-v0.9.json`: `iso14224-failure-work-outcome` moves from `maps_to`, low loss, fixture backed to `requires_profile`, medium loss, partial. `isa18-alarm-lifecycle-context` moves from `maps_to`, low loss, fixture backed to `supports_interoperability_with`, medium loss, partial. Each entry states what was not checked.
+- `docs/standards-mapping-v0.9.md`: the ISO 14224 highlight is qualified and an ISA-18.2 and IEC 62682 highlight is added.
+- No schema, fixture, checklist, or harness changes. `npm run validate` gives the same 102 results.
+
 ## v1.0.0 - 2026-06-30
 
 ### Changed: Final Release Gate And Promotion Decision

@@ -25,7 +25,8 @@ The structured artifacts introduced here reference official or primary-source st
 - OPC UA event and alarm semantics map to SSOM Event, Alarm, and State Transition records with preserved provenance and temporal context.
 - ISA-95 equipment and production structures map to SSOM operational boundaries, functional locations, asset classes, equipment models, and asset instances, with detailed hierarchy completion deferred to a named profile.
 - MIMOSA lifecycle and interoperability concepts map to SSOM Asset identity, identifier continuity, relationship governance, and reliability work semantics.
-- ISO 14224 failure terminology maps to SSOM failure mode, mechanism, cause, work, verification, and outcome semantics.
+- ISO 14224 failure terminology relates to SSOM failure mode, mechanism, cause, work, verification, and outcome semantics at the level of concept names. A code-level mapping requires a reliability reporting profile and has not been checked against the ISO 14224 text.
+- ISA-18.2 and IEC 62682 alarm context is supported through typed Alarm, State Transition, and suppression semantics. The alarm state model of those standards has not been checked against their text.
 - IEC 81346 designation concepts can be preserved as engineering reference identifiers, but richer structure rules require a profile.
 - IEC 62443 zone and conduit foundations can be represented through operational boundaries, governed relationships, and cyber-managed asset context, but the control framework is still profile-dependent.
 - IEC 61511 safety context maps to bypass, event, state-transition, and verification evidence without claiming functional-safety program completeness.
