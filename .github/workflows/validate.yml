@@ -28,5 +28,8 @@ jobs:
       - name: Run validation harness
         run: npm run validate
 
+      - name: Test the single-record check
+        run: npm run test:check-record
+
       - name: Build site and check schema identifiers
         run: npm run site:build
