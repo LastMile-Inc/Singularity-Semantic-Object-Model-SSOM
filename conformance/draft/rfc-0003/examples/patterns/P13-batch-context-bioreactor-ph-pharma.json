@@ -1,0 +1,44 @@
+{
+  "record_id": "urn:ssom:record:br3-ph-20281113t211000z",
+  "semantic_truth_state": "observation",
+  "ssom_version": "1.0.0",
+  "subject_ref": "urn:ssom:asset:suite2-bioreactor-3",
+  "metric": "ph",
+  "value": 7.02,
+  "unit": "pH",
+  "event_time": "2028-11-13T21:10:00Z",
+  "quality": {
+    "status": "good",
+    "validation_status": "valid"
+  },
+  "signal_context": {
+    "measurement_target_ref": "urn:ssom:asset:suite2-bioreactor-3",
+    "source_signal_ref": "dcs:BR3/AIT-301/PV",
+    "operating_mode_context": "batch B-2028-1107 / unit procedure FERMENT / phase FED_BATCH"
+  },
+  "provenance": {
+    "source_platform": "dcs",
+    "source_authority_id": "suite2-dcs",
+    "source_reference": "dcs:BR3/AIT-301/PV",
+    "lineage_id": "lin-br3-ph-0001",
+    "ingest_time": "2028-11-13T21:10:01Z",
+    "processing_time": "2028-11-13T21:10:02Z"
+  },
+  "temporal_integrity": {
+    "event_time": "2028-11-13T21:10:00Z",
+    "receive_time": "2028-11-13T21:10:01Z",
+    "processing_time": "2028-11-13T21:10:02Z",
+    "delivery_classification": "live"
+  },
+  "extensions": {
+    "batch_context": {
+      "batch_id": "B-2028-1107",
+      "lot_id": "LOT-88213",
+      "product_code": "MAB-17",
+      "recipe_ref": "MR-MAB17-v6",
+      "unit_procedure": "FERMENT",
+      "phase": "FED_BATCH",
+      "batch_start": "2028-11-07T06:00:00Z"
+    }
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "record_id": "urn:ssom:record:orgc-node7-line-a-belt-drive-motor-temp-20281113t211000z",
+  "semantic_truth_state": "observation",
+  "ssom_version": "1.0.0",
+  "subject_ref": "urn:ssom:asset:line-a-belt-drive-motor",
+  "metric": "belt-drive/motor/temp",
+  "value": 58.4,
+  "event_time": "2028-11-13T21:10:00.250Z",
+  "quality": {
+    "status": "uncertain",
+    "validation_status": "partial",
+    "reasons": [
+      "quality_not_reported_by_protocol",
+      "unit_not_stated_by_source"
+    ],
+    "source_quality": {
+      "sparkplug_is_null": false,
+      "sparkplug_is_historical": false,
+      "sparkplug_datatype": 10
+    }
+  },
+  "signal_context": {
+    "measurement_target_ref": "urn:ssom:asset:line-a-belt-drive-motor",
+    "source_signal_ref": "spBv1.0/orgc/DDATA/node-7/packaging-device-01#belt-drive/motor/temp"
+  },
+  "provenance": {
+    "source_platform": "mqtt_sparkplug_b",
+    "source_authority_id": "orgc/node-7",
+    "source_reference": "spBv1.0/orgc/DDATA/node-7/packaging-device-01#belt-drive/motor/temp",
+    "lineage_id": "lin-adapter-raw-p12-o884213",
+    "ingest_time": "2028-11-13T21:10:00.310Z",
+    "processing_time": "2028-11-13T21:10:00.420Z",
+    "source_message_identity": "sha256-16:5f1c2a9e0b7d4e11c3a8f0d2b6e49a70",
+    "adapter_version": "example-adapter 1.6.0"
+  },
+  "temporal_integrity": {
+    "event_time": "2028-11-13T21:10:00.250Z",
+    "source_time": "2028-11-13T21:10:00.250Z",
+    "receive_time": "2028-11-13T21:10:00.310Z",
+    "processing_time": "2028-11-13T21:10:00.420Z",
+    "delivery_classification": "live",
+    "ordering_scope": "spBv1.0/orgc/node-7 seq 0..255"
+  }
+}

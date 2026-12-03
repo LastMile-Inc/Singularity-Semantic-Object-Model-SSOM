@@ -5,7 +5,8 @@
   "description": "Local validation harness for SSOM JSON Schemas and conformance fixtures.",
   "scripts": {
     "validate": "node conformance/validate-schemas.mjs",
-    "validate:draft": "node conformance/draft/rfc-0003/validate-draft.mjs"
+    "validate:draft": "node conformance/draft/rfc-0003/validate-draft.mjs",
+    "examples:rfc-0003": "node conformance/draft/rfc-0003/examples/run-coverage.mjs"
   },
   "devDependencies": {
     "ajv": "^8.17.1",

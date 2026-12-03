@@ -1,0 +1,108 @@
+{
+  "source_assertions": [
+    {
+      "assertion_id": "urn:ssom:assertion:t4-top-oil-warning-limit-v1",
+      "semantic_truth_state": "source_assertion",
+      "ssom_version": "1.0.0",
+      "assertion_type": "operating_limit",
+      "subject_ref": "urn:ssom:asset:sub132-transformer-t4",
+      "asserted_property": "top_oil_temperature_warning_limit",
+      "asserted_value": {
+        "value": 75,
+        "unit": "degC"
+      },
+      "asserted_by": "substation-engineering",
+      "asserted_at": "2020-10-06T00:00:00Z",
+      "assertion_state": "superseded",
+      "confidence": 1.0,
+      "state_lineage": {
+        "valid_from": "2020-10-06T00:00:00Z",
+        "valid_to": "2024-04-23T00:00:00Z",
+        "superseded_by_ref": "urn:ssom:assertion:t4-top-oil-warning-limit-v2"
+      },
+      "provenance": {
+        "source_platform": "asset_monitoring_profile",
+        "source_authority_id": "substation-engineering",
+        "source_reference": "profile:t4-thermal:warning-limit-v1",
+        "lineage_id": "lin-t4-limit-warning-limit-v1",
+        "ingest_time": "2020-10-06T00:00:00Z",
+        "processing_time": "2020-10-06T00:00:00Z"
+      },
+      "temporal_integrity": {
+        "event_time": "2020-10-06T00:00:00Z",
+        "receive_time": "2020-10-06T00:00:00Z",
+        "processing_time": "2020-10-06T00:00:00Z",
+        "delivery_classification": "manual_entry"
+      }
+    },
+    {
+      "assertion_id": "urn:ssom:assertion:t4-top-oil-warning-limit-v2",
+      "semantic_truth_state": "source_assertion",
+      "ssom_version": "1.0.0",
+      "assertion_type": "operating_limit",
+      "subject_ref": "urn:ssom:asset:sub132-transformer-t4",
+      "asserted_property": "top_oil_temperature_warning_limit",
+      "asserted_value": {
+        "value": 82,
+        "unit": "degC"
+      },
+      "asserted_by": "substation-engineering",
+      "asserted_at": "2024-04-23T00:00:00Z",
+      "assertion_state": "reported",
+      "confidence": 1.0,
+      "state_lineage": {
+        "valid_from": "2024-04-23T00:00:00Z",
+        "supersedes_refs": [
+          "urn:ssom:assertion:t4-top-oil-warning-limit-v1"
+        ]
+      },
+      "provenance": {
+        "source_platform": "asset_monitoring_profile",
+        "source_authority_id": "substation-engineering",
+        "source_reference": "profile:t4-thermal:warning-limit-v2",
+        "lineage_id": "lin-t4-limit-warning-limit-v2",
+        "ingest_time": "2024-04-23T00:00:00Z",
+        "processing_time": "2024-04-23T00:00:00Z"
+      },
+      "temporal_integrity": {
+        "event_time": "2024-04-23T00:00:00Z",
+        "receive_time": "2024-04-23T00:00:00Z",
+        "processing_time": "2024-04-23T00:00:00Z",
+        "delivery_classification": "manual_entry"
+      }
+    },
+    {
+      "assertion_id": "urn:ssom:assertion:t4-top-oil-breach-limit-v1",
+      "semantic_truth_state": "source_assertion",
+      "ssom_version": "1.0.0",
+      "assertion_type": "operating_limit",
+      "subject_ref": "urn:ssom:asset:sub132-transformer-t4",
+      "asserted_property": "top_oil_temperature_breach_limit",
+      "asserted_value": {
+        "value": 92,
+        "unit": "degC"
+      },
+      "asserted_by": "substation-engineering",
+      "asserted_at": "2020-10-06T00:00:00Z",
+      "assertion_state": "reported",
+      "confidence": 1.0,
+      "state_lineage": {
+        "valid_from": "2020-10-06T00:00:00Z"
+      },
+      "provenance": {
+        "source_platform": "asset_monitoring_profile",
+        "source_authority_id": "substation-engineering",
+        "source_reference": "profile:t4-thermal:breach-limit-v1",
+        "lineage_id": "lin-t4-limit-breach-limit-v1",
+        "ingest_time": "2020-10-06T00:00:00Z",
+        "processing_time": "2020-10-06T00:00:00Z"
+      },
+      "temporal_integrity": {
+        "event_time": "2020-10-06T00:00:00Z",
+        "receive_time": "2020-10-06T00:00:00Z",
+        "processing_time": "2020-10-06T00:00:00Z",
+        "delivery_classification": "manual_entry"
+      }
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "record_id": "urn:ssom:record:ps09-wet-well-level-20281113t211005z",
+  "semantic_truth_state": "observation",
+  "ssom_version": "1.0.0",
+  "subject_ref": "urn:ssom:asset:ps09-wet-well",
+  "metric": "wet_well_level",
+  "value": null,
+  "unit": "m",
+  "event_time": "2028-11-13T21:10:05Z",
+  "quality": {
+    "status": "bad",
+    "validation_status": "invalid",
+    "reasons": [
+      "transmitter_fault",
+      "dnp3_flag_comm_lost"
+    ],
+    "source_quality": {
+      "dnp3_flags": [
+        "COMM_LOST"
+      ]
+    }
+  },
+  "provenance": {
+    "source_platform": "scada",
+    "source_authority_id": "ps09-rtu",
+    "source_reference": "dnp3:PS09-RTU:ai:3",
+    "lineage_id": "lin-ps09-level-0001",
+    "ingest_time": "2028-11-13T21:10:06Z",
+    "processing_time": "2028-11-13T21:10:07Z"
+  },
+  "temporal_integrity": {
+    "event_time": "2028-11-13T21:10:05Z",
+    "receive_time": "2028-11-13T21:10:06Z",
+    "processing_time": "2028-11-13T21:10:07Z",
+    "delivery_classification": "live"
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "record_id": "urn:ssom:record:sub132-bay3-mmxu1-a-phsa-20281113t211000z",
+  "semantic_truth_state": "observation",
+  "ssom_version": "1.0.0",
+  "subject_ref": "urn:ssom:asset:sub132-bay-3-feeder",
+  "metric": "phase_a_current",
+  "value": 418.6,
+  "unit": "A",
+  "event_time": "2028-11-13T21:10:00.004Z",
+  "quality": {
+    "status": "uncertain",
+    "validation_status": "partial",
+    "reasons": [
+      "iec61850_validity_questionable",
+      "iec61850_detail_oldData"
+    ],
+    "source_quality": {
+      "iec61850_validity": "questionable",
+      "iec61850_detail_qual": [
+        "oldData"
+      ],
+      "iec61850_source": "process",
+      "iec61850_test": false,
+      "iec61850_operator_blocked": false,
+      "iec61850_time_quality": {
+        "leap_second_known": true,
+        "clock_failure": false,
+        "clock_not_synchronized": false,
+        "time_accuracy_bits": 10
+      }
+    }
+  },
+  "signal_context": {
+    "measurement_target_ref": "urn:ssom:asset:sub132-bay-3-feeder",
+    "source_device_ref": "urn:ssom:asset:sub132-bay-3-ied",
+    "source_signal_ref": "IED3LD0/MMXU1.A.phsA.cVal.mag.f[MX]",
+    "aggregation_method": "raw_sample"
+  },
+  "provenance": {
+    "source_platform": "iec61850_mms",
+    "source_authority_id": "sub132-bay-3-ied",
+    "source_reference": "IED3LD0/MMXU1.A.phsA.cVal.mag.f[MX]",
+    "lineage_id": "lin-sub132-bay3-ia-0001",
+    "ingest_time": "2028-11-13T21:10:00.090Z",
+    "processing_time": "2028-11-13T21:10:00.200Z"
+  },
+  "temporal_integrity": {
+    "event_time": "2028-11-13T21:10:00.004Z",
+    "source_time": "2028-11-13T21:10:00.004Z",
+    "receive_time": "2028-11-13T21:10:00.090Z",
+    "processing_time": "2028-11-13T21:10:00.200Z",
+    "delivery_classification": "live",
+    "time_confidence": 0.99
+  },
+  "extensions": {
+    "reporting": {
+      "mode": "report_by_exception",
+      "trigger": "dchg",
+      "deadband_db": 500
+    }
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "record_id": "urn:ssom:record:chwp02-motor-current-20281113t213223z",
+  "semantic_truth_state": "observation",
+  "ssom_version": "1.0.0",
+  "subject_ref": "urn:ssom:asset:dc1-chw-pump-2",
+  "metric": "motor_current",
+  "value": 0.6,
+  "unit": "A",
+  "event_time": "2028-11-13T21:32:23Z",
+  "quality": {
+    "status": "good",
+    "validation_status": "valid"
+  },
+  "provenance": {
+    "source_platform": "bms",
+    "source_authority_id": "bms-dc1-01",
+    "source_reference": "[BMS01]CHW/Loop2/P-02/MotorCurrent",
+    "lineage_id": "lin-chwp02-amps-0001",
+    "ingest_time": "2028-11-13T21:32:24Z",
+    "processing_time": "2028-11-13T21:32:25Z"
+  },
+  "temporal_integrity": {
+    "event_time": "2028-11-13T21:32:23Z",
+    "receive_time": "2028-11-13T21:32:24Z",
+    "processing_time": "2028-11-13T21:32:25Z",
+    "delivery_classification": "live"
+  }
+}

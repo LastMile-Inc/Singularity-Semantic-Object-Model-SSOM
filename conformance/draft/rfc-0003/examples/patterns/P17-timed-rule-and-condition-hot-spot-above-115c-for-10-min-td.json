@@ -1,0 +1,146 @@
+{
+  "observations": [
+    {
+      "record_id": "urn:ssom:record:t4-hot-spot-20281113t210000z",
+      "semantic_truth_state": "observation",
+      "ssom_version": "1.0.0",
+      "subject_ref": "urn:ssom:asset:sub132-transformer-t4",
+      "metric": "winding_hot_spot_temperature",
+      "value": 115.3,
+      "unit": "degC",
+      "event_time": "2028-11-13T21:00:00Z",
+      "quality": {
+        "status": "good",
+        "validation_status": "valid"
+      },
+      "provenance": {
+        "source_platform": "modbus_gateway",
+        "source_authority_id": "gw-a2",
+        "source_reference": "modbus:GW-A2:hr:41215",
+        "lineage_id": "lin-t4-hotspot-20281113t210000z",
+        "ingest_time": "2028-11-13T21:00:00Z",
+        "processing_time": "2028-11-13T21:00:00Z"
+      },
+      "temporal_integrity": {
+        "event_time": "2028-11-13T21:00:00Z",
+        "receive_time": "2028-11-13T21:00:00Z",
+        "processing_time": "2028-11-13T21:00:00Z",
+        "delivery_classification": "live"
+      }
+    },
+    {
+      "record_id": "urn:ssom:record:t4-hot-spot-20281113t211000z",
+      "semantic_truth_state": "observation",
+      "ssom_version": "1.0.0",
+      "subject_ref": "urn:ssom:asset:sub132-transformer-t4",
+      "metric": "winding_hot_spot_temperature",
+      "value": 116.6,
+      "unit": "degC",
+      "event_time": "2028-11-13T21:10:00Z",
+      "quality": {
+        "status": "good",
+        "validation_status": "valid"
+      },
+      "provenance": {
+        "source_platform": "modbus_gateway",
+        "source_authority_id": "gw-a2",
+        "source_reference": "modbus:GW-A2:hr:41215",
+        "lineage_id": "lin-t4-hotspot-20281113t211000z",
+        "ingest_time": "2028-11-13T21:10:00Z",
+        "processing_time": "2028-11-13T21:10:00Z"
+      },
+      "temporal_integrity": {
+        "event_time": "2028-11-13T21:10:00Z",
+        "receive_time": "2028-11-13T21:10:00Z",
+        "processing_time": "2028-11-13T21:10:00Z",
+        "delivery_classification": "live"
+      }
+    }
+  ],
+  "alarms": [
+    {
+      "alarm_id": "urn:ssom:alarm:t4-hot-spot-limit-20281113",
+      "semantic_truth_state": "alarm",
+      "ssom_version": "1.0.0",
+      "subject_ref": "urn:ssom:asset:sub132-transformer-t4",
+      "alarm_type": "hot_spot_limit",
+      "alarm_state": "active",
+      "raised_at": "2028-11-13T21:10:00Z",
+      "severity": "critical",
+      "priority": "critical",
+      "derivation_type": "rule_evaluation",
+      "observation_ref": "urn:ssom:record:t4-hot-spot-20281113t211000z",
+      "condition_ref": "urn:ssom:condition:t4-thermal-breach-20281113",
+      "threshold": {
+        "threshold_type": "high_high",
+        "threshold_value": 115,
+        "unit": {
+          "unit_code": "DEG_C",
+          "vocabulary_id": "ucum-compatible",
+          "symbol": "degC",
+          "dimension": "temperature"
+        },
+        "source_reference": "rule:thermal-protection:hot-spot-limit:v7 (above 115 degC for 10 min)"
+      },
+      "rationalization_ref": "rule:thermal-protection:hot-spot-limit:v7",
+      "lifecycle": {
+        "canonical_alarm_state": "active",
+        "state_transitions": [
+          {
+            "from_state": "unknown",
+            "to_state": "active",
+            "transition_type": "raised",
+            "event_time": "2028-11-13T21:10:00Z",
+            "confidence": 0.99,
+            "evidence_refs": [
+              "urn:ssom:record:t4-hot-spot-20281113t210000z",
+              "urn:ssom:record:t4-hot-spot-20281113t211000z"
+            ]
+          }
+        ]
+      },
+      "provenance": {
+        "source_platform": "rule_engine",
+        "source_authority_id": "example-flow",
+        "source_reference": "rule:thermal-protection:evaluation:2203",
+        "lineage_id": "lin-t4-hotspot-alarm-0001",
+        "ingest_time": "2028-11-13T21:10:01Z",
+        "processing_time": "2028-11-13T21:10:01Z"
+      },
+      "temporal_integrity": {
+        "event_time": "2028-11-13T21:10:00Z",
+        "receive_time": "2028-11-13T21:10:01Z",
+        "processing_time": "2028-11-13T21:10:01Z",
+        "delivery_classification": "live"
+      }
+    }
+  ],
+  "conditions": [
+    {
+      "condition_id": "urn:ssom:condition:t4-thermal-breach-20281113",
+      "ssom_version": "1.0.0",
+      "condition_type": "thermal_breach",
+      "subject_ref": "urn:ssom:asset:sub132-transformer-t4",
+      "lifecycle_state": "detected",
+      "severity": "critical",
+      "confidence": 0.97,
+      "detected_at": "2028-11-13T21:10:00Z",
+      "evidence_refs": [
+        "urn:ssom:record:t4-hot-spot-20281113t210000z",
+        "urn:ssom:record:t4-hot-spot-20281113t211000z"
+      ],
+      "provenance": {
+        "source_platform": "rule_engine",
+        "source_authority_id": "example-flow",
+        "source_reference": "rule:thermal-protection:hot-spot-limit:v7",
+        "lineage_id": "lin-t4-thermal-breach-0001",
+        "ingest_time": "2028-11-13T21:10:01Z",
+        "processing_time": "2028-11-13T21:10:01Z"
+      },
+      "quality_summary": {
+        "status": "good",
+        "validation_status": "valid"
+      }
+    }
+  ]
+}

@@ -1,0 +1,358 @@
+{
+  "pattern_examples": {
+    "published": {
+      "checks": 41,
+      "accepted": 37,
+      "rejected": 4,
+      "rejected_ids": [
+        "P01e-NEG-analog-motor-current-canonical-datacentre",
+        "P01f-NEG-analog-transformer-load-mva-canonical-td",
+        "P02c-NEG-state-breaker-structured-without-unit-td",
+        "P21b-NEG-unit-not-stated-without-placeholder-discrete-mfg"
+      ]
+    },
+    "draft": {
+      "checks": 41,
+      "accepted": 39,
+      "rejected": 2,
+      "rejected_ids": [
+        "P02c-NEG-state-breaker-structured-without-unit-td",
+        "P21b-NEG-unit-not-stated-without-placeholder-discrete-mfg"
+      ]
+    }
+  },
+  "industry_measurements": {
+    "published": {
+      "checks": 322,
+      "table": [
+        {
+          "industry": "Electric transmission and distribution",
+          "probed": 13,
+          "comparable": 3,
+          "kind_in_schema_harness_rejects": 4,
+          "kind_not_in_schema": 6
+        },
+        {
+          "industry": "Power generation incl. wind and solar",
+          "probed": 14,
+          "comparable": 3,
+          "kind_in_schema_harness_rejects": 4,
+          "kind_not_in_schema": 7
+        },
+        {
+          "industry": "Water and wastewater",
+          "probed": 12,
+          "comparable": 3,
+          "kind_in_schema_harness_rejects": 6,
+          "kind_not_in_schema": 3
+        },
+        {
+          "industry": "Oil and gas (upstream, pipelines, refining)",
+          "probed": 13,
+          "comparable": 5,
+          "kind_in_schema_harness_rejects": 4,
+          "kind_not_in_schema": 4
+        },
+        {
+          "industry": "Chemicals and process plants",
+          "probed": 12,
+          "comparable": 4,
+          "kind_in_schema_harness_rejects": 4,
+          "kind_not_in_schema": 4
+        },
+        {
+          "industry": "Discrete manufacturing and robotics",
+          "probed": 13,
+          "comparable": 3,
+          "kind_in_schema_harness_rejects": 4,
+          "kind_not_in_schema": 6
+        },
+        {
+          "industry": "Food and cold chain",
+          "probed": 11,
+          "comparable": 3,
+          "kind_in_schema_harness_rejects": 4,
+          "kind_not_in_schema": 4
+        },
+        {
+          "industry": "Pharmaceuticals and batch",
+          "probed": 12,
+          "comparable": 3,
+          "kind_in_schema_harness_rejects": 3,
+          "kind_not_in_schema": 6
+        },
+        {
+          "industry": "Data centres and critical facilities",
+          "probed": 12,
+          "comparable": 3,
+          "kind_in_schema_harness_rejects": 5,
+          "kind_not_in_schema": 4
+        },
+        {
+          "industry": "Commercial buildings",
+          "probed": 12,
+          "comparable": 5,
+          "kind_in_schema_harness_rejects": 2,
+          "kind_not_in_schema": 5
+        },
+        {
+          "industry": "Mining and heavy mobile equipment",
+          "probed": 13,
+          "comparable": 4,
+          "kind_in_schema_harness_rejects": 2,
+          "kind_not_in_schema": 7
+        },
+        {
+          "industry": "Rail and fleet",
+          "probed": 12,
+          "comparable": 3,
+          "kind_in_schema_harness_rejects": 4,
+          "kind_not_in_schema": 5
+        },
+        {
+          "industry": "Ports and logistics",
+          "probed": 12,
+          "comparable": 2,
+          "kind_in_schema_harness_rejects": 3,
+          "kind_not_in_schema": 7
+        },
+        {
+          "industry": "All",
+          "probed": 161,
+          "comparable": 44,
+          "kind_in_schema_harness_rejects": 49,
+          "kind_not_in_schema": 68
+        }
+      ],
+      "not_comparable": [
+        "Electric transmission and distribution: bus voltage",
+        "Electric transmission and distribution: phase current",
+        "Electric transmission and distribution: active power",
+        "Electric transmission and distribution: reactive power",
+        "Electric transmission and distribution: apparent power (transformer load)",
+        "Electric transmission and distribution: power factor",
+        "Electric transmission and distribution: frequency",
+        "Electric transmission and distribution: energy delivered",
+        "Electric transmission and distribution: tap changer position",
+        "Electric transmission and distribution: dissolved gas in oil",
+        "Power generation incl. wind and solar: generator active power",
+        "Power generation incl. wind and solar: generator voltage",
+        "Power generation incl. wind and solar: wind speed",
+        "Power generation incl. wind and solar: rotor speed",
+        "Power generation incl. wind and solar: blade pitch angle",
+        "Power generation incl. wind and solar: nacelle yaw / wind direction",
+        "Power generation incl. wind and solar: plane-of-array irradiance",
+        "Power generation incl. wind and solar: DC string current",
+        "Power generation incl. wind and solar: energy exported",
+        "Power generation incl. wind and solar: steam flow",
+        "Power generation incl. wind and solar: grid frequency",
+        "Water and wastewater: wet-well level",
+        "Water and wastewater: free chlorine residual",
+        "Water and wastewater: pH",
+        "Water and wastewater: turbidity",
+        "Water and wastewater: dissolved oxygen",
+        "Water and wastewater: conductivity",
+        "Water and wastewater: pump motor current",
+        "Water and wastewater: pump speed",
+        "Water and wastewater: pump energy",
+        "Oil and gas (upstream, pipelines, refining): gas flow (standard volume)",
+        "Oil and gas (upstream, pipelines, refining): mass flow",
+        "Oil and gas (upstream, pipelines, refining): tank level",
+        "Oil and gas (upstream, pipelines, refining): density",
+        "Oil and gas (upstream, pipelines, refining): compressor speed",
+        "Oil and gas (upstream, pipelines, refining): H2S concentration",
+        "Oil and gas (upstream, pipelines, refining): pump-jack load",
+        "Oil and gas (upstream, pipelines, refining): cathodic protection potential",
+        "Chemicals and process plants: mass flow",
+        "Chemicals and process plants: vessel level",
+        "Chemicals and process plants: pH",
+        "Chemicals and process plants: density",
+        "Chemicals and process plants: viscosity",
+        "Chemicals and process plants: analyser concentration",
+        "Chemicals and process plants: agitator speed",
+        "Chemicals and process plants: agitator motor current",
+        "Discrete manufacturing and robotics: spindle speed",
+        "Discrete manufacturing and robotics: joint torque",
+        "Discrete manufacturing and robotics: joint angle",
+        "Discrete manufacturing and robotics: axis position",
+        "Discrete manufacturing and robotics: cycle time",
+        "Discrete manufacturing and robotics: part count",
+        "Discrete manufacturing and robotics: motor current",
+        "Discrete manufacturing and robotics: clamp force",
+        "Discrete manufacturing and robotics: line speed",
+        "Discrete manufacturing and robotics: energy per shift",
+        "Food and cold chain: relative humidity",
+        "Food and cold chain: compressor current",
+        "Food and cold chain: door open time",
+        "Food and cold chain: defrost state",
+        "Food and cold chain: ammonia leak concentration",
+        "Food and cold chain: CO2 concentration",
+        "Food and cold chain: product weight",
+        "Food and cold chain: compressor energy",
+        "Pharmaceuticals and batch: pH",
+        "Pharmaceuticals and batch: dissolved oxygen saturation",
+        "Pharmaceuticals and batch: agitator speed",
+        "Pharmaceuticals and batch: conductivity",
+        "Pharmaceuticals and batch: feed mass",
+        "Pharmaceuticals and batch: gas flow",
+        "Pharmaceuticals and batch: cleanroom particle count",
+        "Pharmaceuticals and batch: relative humidity",
+        "Pharmaceuticals and batch: total organic carbon",
+        "Data centres and critical facilities: pump motor current",
+        "Data centres and critical facilities: UPS load",
+        "Data centres and critical facilities: UPS battery state of charge",
+        "Data centres and critical facilities: PDU voltage",
+        "Data centres and critical facilities: IT energy",
+        "Data centres and critical facilities: relative humidity",
+        "Data centres and critical facilities: generator fuel level",
+        "Data centres and critical facilities: fan speed",
+        "Data centres and critical facilities: power usage effectiveness",
+        "Commercial buildings: relative humidity",
+        "Commercial buildings: CO2 concentration",
+        "Commercial buildings: damper position",
+        "Commercial buildings: electrical demand",
+        "Commercial buildings: energy",
+        "Commercial buildings: illuminance",
+        "Commercial buildings: occupancy count",
+        "Mining and heavy mobile equipment: payload",
+        "Mining and heavy mobile equipment: ground speed",
+        "Mining and heavy mobile equipment: engine speed",
+        "Mining and heavy mobile equipment: fuel rate",
+        "Mining and heavy mobile equipment: position (latitude, longitude)",
+        "Mining and heavy mobile equipment: road grade",
+        "Mining and heavy mobile equipment: conveyor belt speed",
+        "Mining and heavy mobile equipment: mill power draw",
+        "Mining and heavy mobile equipment: engine hours",
+        "Rail and fleet: speed",
+        "Rail and fleet: position (latitude, longitude)",
+        "Rail and fleet: traction motor current",
+        "Rail and fleet: catenary / battery voltage",
+        "Rail and fleet: odometer distance",
+        "Rail and fleet: fuel level",
+        "Rail and fleet: door cycle count",
+        "Rail and fleet: traction energy",
+        "Rail and fleet: state of charge",
+        "Ports and logistics: hoist load",
+        "Ports and logistics: hoist position",
+        "Ports and logistics: trolley speed",
+        "Ports and logistics: wind speed at boom",
+        "Ports and logistics: crane motor current",
+        "Ports and logistics: moves per hour",
+        "Ports and logistics: vehicle position (latitude, longitude)",
+        "Ports and logistics: shore power demand",
+        "Ports and logistics: energy",
+        "Ports and logistics: twist-lock state"
+      ]
+    },
+    "draft": {
+      "checks": 322,
+      "table": [
+        {
+          "industry": "Electric transmission and distribution",
+          "probed": 13,
+          "comparable": 13,
+          "kind_in_schema_harness_rejects": 0,
+          "kind_not_in_schema": 0
+        },
+        {
+          "industry": "Power generation incl. wind and solar",
+          "probed": 14,
+          "comparable": 14,
+          "kind_in_schema_harness_rejects": 0,
+          "kind_not_in_schema": 0
+        },
+        {
+          "industry": "Water and wastewater",
+          "probed": 12,
+          "comparable": 12,
+          "kind_in_schema_harness_rejects": 0,
+          "kind_not_in_schema": 0
+        },
+        {
+          "industry": "Oil and gas (upstream, pipelines, refining)",
+          "probed": 13,
+          "comparable": 13,
+          "kind_in_schema_harness_rejects": 0,
+          "kind_not_in_schema": 0
+        },
+        {
+          "industry": "Chemicals and process plants",
+          "probed": 12,
+          "comparable": 12,
+          "kind_in_schema_harness_rejects": 0,
+          "kind_not_in_schema": 0
+        },
+        {
+          "industry": "Discrete manufacturing and robotics",
+          "probed": 13,
+          "comparable": 13,
+          "kind_in_schema_harness_rejects": 0,
+          "kind_not_in_schema": 0
+        },
+        {
+          "industry": "Food and cold chain",
+          "probed": 11,
+          "comparable": 10,
+          "kind_in_schema_harness_rejects": 0,
+          "kind_not_in_schema": 1
+        },
+        {
+          "industry": "Pharmaceuticals and batch",
+          "probed": 12,
+          "comparable": 12,
+          "kind_in_schema_harness_rejects": 0,
+          "kind_not_in_schema": 0
+        },
+        {
+          "industry": "Data centres and critical facilities",
+          "probed": 12,
+          "comparable": 12,
+          "kind_in_schema_harness_rejects": 0,
+          "kind_not_in_schema": 0
+        },
+        {
+          "industry": "Commercial buildings",
+          "probed": 12,
+          "comparable": 12,
+          "kind_in_schema_harness_rejects": 0,
+          "kind_not_in_schema": 0
+        },
+        {
+          "industry": "Mining and heavy mobile equipment",
+          "probed": 13,
+          "comparable": 12,
+          "kind_in_schema_harness_rejects": 0,
+          "kind_not_in_schema": 1
+        },
+        {
+          "industry": "Rail and fleet",
+          "probed": 12,
+          "comparable": 11,
+          "kind_in_schema_harness_rejects": 0,
+          "kind_not_in_schema": 1
+        },
+        {
+          "industry": "Ports and logistics",
+          "probed": 12,
+          "comparable": 10,
+          "kind_in_schema_harness_rejects": 0,
+          "kind_not_in_schema": 2
+        },
+        {
+          "industry": "All",
+          "probed": 161,
+          "comparable": 156,
+          "kind_in_schema_harness_rejects": 0,
+          "kind_not_in_schema": 5
+        }
+      ],
+      "not_comparable": [
+        "Food and cold chain: defrost state",
+        "Mining and heavy mobile equipment: position (latitude, longitude)",
+        "Rail and fleet: position (latitude, longitude)",
+        "Ports and logistics: vehicle position (latitude, longitude)",
+        "Ports and logistics: twist-lock state"
+      ]
+    }
+  }
+}

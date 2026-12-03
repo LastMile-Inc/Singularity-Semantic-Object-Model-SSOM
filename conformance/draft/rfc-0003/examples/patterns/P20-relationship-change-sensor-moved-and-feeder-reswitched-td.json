@@ -1,0 +1,153 @@
+{
+  "assets": [
+    {
+      "asset_id": "urn:ssom:asset:sub132-transformer-t3",
+      "asset_type": "power_transformer",
+      "display_name": "Transformer T3",
+      "lifecycle_state": "in_service",
+      "asset_form": "machine",
+      "ssom_version": "1.0.0",
+      "identity": {
+        "source_references": [
+          {
+            "source_platform": "eam",
+            "source_reference": "eam:sub132-transformer-t3"
+          }
+        ],
+        "confidence": 0.98
+      },
+      "equipment_roles": [
+        "utility_equipment"
+      ]
+    },
+    {
+      "asset_id": "urn:ssom:asset:sub132-transformer-t4",
+      "asset_type": "power_transformer",
+      "display_name": "Transformer T4",
+      "lifecycle_state": "in_service",
+      "asset_form": "machine",
+      "ssom_version": "1.0.0",
+      "identity": {
+        "source_references": [
+          {
+            "source_platform": "eam",
+            "source_reference": "eam:sub132-transformer-t4"
+          }
+        ],
+        "confidence": 0.98
+      },
+      "equipment_roles": [
+        "utility_equipment"
+      ]
+    },
+    {
+      "asset_id": "urn:ssom:asset:feeder-f3",
+      "asset_type": "distribution_feeder",
+      "display_name": "Feeder F3",
+      "lifecycle_state": "in_service",
+      "asset_form": "system",
+      "ssom_version": "1.0.0",
+      "identity": {
+        "source_references": [
+          {
+            "source_platform": "eam",
+            "source_reference": "eam:feeder-f3"
+          }
+        ],
+        "confidence": 0.98
+      },
+      "equipment_roles": [
+        "utility_equipment"
+      ]
+    },
+    {
+      "asset_id": "urn:ssom:asset:example-monitor-m5-sn-0042",
+      "asset_type": "temperature_monitor",
+      "display_name": "Top-oil temperature monitor M5-SN-0042",
+      "lifecycle_state": "in_service",
+      "asset_form": "instrument",
+      "ssom_version": "1.0.0",
+      "identity": {
+        "source_references": [
+          {
+            "source_platform": "eam",
+            "source_reference": "eam:example-monitor-m5-sn-0042"
+          }
+        ],
+        "confidence": 0.98
+      },
+      "device_roles": [
+        "measurement_device",
+        "sensing_device"
+      ]
+    }
+  ],
+  "relationships": [
+    {
+      "relationship_id": "urn:ssom:relationship:t3-feeds-f3-until-outage",
+      "relationship_type": "feeds",
+      "from_ref": "urn:ssom:asset:sub132-transformer-t3",
+      "to_ref": "urn:ssom:asset:feeder-f3",
+      "valid_from": "2020-10-06T00:00:00Z",
+      "valid_to": "2028-11-13T13:00:00Z",
+      "confidence": 0.99,
+      "provenance": {
+        "source_platform": "scada",
+        "source_authority_id": "substation-operations",
+        "source_reference": "switching-order:SO-2026-1113-07",
+        "lineage_id": "lin-so-2026-1113-07",
+        "ingest_time": "2028-11-13T13:00:05Z",
+        "processing_time": "2028-11-13T13:00:06Z"
+      }
+    },
+    {
+      "relationship_id": "urn:ssom:relationship:t4-feeds-f3-after-switching",
+      "relationship_type": "feeds",
+      "from_ref": "urn:ssom:asset:sub132-transformer-t4",
+      "to_ref": "urn:ssom:asset:feeder-f3",
+      "valid_from": "2028-11-13T13:00:00Z",
+      "confidence": 0.99,
+      "provenance": {
+        "source_platform": "scada",
+        "source_authority_id": "substation-operations",
+        "source_reference": "switching-order:SO-2026-1113-07",
+        "lineage_id": "lin-so-2026-1113-07",
+        "ingest_time": "2028-11-13T13:00:05Z",
+        "processing_time": "2028-11-13T13:00:06Z"
+      }
+    },
+    {
+      "relationship_id": "urn:ssom:relationship:m5-measures-t3-until-move",
+      "relationship_type": "measures",
+      "from_ref": "urn:ssom:asset:example-monitor-m5-sn-0042",
+      "to_ref": "urn:ssom:asset:sub132-transformer-t3",
+      "valid_from": "2021-06-01T00:00:00Z",
+      "valid_to": "2024-04-23T00:00:00Z",
+      "confidence": 0.97,
+      "provenance": {
+        "source_platform": "eam",
+        "source_authority_id": "substation-engineering",
+        "source_reference": "work-order:WO-55120",
+        "lineage_id": "lin-wo-55120",
+        "ingest_time": "2024-04-23T18:00:00Z",
+        "processing_time": "2024-04-23T18:00:01Z"
+      }
+    },
+    {
+      "relationship_id": "urn:ssom:relationship:m5-measures-t4-after-move",
+      "relationship_type": "measures",
+      "from_ref": "urn:ssom:asset:example-monitor-m5-sn-0042",
+      "to_ref": "urn:ssom:asset:sub132-transformer-t4",
+      "valid_from": "2024-04-23T00:00:00Z",
+      "confidence": 0.97,
+      "provenance": {
+        "source_platform": "eam",
+        "source_authority_id": "substation-engineering",
+        "source_reference": "work-order:WO-55120",
+        "lineage_id": "lin-wo-55120",
+        "ingest_time": "2024-04-23T18:00:00Z",
+        "processing_time": "2024-04-23T18:00:01Z"
+      }
+    }
+  ]
+}

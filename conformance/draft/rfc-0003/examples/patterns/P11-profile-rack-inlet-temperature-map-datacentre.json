@@ -1,0 +1,88 @@
+{
+  "observations": [
+    {
+      "record_id": "urn:ssom:record:dc1-h3-rack-a01-inlet-temp-20281113t213200z",
+      "semantic_truth_state": "observation",
+      "ssom_version": "1.0.0",
+      "subject_ref": "urn:ssom:asset:dc1-hall-b-rack-a01",
+      "metric": "rack_inlet_temperature",
+      "value": 73.6,
+      "unit": "degF",
+      "event_time": "2028-11-13T21:32:00Z",
+      "quality": {
+        "status": "good",
+        "validation_status": "valid"
+      },
+      "provenance": {
+        "source_platform": "bms",
+        "source_authority_id": "bms-dc1-01",
+        "source_reference": "[BMS01]HallB/RackA01/InletTemp",
+        "lineage_id": "lin-dc1-h3-inlet-map-20281113t213200z",
+        "ingest_time": "2028-11-13T21:32:01Z",
+        "processing_time": "2028-11-13T21:32:02Z"
+      },
+      "temporal_integrity": {
+        "event_time": "2028-11-13T21:32:00Z",
+        "receive_time": "2028-11-13T21:32:01Z",
+        "processing_time": "2028-11-13T21:32:02Z",
+        "delivery_classification": "live"
+      }
+    },
+    {
+      "record_id": "urn:ssom:record:dc1-h3-rack-a02-inlet-temp-20281113t213200z",
+      "semantic_truth_state": "observation",
+      "ssom_version": "1.0.0",
+      "subject_ref": "urn:ssom:asset:dc1-hall-b-rack-a02",
+      "metric": "rack_inlet_temperature",
+      "value": 74.1,
+      "unit": "degF",
+      "event_time": "2028-11-13T21:32:00Z",
+      "quality": {
+        "status": "good",
+        "validation_status": "valid"
+      },
+      "provenance": {
+        "source_platform": "bms",
+        "source_authority_id": "bms-dc1-01",
+        "source_reference": "[BMS01]HallB/RackA02/InletTemp",
+        "lineage_id": "lin-dc1-h3-inlet-map-20281113t213200z",
+        "ingest_time": "2028-11-13T21:32:01Z",
+        "processing_time": "2028-11-13T21:32:02Z"
+      },
+      "temporal_integrity": {
+        "event_time": "2028-11-13T21:32:00Z",
+        "receive_time": "2028-11-13T21:32:01Z",
+        "processing_time": "2028-11-13T21:32:02Z",
+        "delivery_classification": "live"
+      }
+    },
+    {
+      "record_id": "urn:ssom:record:dc1-h3-rack-a03-inlet-temp-20281113t213200z",
+      "semantic_truth_state": "observation",
+      "ssom_version": "1.0.0",
+      "subject_ref": "urn:ssom:asset:dc1-hall-b-rack-a03",
+      "metric": "rack_inlet_temperature",
+      "value": 72.9,
+      "unit": "degF",
+      "event_time": "2028-11-13T21:32:00Z",
+      "quality": {
+        "status": "good",
+        "validation_status": "valid"
+      },
+      "provenance": {
+        "source_platform": "bms",
+        "source_authority_id": "bms-dc1-01",
+        "source_reference": "[BMS01]HallB/RackA03/InletTemp",
+        "lineage_id": "lin-dc1-h3-inlet-map-20281113t213200z",
+        "ingest_time": "2028-11-13T21:32:01Z",
+        "processing_time": "2028-11-13T21:32:02Z"
+      },
+      "temporal_integrity": {
+        "event_time": "2028-11-13T21:32:00Z",
+        "receive_time": "2028-11-13T21:32:01Z",
+        "processing_time": "2028-11-13T21:32:02Z",
+        "delivery_classification": "live"
+      }
+    }
+  ]
+}

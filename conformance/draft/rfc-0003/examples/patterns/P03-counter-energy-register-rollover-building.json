@@ -1,0 +1,113 @@
+{
+  "observations": [
+    {
+      "record_id": "urn:ssom:record:bldg7-main-kwh-register-20281113t210000z-a",
+      "semantic_truth_state": "observation",
+      "ssom_version": "1.0.0",
+      "subject_ref": "urn:ssom:asset:bldg7-main-meter",
+      "metric": "active_energy_import_register",
+      "value": 99999871,
+      "unit": "kWh",
+      "event_time": "2028-11-13T21:00:00Z",
+      "quality": {
+        "status": "good",
+        "validation_status": "valid"
+      },
+      "signal_context": {
+        "measurement_target_ref": "urn:ssom:asset:bldg7-main-meter",
+        "source_signal_ref": "bacnet:device,7001:accumulator,3",
+        "sampling_interval": "PT15M",
+        "aggregation_method": "sum"
+      },
+      "provenance": {
+        "source_platform": "bms",
+        "source_authority_id": "bldg7-bms",
+        "source_reference": "bacnet:device,7001:accumulator,3",
+        "lineage_id": "lin-bldg7-kwh-20281113t210000z-a",
+        "ingest_time": "2028-11-13T21:00:02Z",
+        "processing_time": "2028-11-13T21:00:02Z"
+      },
+      "temporal_integrity": {
+        "event_time": "2028-11-13T21:00:00Z",
+        "receive_time": "2028-11-13T21:00:02Z",
+        "processing_time": "2028-11-13T21:00:02Z",
+        "delivery_classification": "live"
+      },
+      "extensions": {
+        "counter": {
+          "rollover_modulus": 100000000,
+          "reset_detected": false
+        }
+      }
+    },
+    {
+      "record_id": "urn:ssom:record:bldg7-main-kwh-register-20281113t211500z-b",
+      "semantic_truth_state": "observation",
+      "ssom_version": "1.0.0",
+      "subject_ref": "urn:ssom:asset:bldg7-main-meter",
+      "metric": "active_energy_import_register",
+      "value": 43,
+      "unit": "kWh",
+      "event_time": "2028-11-13T21:15:00Z",
+      "quality": {
+        "status": "good",
+        "validation_status": "valid"
+      },
+      "signal_context": {
+        "measurement_target_ref": "urn:ssom:asset:bldg7-main-meter",
+        "source_signal_ref": "bacnet:device,7001:accumulator,3",
+        "sampling_interval": "PT15M",
+        "aggregation_method": "sum"
+      },
+      "provenance": {
+        "source_platform": "bms",
+        "source_authority_id": "bldg7-bms",
+        "source_reference": "bacnet:device,7001:accumulator,3",
+        "lineage_id": "lin-bldg7-kwh-20281113t211500z-b",
+        "ingest_time": "2028-11-13T21:15:02Z",
+        "processing_time": "2028-11-13T21:15:02Z"
+      },
+      "temporal_integrity": {
+        "event_time": "2028-11-13T21:15:00Z",
+        "receive_time": "2028-11-13T21:15:02Z",
+        "processing_time": "2028-11-13T21:15:02Z",
+        "delivery_classification": "live"
+      },
+      "extensions": {
+        "counter": {
+          "rollover_modulus": 100000000,
+          "reset_detected": true
+        }
+      }
+    }
+  ],
+  "events": [
+    {
+      "event_id": "urn:ssom:event:bldg7-main-kwh-register-rollover-20281113t2115z",
+      "semantic_truth_state": "event",
+      "ssom_version": "1.0.0",
+      "subject_ref": "urn:ssom:asset:bldg7-main-meter",
+      "event_type": "counter_rollover",
+      "event_category": "data_quality",
+      "event_time": "2028-11-13T21:15:00Z",
+      "related_refs": [
+        "urn:ssom:record:bldg7-main-kwh-register-20281113t210000z-a",
+        "urn:ssom:record:bldg7-main-kwh-register-20281113t211500z-b"
+      ],
+      "provenance": {
+        "source_platform": "ssom_mapping_service",
+        "source_authority_id": "counter-watch",
+        "source_reference": "rule:counter-rollover-v1",
+        "lineage_id": "lin-bldg7-kwh-rollover",
+        "ingest_time": "2028-11-13T21:15:02Z",
+        "processing_time": "2028-11-13T21:15:03Z"
+      },
+      "temporal_integrity": {
+        "event_time": "2028-11-13T21:15:00Z",
+        "receive_time": "2028-11-13T21:15:02Z",
+        "processing_time": "2028-11-13T21:15:03Z",
+        "delivery_classification": "live"
+      }
+    }
+  ]
+}

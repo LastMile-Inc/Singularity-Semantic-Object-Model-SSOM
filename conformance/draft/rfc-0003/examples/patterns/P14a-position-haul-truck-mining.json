@@ -1,0 +1,74 @@
+{
+  "observations": [
+    {
+      "record_id": "urn:ssom:record:ht212-lat-20281113t211000z",
+      "semantic_truth_state": "observation",
+      "ssom_version": "1.0.0",
+      "subject_ref": "urn:ssom:asset:pit-north-haul-truck-212",
+      "metric": "gnss_latitude",
+      "value": -23.36071,
+      "unit": "deg",
+      "event_time": "2028-11-13T21:10:00Z",
+      "quality": {
+        "status": "good",
+        "validation_status": "valid"
+      },
+      "provenance": {
+        "source_platform": "fleet_management",
+        "source_authority_id": "pit-north-fms",
+        "source_reference": "fms:HT212:gnss:lat",
+        "lineage_id": "lin-ht212-gnss-fix-20281113t211000z",
+        "ingest_time": "2028-11-13T21:10:02Z",
+        "processing_time": "2028-11-13T21:10:03Z"
+      },
+      "temporal_integrity": {
+        "event_time": "2028-11-13T21:10:00Z",
+        "receive_time": "2028-11-13T21:10:02Z",
+        "processing_time": "2028-11-13T21:10:03Z",
+        "delivery_classification": "live"
+      },
+      "extensions": {
+        "position_fix": {
+          "crs": "EPSG:4326",
+          "fix_id": "ht212-20281113t211000z",
+          "horizontal_accuracy_m": 1.8
+        }
+      }
+    },
+    {
+      "record_id": "urn:ssom:record:ht212-lon-20281113t211000z",
+      "semantic_truth_state": "observation",
+      "ssom_version": "1.0.0",
+      "subject_ref": "urn:ssom:asset:pit-north-haul-truck-212",
+      "metric": "gnss_longitude",
+      "value": 119.67244,
+      "unit": "deg",
+      "event_time": "2028-11-13T21:10:00Z",
+      "quality": {
+        "status": "good",
+        "validation_status": "valid"
+      },
+      "provenance": {
+        "source_platform": "fleet_management",
+        "source_authority_id": "pit-north-fms",
+        "source_reference": "fms:HT212:gnss:lon",
+        "lineage_id": "lin-ht212-gnss-fix-20281113t211000z",
+        "ingest_time": "2028-11-13T21:10:02Z",
+        "processing_time": "2028-11-13T21:10:03Z"
+      },
+      "temporal_integrity": {
+        "event_time": "2028-11-13T21:10:00Z",
+        "receive_time": "2028-11-13T21:10:02Z",
+        "processing_time": "2028-11-13T21:10:03Z",
+        "delivery_classification": "live"
+      },
+      "extensions": {
+        "position_fix": {
+          "crs": "EPSG:4326",
+          "fix_id": "ht212-20281113t211000z",
+          "horizontal_accuracy_m": 1.8
+        }
+      }
+    }
+  ]
+}

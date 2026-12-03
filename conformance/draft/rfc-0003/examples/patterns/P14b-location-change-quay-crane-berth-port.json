@@ -1,0 +1,77 @@
+{
+  "functional_locations": [
+    {
+      "location_id": "urn:ssom:functional-location:terminal2-berth-4",
+      "display_name": "Terminal 2 Berth 4",
+      "location_type": "berth",
+      "ssom_version": "1.0.0"
+    },
+    {
+      "location_id": "urn:ssom:functional-location:terminal2-berth-5",
+      "display_name": "Terminal 2 Berth 5",
+      "location_type": "berth",
+      "ssom_version": "1.0.0"
+    }
+  ],
+  "assets": [
+    {
+      "asset_id": "urn:ssom:asset:quay-crane-qc07",
+      "asset_type": "ship_to_shore_crane",
+      "display_name": "Quay Crane QC-07",
+      "lifecycle_state": "in_service",
+      "asset_form": "machine",
+      "equipment_roles": [
+        "material_handling_equipment"
+      ],
+      "lifecycle_roles": [
+        "serialized_asset",
+        "monitored_asset"
+      ],
+      "ssom_version": "1.0.0",
+      "identity": {
+        "source_references": [
+          {
+            "source_platform": "terminal_operating_system",
+            "source_reference": "tos:equipment:QC-07"
+          }
+        ],
+        "confidence": 0.99
+      }
+    }
+  ],
+  "relationships": [
+    {
+      "relationship_id": "urn:ssom:relationship:qc07-at-berth-4",
+      "relationship_type": "is_installed_in",
+      "from_ref": "urn:ssom:asset:quay-crane-qc07",
+      "to_ref": "urn:ssom:functional-location:terminal2-berth-4",
+      "valid_from": "2028-11-12T04:00:00Z",
+      "valid_to": "2028-11-13T20:30:00Z",
+      "confidence": 0.98,
+      "provenance": {
+        "source_platform": "terminal_operating_system",
+        "source_authority_id": "port-tos",
+        "source_reference": "tos:equipment-moves",
+        "lineage_id": "lin-qc07-moves",
+        "ingest_time": "2028-11-13T21:00:00Z",
+        "processing_time": "2028-11-13T21:00:01Z"
+      }
+    },
+    {
+      "relationship_id": "urn:ssom:relationship:qc07-at-berth-5",
+      "relationship_type": "is_installed_in",
+      "from_ref": "urn:ssom:asset:quay-crane-qc07",
+      "to_ref": "urn:ssom:functional-location:terminal2-berth-5",
+      "valid_from": "2028-11-13T20:30:00Z",
+      "confidence": 0.98,
+      "provenance": {
+        "source_platform": "terminal_operating_system",
+        "source_authority_id": "port-tos",
+        "source_reference": "tos:equipment-moves",
+        "lineage_id": "lin-qc07-moves",
+        "ingest_time": "2028-11-13T21:00:00Z",
+        "processing_time": "2028-11-13T21:00:01Z"
+      }
+    }
+  ]
+}

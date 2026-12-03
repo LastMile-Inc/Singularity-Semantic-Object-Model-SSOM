@@ -1,0 +1,1036 @@
+{
+ "description": "Measurements judged typical for each industry. The list is a judgement and is given in full so that it can be challenged. `quantity_kind` is the kind a domain engineer would name; where the SSOM v1.0 enumeration has it, that spelling is used.",
+ "industries": [
+  {
+   "name": "Electric transmission and distribution",
+   "measurements": [
+    {
+     "name": "bus voltage",
+     "quantity_kind": "voltage",
+     "unit_code": "KV",
+     "symbol": "kV"
+    },
+    {
+     "name": "phase current",
+     "quantity_kind": "current",
+     "unit_code": "A",
+     "symbol": "A"
+    },
+    {
+     "name": "active power",
+     "quantity_kind": "active_power",
+     "unit_code": "MW",
+     "symbol": "MW"
+    },
+    {
+     "name": "reactive power",
+     "quantity_kind": "reactive_power",
+     "unit_code": "MVAR",
+     "symbol": "Mvar"
+    },
+    {
+     "name": "apparent power (transformer load)",
+     "quantity_kind": "apparent_power",
+     "unit_code": "MVA",
+     "symbol": "MVA"
+    },
+    {
+     "name": "power factor",
+     "quantity_kind": "power_factor",
+     "unit_code": "ONE",
+     "symbol": "1"
+    },
+    {
+     "name": "frequency",
+     "quantity_kind": "frequency",
+     "unit_code": "HZ",
+     "symbol": "Hz"
+    },
+    {
+     "name": "top-oil temperature",
+     "quantity_kind": "temperature",
+     "unit_code": "DEG_C",
+     "symbol": "degC"
+    },
+    {
+     "name": "winding hot-spot temperature",
+     "quantity_kind": "temperature",
+     "unit_code": "DEG_C",
+     "symbol": "degC"
+    },
+    {
+     "name": "energy delivered",
+     "quantity_kind": "energy",
+     "unit_code": "MWH",
+     "symbol": "MWh"
+    },
+    {
+     "name": "tap changer position",
+     "quantity_kind": "count",
+     "unit_code": "ONE",
+     "symbol": "1"
+    },
+    {
+     "name": "SF6 gas pressure",
+     "quantity_kind": "pressure",
+     "unit_code": "KPA",
+     "symbol": "kPa"
+    },
+    {
+     "name": "dissolved gas in oil",
+     "quantity_kind": "concentration",
+     "unit_code": "PPM",
+     "symbol": "ppm"
+    }
+   ]
+  },
+  {
+   "name": "Power generation incl. wind and solar",
+   "measurements": [
+    {
+     "name": "generator active power",
+     "quantity_kind": "active_power",
+     "unit_code": "MW",
+     "symbol": "MW"
+    },
+    {
+     "name": "generator voltage",
+     "quantity_kind": "voltage",
+     "unit_code": "KV",
+     "symbol": "kV"
+    },
+    {
+     "name": "wind speed",
+     "quantity_kind": "speed",
+     "unit_code": "M_PER_S",
+     "symbol": "m/s"
+    },
+    {
+     "name": "rotor speed",
+     "quantity_kind": "rotational_speed",
+     "unit_code": "RPM",
+     "symbol": "rpm"
+    },
+    {
+     "name": "blade pitch angle",
+     "quantity_kind": "angle",
+     "unit_code": "DEG",
+     "symbol": "deg"
+    },
+    {
+     "name": "nacelle yaw / wind direction",
+     "quantity_kind": "angle",
+     "unit_code": "DEG",
+     "symbol": "deg"
+    },
+    {
+     "name": "gearbox oil temperature",
+     "quantity_kind": "temperature",
+     "unit_code": "DEG_C",
+     "symbol": "degC"
+    },
+    {
+     "name": "gearbox vibration",
+     "quantity_kind": "vibration_acceleration",
+     "unit_code": "STD_G",
+     "symbol": "g"
+    },
+    {
+     "name": "plane-of-array irradiance",
+     "quantity_kind": "irradiance",
+     "unit_code": "W_PER_M2",
+     "symbol": "W/m2"
+    },
+    {
+     "name": "DC string current",
+     "quantity_kind": "current",
+     "unit_code": "A",
+     "symbol": "A"
+    },
+    {
+     "name": "energy exported",
+     "quantity_kind": "energy",
+     "unit_code": "KWH",
+     "symbol": "kWh"
+    },
+    {
+     "name": "steam pressure",
+     "quantity_kind": "pressure",
+     "unit_code": "BAR",
+     "symbol": "bar"
+    },
+    {
+     "name": "steam flow",
+     "quantity_kind": "mass_flow_rate",
+     "unit_code": "KG_PER_S",
+     "symbol": "kg/s"
+    },
+    {
+     "name": "grid frequency",
+     "quantity_kind": "frequency",
+     "unit_code": "HZ",
+     "symbol": "Hz"
+    }
+   ]
+  },
+  {
+   "name": "Water and wastewater",
+   "measurements": [
+    {
+     "name": "discharge pressure",
+     "quantity_kind": "pressure",
+     "unit_code": "PSI",
+     "symbol": "psi"
+    },
+    {
+     "name": "flow",
+     "quantity_kind": "volumetric_flow_rate",
+     "unit_code": "L_PER_S",
+     "symbol": "L/s"
+    },
+    {
+     "name": "wet-well level",
+     "quantity_kind": "level",
+     "unit_code": "M",
+     "symbol": "m"
+    },
+    {
+     "name": "free chlorine residual",
+     "quantity_kind": "concentration",
+     "unit_code": "MG_PER_L",
+     "symbol": "mg/L"
+    },
+    {
+     "name": "pH",
+     "quantity_kind": "ph",
+     "unit_code": "PH",
+     "symbol": "pH"
+    },
+    {
+     "name": "turbidity",
+     "quantity_kind": "turbidity",
+     "unit_code": "NTU",
+     "symbol": "NTU"
+    },
+    {
+     "name": "dissolved oxygen",
+     "quantity_kind": "concentration",
+     "unit_code": "MG_PER_L",
+     "symbol": "mg/L"
+    },
+    {
+     "name": "conductivity",
+     "quantity_kind": "electrical_conductivity",
+     "unit_code": "US_PER_CM",
+     "symbol": "uS/cm"
+    },
+    {
+     "name": "pump motor current",
+     "quantity_kind": "current",
+     "unit_code": "A",
+     "symbol": "A"
+    },
+    {
+     "name": "pump speed",
+     "quantity_kind": "rotational_speed",
+     "unit_code": "RPM",
+     "symbol": "rpm"
+    },
+    {
+     "name": "pump energy",
+     "quantity_kind": "energy",
+     "unit_code": "KWH",
+     "symbol": "kWh"
+    },
+    {
+     "name": "water temperature",
+     "quantity_kind": "temperature",
+     "unit_code": "DEG_C",
+     "symbol": "degC"
+    }
+   ]
+  },
+  {
+   "name": "Oil and gas (upstream, pipelines, refining)",
+   "measurements": [
+    {
+     "name": "wellhead / line pressure",
+     "quantity_kind": "pressure",
+     "unit_code": "PSI",
+     "symbol": "psi"
+    },
+    {
+     "name": "temperature",
+     "quantity_kind": "temperature",
+     "unit_code": "DEG_F",
+     "symbol": "degF"
+    },
+    {
+     "name": "liquid flow",
+     "quantity_kind": "volumetric_flow_rate",
+     "unit_code": "GAL_US_PER_MIN",
+     "symbol": "gal/min"
+    },
+    {
+     "name": "gas flow (standard volume)",
+     "quantity_kind": "standard_volumetric_flow_rate",
+     "unit_code": "MSCF_PER_D",
+     "symbol": "Mscf/d"
+    },
+    {
+     "name": "mass flow",
+     "quantity_kind": "mass_flow_rate",
+     "unit_code": "KG_PER_S",
+     "symbol": "kg/s"
+    },
+    {
+     "name": "tank level",
+     "quantity_kind": "level",
+     "unit_code": "M",
+     "symbol": "m"
+    },
+    {
+     "name": "density",
+     "quantity_kind": "density",
+     "unit_code": "KG_PER_M3",
+     "symbol": "kg/m3"
+    },
+    {
+     "name": "compressor vibration",
+     "quantity_kind": "vibration_velocity",
+     "unit_code": "MM_PER_S",
+     "symbol": "mm/s"
+    },
+    {
+     "name": "compressor speed",
+     "quantity_kind": "rotational_speed",
+     "unit_code": "RPM",
+     "symbol": "rpm"
+    },
+    {
+     "name": "H2S concentration",
+     "quantity_kind": "concentration",
+     "unit_code": "PPM",
+     "symbol": "ppm"
+    },
+    {
+     "name": "valve position",
+     "quantity_kind": "valve_position_fraction_open",
+     "unit_code": "PERCENT",
+     "symbol": "%"
+    },
+    {
+     "name": "pump-jack load",
+     "quantity_kind": "force",
+     "unit_code": "KN",
+     "symbol": "kN"
+    },
+    {
+     "name": "cathodic protection potential",
+     "quantity_kind": "voltage",
+     "unit_code": "MV",
+     "symbol": "mV"
+    }
+   ]
+  },
+  {
+   "name": "Chemicals and process plants",
+   "measurements": [
+    {
+     "name": "reactor pressure",
+     "quantity_kind": "pressure",
+     "unit_code": "BAR",
+     "symbol": "bar"
+    },
+    {
+     "name": "reactor temperature",
+     "quantity_kind": "temperature",
+     "unit_code": "DEG_C",
+     "symbol": "degC"
+    },
+    {
+     "name": "feed flow",
+     "quantity_kind": "volumetric_flow_rate",
+     "unit_code": "L_PER_S",
+     "symbol": "L/s"
+    },
+    {
+     "name": "mass flow",
+     "quantity_kind": "mass_flow_rate",
+     "unit_code": "KG_PER_S",
+     "symbol": "kg/s"
+    },
+    {
+     "name": "vessel level",
+     "quantity_kind": "level",
+     "unit_code": "PERCENT",
+     "symbol": "%"
+    },
+    {
+     "name": "pH",
+     "quantity_kind": "ph",
+     "unit_code": "PH",
+     "symbol": "pH"
+    },
+    {
+     "name": "density",
+     "quantity_kind": "density",
+     "unit_code": "KG_PER_M3",
+     "symbol": "kg/m3"
+    },
+    {
+     "name": "viscosity",
+     "quantity_kind": "dynamic_viscosity",
+     "unit_code": "CP",
+     "symbol": "cP"
+    },
+    {
+     "name": "analyser concentration",
+     "quantity_kind": "concentration",
+     "unit_code": "PERCENT",
+     "symbol": "%"
+    },
+    {
+     "name": "control valve position",
+     "quantity_kind": "valve_position_fraction_open",
+     "unit_code": "PERCENT",
+     "symbol": "%"
+    },
+    {
+     "name": "agitator speed",
+     "quantity_kind": "rotational_speed",
+     "unit_code": "RPM",
+     "symbol": "rpm"
+    },
+    {
+     "name": "agitator motor current",
+     "quantity_kind": "current",
+     "unit_code": "A",
+     "symbol": "A"
+    }
+   ]
+  },
+  {
+   "name": "Discrete manufacturing and robotics",
+   "measurements": [
+    {
+     "name": "spindle speed",
+     "quantity_kind": "rotational_speed",
+     "unit_code": "RPM",
+     "symbol": "rpm"
+    },
+    {
+     "name": "joint torque",
+     "quantity_kind": "torque",
+     "unit_code": "N_M",
+     "symbol": "N.m"
+    },
+    {
+     "name": "joint angle",
+     "quantity_kind": "angle",
+     "unit_code": "DEG",
+     "symbol": "deg"
+    },
+    {
+     "name": "axis position",
+     "quantity_kind": "position",
+     "unit_code": "MM",
+     "symbol": "mm"
+    },
+    {
+     "name": "cycle time",
+     "quantity_kind": "duration",
+     "unit_code": "S",
+     "symbol": "s"
+    },
+    {
+     "name": "part count",
+     "quantity_kind": "count",
+     "unit_code": "ONE",
+     "symbol": "1"
+    },
+    {
+     "name": "motor current",
+     "quantity_kind": "current",
+     "unit_code": "A",
+     "symbol": "A"
+    },
+    {
+     "name": "motor temperature",
+     "quantity_kind": "temperature",
+     "unit_code": "DEG_C",
+     "symbol": "degC"
+    },
+    {
+     "name": "vibration",
+     "quantity_kind": "vibration_velocity",
+     "unit_code": "MM_PER_S",
+     "symbol": "mm/s"
+    },
+    {
+     "name": "compressed-air pressure",
+     "quantity_kind": "pressure",
+     "unit_code": "BAR",
+     "symbol": "bar"
+    },
+    {
+     "name": "clamp force",
+     "quantity_kind": "force",
+     "unit_code": "KN",
+     "symbol": "kN"
+    },
+    {
+     "name": "line speed",
+     "quantity_kind": "speed",
+     "unit_code": "M_PER_MIN",
+     "symbol": "m/min"
+    },
+    {
+     "name": "energy per shift",
+     "quantity_kind": "energy",
+     "unit_code": "KWH",
+     "symbol": "kWh"
+    }
+   ]
+  },
+  {
+   "name": "Food and cold chain",
+   "measurements": [
+    {
+     "name": "room / product temperature",
+     "quantity_kind": "temperature",
+     "unit_code": "DEG_C",
+     "symbol": "degC"
+    },
+    {
+     "name": "relative humidity",
+     "quantity_kind": "relative_humidity",
+     "unit_code": "PERCENT_RH",
+     "symbol": "%RH"
+    },
+    {
+     "name": "suction pressure",
+     "quantity_kind": "pressure",
+     "unit_code": "BAR",
+     "symbol": "bar"
+    },
+    {
+     "name": "discharge pressure",
+     "quantity_kind": "pressure",
+     "unit_code": "BAR",
+     "symbol": "bar"
+    },
+    {
+     "name": "compressor current",
+     "quantity_kind": "current",
+     "unit_code": "A",
+     "symbol": "A"
+    },
+    {
+     "name": "door open time",
+     "quantity_kind": "duration",
+     "unit_code": "S",
+     "symbol": "s"
+    },
+    {
+     "name": "defrost state",
+     "quantity_kind": "state",
+     "unit_code": "ONE",
+     "symbol": "1"
+    },
+    {
+     "name": "ammonia leak concentration",
+     "quantity_kind": "concentration",
+     "unit_code": "PPM",
+     "symbol": "ppm"
+    },
+    {
+     "name": "CO2 concentration",
+     "quantity_kind": "concentration",
+     "unit_code": "PPM",
+     "symbol": "ppm"
+    },
+    {
+     "name": "product weight",
+     "quantity_kind": "mass",
+     "unit_code": "KG",
+     "symbol": "kg"
+    },
+    {
+     "name": "compressor energy",
+     "quantity_kind": "energy",
+     "unit_code": "KWH",
+     "symbol": "kWh"
+    }
+   ]
+  },
+  {
+   "name": "Pharmaceuticals and batch",
+   "measurements": [
+    {
+     "name": "bioreactor temperature",
+     "quantity_kind": "temperature",
+     "unit_code": "DEG_C",
+     "symbol": "degC"
+    },
+    {
+     "name": "pH",
+     "quantity_kind": "ph",
+     "unit_code": "PH",
+     "symbol": "pH"
+    },
+    {
+     "name": "dissolved oxygen saturation",
+     "quantity_kind": "ratio",
+     "unit_code": "PERCENT",
+     "symbol": "%"
+    },
+    {
+     "name": "vessel pressure",
+     "quantity_kind": "pressure",
+     "unit_code": "BAR",
+     "symbol": "bar"
+    },
+    {
+     "name": "agitator speed",
+     "quantity_kind": "rotational_speed",
+     "unit_code": "RPM",
+     "symbol": "rpm"
+    },
+    {
+     "name": "conductivity",
+     "quantity_kind": "electrical_conductivity",
+     "unit_code": "US_PER_CM",
+     "symbol": "uS/cm"
+    },
+    {
+     "name": "feed mass",
+     "quantity_kind": "mass",
+     "unit_code": "KG",
+     "symbol": "kg"
+    },
+    {
+     "name": "gas flow",
+     "quantity_kind": "volumetric_flow_rate",
+     "unit_code": "L_PER_MIN",
+     "symbol": "L/min"
+    },
+    {
+     "name": "cleanroom differential pressure",
+     "quantity_kind": "pressure",
+     "unit_code": "PA",
+     "symbol": "Pa"
+    },
+    {
+     "name": "cleanroom particle count",
+     "quantity_kind": "number_concentration",
+     "unit_code": "PER_M3",
+     "symbol": "1/m3"
+    },
+    {
+     "name": "relative humidity",
+     "quantity_kind": "relative_humidity",
+     "unit_code": "PERCENT_RH",
+     "symbol": "%RH"
+    },
+    {
+     "name": "total organic carbon",
+     "quantity_kind": "concentration",
+     "unit_code": "PPB",
+     "symbol": "ppb"
+    }
+   ]
+  },
+  {
+   "name": "Data centres and critical facilities",
+   "measurements": [
+    {
+     "name": "rack inlet temperature",
+     "quantity_kind": "temperature",
+     "unit_code": "DEG_F",
+     "symbol": "degF"
+    },
+    {
+     "name": "loop differential pressure",
+     "quantity_kind": "pressure",
+     "unit_code": "PSI",
+     "symbol": "psi"
+    },
+    {
+     "name": "chilled-water flow",
+     "quantity_kind": "volumetric_flow_rate",
+     "unit_code": "GAL_US_PER_MIN",
+     "symbol": "gal/min"
+    },
+    {
+     "name": "pump motor current",
+     "quantity_kind": "current",
+     "unit_code": "A",
+     "symbol": "A"
+    },
+    {
+     "name": "UPS load",
+     "quantity_kind": "active_power",
+     "unit_code": "KW",
+     "symbol": "kW"
+    },
+    {
+     "name": "UPS battery state of charge",
+     "quantity_kind": "ratio",
+     "unit_code": "PERCENT",
+     "symbol": "%"
+    },
+    {
+     "name": "PDU voltage",
+     "quantity_kind": "voltage",
+     "unit_code": "V",
+     "symbol": "V"
+    },
+    {
+     "name": "IT energy",
+     "quantity_kind": "energy",
+     "unit_code": "KWH",
+     "symbol": "kWh"
+    },
+    {
+     "name": "relative humidity",
+     "quantity_kind": "relative_humidity",
+     "unit_code": "PERCENT_RH",
+     "symbol": "%RH"
+    },
+    {
+     "name": "generator fuel level",
+     "quantity_kind": "level",
+     "unit_code": "PERCENT",
+     "symbol": "%"
+    },
+    {
+     "name": "fan speed",
+     "quantity_kind": "rotational_speed",
+     "unit_code": "RPM",
+     "symbol": "rpm"
+    },
+    {
+     "name": "power usage effectiveness",
+     "quantity_kind": "ratio",
+     "unit_code": "ONE",
+     "symbol": "1"
+    }
+   ]
+  },
+  {
+   "name": "Commercial buildings",
+   "measurements": [
+    {
+     "name": "zone temperature",
+     "quantity_kind": "temperature",
+     "unit_code": "DEG_F",
+     "symbol": "degF"
+    },
+    {
+     "name": "supply air temperature",
+     "quantity_kind": "temperature",
+     "unit_code": "DEG_F",
+     "symbol": "degF"
+    },
+    {
+     "name": "relative humidity",
+     "quantity_kind": "relative_humidity",
+     "unit_code": "PERCENT_RH",
+     "symbol": "%RH"
+    },
+    {
+     "name": "CO2 concentration",
+     "quantity_kind": "concentration",
+     "unit_code": "PPM",
+     "symbol": "ppm"
+    },
+    {
+     "name": "duct static pressure",
+     "quantity_kind": "pressure",
+     "unit_code": "PA",
+     "symbol": "Pa"
+    },
+    {
+     "name": "air flow",
+     "quantity_kind": "volumetric_flow_rate",
+     "unit_code": "L_PER_S",
+     "symbol": "L/s"
+    },
+    {
+     "name": "damper position",
+     "quantity_kind": "ratio",
+     "unit_code": "PERCENT",
+     "symbol": "%"
+    },
+    {
+     "name": "chilled-water valve position",
+     "quantity_kind": "valve_position_fraction_open",
+     "unit_code": "PERCENT",
+     "symbol": "%"
+    },
+    {
+     "name": "electrical demand",
+     "quantity_kind": "active_power",
+     "unit_code": "KW",
+     "symbol": "kW"
+    },
+    {
+     "name": "energy",
+     "quantity_kind": "energy",
+     "unit_code": "KWH",
+     "symbol": "kWh"
+    },
+    {
+     "name": "illuminance",
+     "quantity_kind": "illuminance",
+     "unit_code": "LX",
+     "symbol": "lx"
+    },
+    {
+     "name": "occupancy count",
+     "quantity_kind": "count",
+     "unit_code": "ONE",
+     "symbol": "1"
+    }
+   ]
+  },
+  {
+   "name": "Mining and heavy mobile equipment",
+   "measurements": [
+    {
+     "name": "payload",
+     "quantity_kind": "mass",
+     "unit_code": "T",
+     "symbol": "t"
+    },
+    {
+     "name": "ground speed",
+     "quantity_kind": "speed",
+     "unit_code": "KM_PER_H",
+     "symbol": "km/h"
+    },
+    {
+     "name": "engine speed",
+     "quantity_kind": "rotational_speed",
+     "unit_code": "RPM",
+     "symbol": "rpm"
+    },
+    {
+     "name": "engine oil pressure",
+     "quantity_kind": "pressure",
+     "unit_code": "KPA",
+     "symbol": "kPa"
+    },
+    {
+     "name": "coolant temperature",
+     "quantity_kind": "temperature",
+     "unit_code": "DEG_C",
+     "symbol": "degC"
+    },
+    {
+     "name": "fuel rate",
+     "quantity_kind": "volumetric_flow_rate",
+     "unit_code": "L_PER_H",
+     "symbol": "L/h"
+    },
+    {
+     "name": "tyre pressure",
+     "quantity_kind": "pressure",
+     "unit_code": "KPA",
+     "symbol": "kPa"
+    },
+    {
+     "name": "tyre temperature",
+     "quantity_kind": "temperature",
+     "unit_code": "DEG_C",
+     "symbol": "degC"
+    },
+    {
+     "name": "position (latitude, longitude)",
+     "quantity_kind": "geographic_position",
+     "unit_code": "DEG",
+     "symbol": "deg"
+    },
+    {
+     "name": "road grade",
+     "quantity_kind": "ratio",
+     "unit_code": "PERCENT",
+     "symbol": "%"
+    },
+    {
+     "name": "conveyor belt speed",
+     "quantity_kind": "speed",
+     "unit_code": "M_PER_S",
+     "symbol": "m/s"
+    },
+    {
+     "name": "mill power draw",
+     "quantity_kind": "active_power",
+     "unit_code": "KW",
+     "symbol": "kW"
+    },
+    {
+     "name": "engine hours",
+     "quantity_kind": "duration",
+     "unit_code": "H",
+     "symbol": "h"
+    }
+   ]
+  },
+  {
+   "name": "Rail and fleet",
+   "measurements": [
+    {
+     "name": "speed",
+     "quantity_kind": "speed",
+     "unit_code": "KM_PER_H",
+     "symbol": "km/h"
+    },
+    {
+     "name": "position (latitude, longitude)",
+     "quantity_kind": "geographic_position",
+     "unit_code": "DEG",
+     "symbol": "deg"
+    },
+    {
+     "name": "axle bearing temperature",
+     "quantity_kind": "temperature",
+     "unit_code": "DEG_C",
+     "symbol": "degC"
+    },
+    {
+     "name": "brake pipe pressure",
+     "quantity_kind": "pressure",
+     "unit_code": "KPA",
+     "symbol": "kPa"
+    },
+    {
+     "name": "traction motor current",
+     "quantity_kind": "current",
+     "unit_code": "A",
+     "symbol": "A"
+    },
+    {
+     "name": "catenary / battery voltage",
+     "quantity_kind": "voltage",
+     "unit_code": "V",
+     "symbol": "V"
+    },
+    {
+     "name": "odometer distance",
+     "quantity_kind": "length",
+     "unit_code": "KM",
+     "symbol": "km"
+    },
+    {
+     "name": "fuel level",
+     "quantity_kind": "level",
+     "unit_code": "PERCENT",
+     "symbol": "%"
+    },
+    {
+     "name": "wheel vibration",
+     "quantity_kind": "vibration_acceleration",
+     "unit_code": "STD_G",
+     "symbol": "g"
+    },
+    {
+     "name": "door cycle count",
+     "quantity_kind": "count",
+     "unit_code": "ONE",
+     "symbol": "1"
+    },
+    {
+     "name": "traction energy",
+     "quantity_kind": "energy",
+     "unit_code": "KWH",
+     "symbol": "kWh"
+    },
+    {
+     "name": "state of charge",
+     "quantity_kind": "ratio",
+     "unit_code": "PERCENT",
+     "symbol": "%"
+    }
+   ]
+  },
+  {
+   "name": "Ports and logistics",
+   "measurements": [
+    {
+     "name": "hoist load",
+     "quantity_kind": "mass",
+     "unit_code": "T",
+     "symbol": "t"
+    },
+    {
+     "name": "hoist position",
+     "quantity_kind": "position",
+     "unit_code": "MM",
+     "symbol": "mm"
+    },
+    {
+     "name": "trolley speed",
+     "quantity_kind": "speed",
+     "unit_code": "M_PER_MIN",
+     "symbol": "m/min"
+    },
+    {
+     "name": "wind speed at boom",
+     "quantity_kind": "speed",
+     "unit_code": "M_PER_S",
+     "symbol": "m/s"
+    },
+    {
+     "name": "reefer container temperature",
+     "quantity_kind": "temperature",
+     "unit_code": "DEG_C",
+     "symbol": "degC"
+    },
+    {
+     "name": "crane motor current",
+     "quantity_kind": "current",
+     "unit_code": "A",
+     "symbol": "A"
+    },
+    {
+     "name": "moves per hour",
+     "quantity_kind": "event_rate",
+     "unit_code": "PER_H",
+     "symbol": "1/h"
+    },
+    {
+     "name": "vehicle position (latitude, longitude)",
+     "quantity_kind": "geographic_position",
+     "unit_code": "DEG",
+     "symbol": "deg"
+    },
+    {
+     "name": "shore power demand",
+     "quantity_kind": "active_power",
+     "unit_code": "KW",
+     "symbol": "kW"
+    },
+    {
+     "name": "energy",
+     "quantity_kind": "energy",
+     "unit_code": "KWH",
+     "symbol": "kWh"
+    },
+    {
+     "name": "hydraulic pressure",
+     "quantity_kind": "pressure",
+     "unit_code": "BAR",
+     "symbol": "bar"
+    },
+    {
+     "name": "twist-lock state",
+     "quantity_kind": "state",
+     "unit_code": "ONE",
+     "symbol": "1"
+    }
+   ]
+  }
+ ]
+}
