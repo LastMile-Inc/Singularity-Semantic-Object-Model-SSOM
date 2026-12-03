@@ -1,6 +1,6 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "$id": "https://ssom.dev/schema/identity-lifecycle-event.json",
+  "$id": "https://openssom.org/schema/identity-lifecycle-event.json",
   "title": "SSOM Identity Lifecycle Event",
   "description": "A time-bound identity-affecting event such as commissioning, decommissioning, replacement, recommissioning, relocation, tag reassignment, merge, split, or source-system migration.",
   "type": "object",

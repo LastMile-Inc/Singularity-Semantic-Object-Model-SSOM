@@ -1,6 +1,6 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "$id": "https://ssom.dev/schema/work-request.json",
+  "$id": "https://openssom.org/schema/work-request.json",
   "title": "SSOM Work Request",
   "description": "A governed request for work. A work request is not work execution.",
   "type": "object",

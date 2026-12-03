@@ -1,6 +1,6 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "$id": "https://ssom.dev/schema/relationship.json",
+  "$id": "https://openssom.org/schema/relationship.json",
   "title": "SSOM Relationship",
   "description": "Typed, directed, and optionally time-bounded relationships between SSOM entities, including equipment and device interactions.",
   "type": "object",

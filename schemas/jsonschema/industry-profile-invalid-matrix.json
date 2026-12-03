@@ -1,6 +1,6 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "$id": "https://ssom.dev/schema/industry-profile-invalid-matrix.json",
+  "$id": "https://openssom.org/schema/industry-profile-invalid-matrix.json",
   "title": "Industry Profile Invalid Coverage Matrix",
   "type": "object",
   "required": ["matrix_id", "profile_failures"],

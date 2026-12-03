@@ -1,6 +1,6 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "$id": "https://ssom.dev/schema/profile-origin-free-asset.json",
+  "$id": "https://openssom.org/schema/profile-origin-free-asset.json",
   "title": "SSOM Origin-free Release Profile: Asset",
   "description": "An Asset as released under the origin-free release profile: a token, a class, a lifecycle state, at most a registered model, and exactly the properties of its release group. It has no place for a name, a serial number, a tag, a place, an owner, or a grouping token. Unknown properties are rejected.",
   "allOf": [

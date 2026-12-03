@@ -1,6 +1,6 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "$id": "https://ssom.dev/schema/event.json",
+  "$id": "https://openssom.org/schema/event.json",
   "title": "SSOM Event",
   "description": "A time-bound operational occurrence, state transition, or detected change relevant to an Asset, System, Process Segment, Device, Condition, or operational context.",
   "type": "object",

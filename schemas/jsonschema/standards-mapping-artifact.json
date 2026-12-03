@@ -1,6 +1,6 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "$id": "https://ssom.dev/schema/standards-mapping-artifact.json",
+  "$id": "https://openssom.org/schema/standards-mapping-artifact.json",
   "title": "SSOM Standards Mapping Artifact",
   "description": "Structured standards crosswalk, mapping guidance, loss register, profile applicability, or standards claims artifact.",
   "type": "object",

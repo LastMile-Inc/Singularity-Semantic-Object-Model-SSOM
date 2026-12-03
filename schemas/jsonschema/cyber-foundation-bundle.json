@@ -1,6 +1,6 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "$id": "https://ssom.dev/schema/cyber-foundation-bundle.json",
+  "$id": "https://openssom.org/schema/cyber-foundation-bundle.json",
   "title": "SSOM OT Cybersecurity Foundation Bundle",
   "description": "Bounded OT cyber-context bundle for foundational asset, identity, topology, and posture semantics.",
   "type": "object",

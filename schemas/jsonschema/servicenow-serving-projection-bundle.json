@@ -1,6 +1,6 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "$id": "https://ssom.dev/schema/servicenow-serving-projection-bundle.json",
+  "$id": "https://openssom.org/schema/servicenow-serving-projection-bundle.json",
   "title": "SSOM ServiceNow Serving Projection Bundle",
   "description": "Curated SSOM projection surface for workflow and system-of-action platforms such as ServiceNow.",
   "type": "object",

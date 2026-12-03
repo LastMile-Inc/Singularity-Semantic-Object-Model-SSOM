@@ -1,6 +1,6 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "$id": "https://ssom.dev/schema/decision.json",
+  "$id": "https://openssom.org/schema/decision.json",
   "title": "SSOM Decision",
   "description": "An approval, rejection, deferral, selection, or override made by an authorized human or governed automated process.",
   "type": "object",

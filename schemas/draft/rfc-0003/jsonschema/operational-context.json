@@ -1,6 +1,6 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "$id": "https://ssom.dev/schema/operational-context.json",
+  "$id": "https://openssom.org/schema/operational-context.json",
   "title": "SSOM Operational Context",
   "description": "A bounded period of operation that records refer to in order to be understood: a batch, a lot, a step of a procedure, a production order, a shift, an operating mode, a trip, a maintenance window, or a test run. RFC-0002 section 5.9.",
   "type": "object",

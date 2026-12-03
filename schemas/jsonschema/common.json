@@ -1,6 +1,6 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "$id": "https://ssom.dev/schema/common.json",
+  "$id": "https://openssom.org/schema/common.json",
   "title": "SSOM Common Types",
   "type": "object",
   "$defs": {

@@ -1,6 +1,6 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "$id": "https://ssom.dev/schema/state-transition.json",
+  "$id": "https://openssom.org/schema/state-transition.json",
   "title": "SSOM State Transition",
   "description": "A change from one declared state to another with source, event time, valid time, confidence, and evidence.",
   "type": "object",

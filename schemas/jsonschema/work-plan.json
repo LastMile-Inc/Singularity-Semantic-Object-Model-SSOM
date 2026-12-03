@@ -1,6 +1,6 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "$id": "https://ssom.dev/schema/work-plan.json",
+  "$id": "https://openssom.org/schema/work-plan.json",
   "title": "SSOM Work Plan",
   "description": "A prepared plan for work execution including intended steps, parts, labor, interruption expectation, and verification approach.",
   "type": "object",

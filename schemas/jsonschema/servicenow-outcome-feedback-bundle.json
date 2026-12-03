@@ -1,6 +1,6 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "$id": "https://ssom.dev/schema/servicenow-outcome-feedback-bundle.json",
+  "$id": "https://openssom.org/schema/servicenow-outcome-feedback-bundle.json",
   "title": "ServiceNow Outcome Feedback Closure Bundle",
   "type": "object",
   "required": [

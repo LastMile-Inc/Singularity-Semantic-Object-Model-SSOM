@@ -1,6 +1,6 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "$id": "https://ssom.dev/schema/safety-foundation-bundle.json",
+  "$id": "https://openssom.org/schema/safety-foundation-bundle.json",
   "title": "SSOM Functional Safety Foundation Bundle",
   "description": "Bounded safety-context bundle for foundational safety semantics and traceability.",
   "type": "object",

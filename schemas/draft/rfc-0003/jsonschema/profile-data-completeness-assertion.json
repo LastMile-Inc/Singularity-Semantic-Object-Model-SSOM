@@ -1,6 +1,6 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "$id": "https://ssom.dev/schema/profile-data-completeness-assertion.json",
+  "$id": "https://openssom.org/schema/profile-data-completeness-assertion.json",
   "title": "SSOM Data Completeness Profile: Completeness Assertion",
   "description": "A Derived Assertion stating how many of the expected values of one periodic signal were received in one window.",
   "allOf": [

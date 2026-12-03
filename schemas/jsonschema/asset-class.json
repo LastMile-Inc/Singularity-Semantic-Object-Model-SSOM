@@ -1,6 +1,6 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "$id": "https://ssom.dev/schema/asset-class.json",
+  "$id": "https://openssom.org/schema/asset-class.json",
   "title": "SSOM Asset Class",
   "description": "A governed class or taxonomy concept for assets. An Asset class is not a serialized Asset instance.",
   "type": "object",

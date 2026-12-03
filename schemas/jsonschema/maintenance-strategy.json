@@ -1,6 +1,6 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "$id": "https://ssom.dev/schema/maintenance-strategy.json",
+  "$id": "https://openssom.org/schema/maintenance-strategy.json",
   "title": "SSOM Maintenance Strategy",
   "description": "A governed maintenance intent such as corrective, preventive, predictive, condition-based, or proof-test strategy.",
   "type": "object",

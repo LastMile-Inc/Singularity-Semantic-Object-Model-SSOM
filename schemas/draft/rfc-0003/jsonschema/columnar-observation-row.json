@@ -1,6 +1,6 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "$id": "https://ssom.dev/schema/columnar-observation-row.json",
+  "$id": "https://openssom.org/schema/columnar-observation-row.json",
   "title": "SSOM Columnar Binding: Observation Row",
   "description": "One stored row of the columnar binding. It holds only what varies from reading to reading. Everything else is read from the referenced Signal and processing context. Unknown columns are rejected.",
   "type": "object",

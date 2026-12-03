@@ -1,6 +1,6 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "$id": "https://ssom.dev/schema/failure-mode.json",
+  "$id": "https://openssom.org/schema/failure-mode.json",
   "title": "SSOM Failure Mode",
   "description": "A distinct way in which an asset or function fails. A failure mode is not the same as a failure mechanism or failure cause.",
   "type": "object",

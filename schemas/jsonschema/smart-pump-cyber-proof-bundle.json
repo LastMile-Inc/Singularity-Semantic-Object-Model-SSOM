@@ -1,6 +1,6 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "$id": "https://ssom.dev/schema/smart-pump-cyber-proof-bundle.json",
+  "$id": "https://openssom.org/schema/smart-pump-cyber-proof-bundle.json",
   "title": "Smart Pump Cyber-Aware Proof Bundle",
   "type": "object",
   "required": [

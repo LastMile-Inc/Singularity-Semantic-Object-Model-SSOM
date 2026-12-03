@@ -1,6 +1,6 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "$id": "https://ssom.dev/schema/failure-event.json",
+  "$id": "https://openssom.org/schema/failure-event.json",
   "title": "SSOM Failure Event",
   "description": "A time-bound loss or degradation event for an intended function, with explicit failure-mode anchoring and optional mechanism, cause, and interruption impacts.",
   "type": "object",

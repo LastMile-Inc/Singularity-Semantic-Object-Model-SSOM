@@ -1,6 +1,6 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "$id": "https://ssom.dev/schema/ai-comparability-proof-bundle.json",
+  "$id": "https://openssom.org/schema/ai-comparability-proof-bundle.json",
   "title": "Cross-Site AI Comparability Proof Bundle",
   "type": "object",
   "required": [
