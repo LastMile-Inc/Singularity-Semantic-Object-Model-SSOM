@@ -1,0 +1,72 @@
+{
+  "model_id": "urn:ssom:equipment-model:example-make-flow-transmitter-ft-900",
+  "display_name": "Example Make FT-900 flow transmitter",
+  "manufacturer_name": "Example Make",
+  "model_code": "FT-900",
+  "ssom_version": "1.1.0-draft",
+  "provenance": {
+    "source_platform": "eam",
+    "source_authority_id": "substation-engineering",
+    "source_reference": "eam:model:FT-900",
+    "lineage_id": "lin-model-ft-900",
+    "ingest_time": "2028-11-16T05:00:00Z",
+    "processing_time": "2028-11-16T05:00:01Z"
+  },
+  "attribute_assertions": [
+    {
+      "attribute_code": "manufacturer_product_type",
+      "value": "FT-900",
+      "asserted_by": "manufacturer_nameplate",
+      "valid_from": "2024-01-01T00:00:00Z",
+      "confidence": 0.99,
+      "dictionary_reference": {
+        "scheme": "irdi",
+        "identifier": "9999/9///99999#XAA001#001"
+      }
+    },
+    {
+      "attribute_code": "hardware_version",
+      "value": "C",
+      "asserted_by": "manufacturer_nameplate",
+      "valid_from": "2024-01-01T00:00:00Z",
+      "confidence": 0.99,
+      "dictionary_reference": {
+        "scheme": "irdi",
+        "identifier": "9999/9///99999#XAA002#001"
+      }
+    },
+    {
+      "attribute_code": "firmware_version",
+      "value": "3.1.0",
+      "asserted_by": "manufacturer_nameplate",
+      "valid_from": "2024-01-01T00:00:00Z",
+      "confidence": 0.99,
+      "dictionary_reference": {
+        "scheme": "irdi",
+        "identifier": "9999/9///99999#XAA003#001"
+      }
+    },
+    {
+      "attribute_code": "software_version",
+      "value": "2.4",
+      "asserted_by": "manufacturer_nameplate",
+      "valid_from": "2024-01-01T00:00:00Z",
+      "confidence": 0.99,
+      "dictionary_reference": {
+        "scheme": "irdi",
+        "identifier": "9999/9///99999#XAA004#001"
+      }
+    },
+    {
+      "attribute_code": "manufacturer_product_family",
+      "value": "FT",
+      "asserted_by": "manufacturer_nameplate",
+      "valid_from": "2024-01-01T00:00:00Z",
+      "confidence": 0.99,
+      "dictionary_reference": {
+        "scheme": "irdi",
+        "identifier": "9999/9///99999#XAA005#001"
+      }
+    }
+  ]
+}

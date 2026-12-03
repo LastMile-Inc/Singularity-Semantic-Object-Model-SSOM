@@ -1,0 +1,83 @@
+{
+  "signals": [
+    {
+      "signal_id": "urn:ssom:signal:t4-load-fifteen-minute",
+      "ssom_version": "1.1.0-draft",
+      "subject_ref": "urn:ssom:asset:sub132-transformer-t4",
+      "metric": "load",
+      "display_name": "Transformer T4 load, fifteen-minute series",
+      "quantity_kind": "apparent_power",
+      "signal_context": {
+        "measurement_target_ref": "urn:ssom:asset:sub132-transformer-t4",
+        "source_signal_ref": "modbus:GW-A2:unit=1:hr:41211",
+        "engineering_unit": {
+          "unit_code": "MVA",
+          "vocabulary_id": "ssom-core-quantity-kind-unit-vocabulary",
+          "symbol": "MVA"
+        },
+        "sampling_interval": "PT15M",
+        "aggregation_method": "average",
+        "signal_role": "measured",
+        "value_kind": "interval",
+        "reporting": {
+          "mode": "periodic",
+          "expected_interval": "PT15M"
+        }
+      },
+      "source_identifier_assignments": [],
+      "state_lineage": {
+        "valid_from": "2020-10-06T00:00:00Z"
+      },
+      "confidence": 0.99,
+      "provenance": {
+        "source_platform": "signal_binding_registry",
+        "source_authority_id": "substation-engineering",
+        "source_reference": "signal:t4-top-oil-temperature-v2",
+        "lineage_id": "lin-t4-top-oil-temperature-v2",
+        "ingest_time": "2028-11-16T05:00:00Z",
+        "processing_time": "2028-11-16T05:00:00Z"
+      }
+    }
+  ],
+  "derived_assertions": [
+    {
+      "assertion_id": "urn:ssom:assertion:t4-load-completeness-20281116",
+      "semantic_truth_state": "derived_assertion",
+      "ssom_version": "1.1.0-draft",
+      "assertion_type": "data_completeness",
+      "subject_ref": "urn:ssom:asset:sub132-transformer-t4",
+      "asserted_property": "reading_completeness:loading_mva",
+      "asserted_value": {
+        "signal_ref": "urn:ssom:signal:t4-load-fifteen-minute",
+        "window_start": "2028-11-16T05:00:00Z",
+        "window_end": "2028-11-17T05:00:00Z",
+        "expected_interval": "PT15M",
+        "expected_count": 96,
+        "received_count": 96,
+        "quarantined_count": 0,
+        "late_count": 0
+      },
+      "derived_at": "2028-11-17T05:00:30Z",
+      "evidence_refs": [
+        "urn:ssom:record:t4-load-20281116t050000z",
+        "urn:ssom:record:t4-load-20281117t045500z"
+      ],
+      "derivation_method": "count_of_accepted_observations_against_expected_interval@completeness-1.0.0",
+      "confidence": 1.0,
+      "provenance": {
+        "source_platform": "calc_engine",
+        "source_authority_id": "site-data-platform",
+        "source_reference": "calc:completeness:t4:loading_mva",
+        "lineage_id": "lin-t4-load-completeness-20281116",
+        "ingest_time": "2028-11-17T05:00:30Z",
+        "processing_time": "2028-11-17T05:00:30Z"
+      },
+      "temporal_integrity": {
+        "event_time": "2028-11-17T05:00:00Z",
+        "receive_time": "2028-11-17T05:00:30Z",
+        "processing_time": "2028-11-17T05:00:30Z",
+        "delivery_classification": "reconstructed"
+      }
+    }
+  ]
+}

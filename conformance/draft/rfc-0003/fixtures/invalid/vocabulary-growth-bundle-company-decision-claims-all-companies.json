@@ -1,0 +1,385 @@
+{
+  "observations": [
+    {
+      "record_id": "urn:ssom:record:line-a-vfd3-hr40021-20281113t211003z-raw",
+      "semantic_truth_state": "observation",
+      "ssom_version": "1.1.0-draft",
+      "subject_ref": "urn:ssom:asset:line-a-belt-drive-vfd-3",
+      "metric": "holding_register_40021",
+      "value": 1475,
+      "event_time": "2028-11-13T21:10:03Z",
+      "quality": {
+        "status": "uncertain",
+        "validation_status": "partial",
+        "reasons": [
+          "unit_not_stated_by_source",
+          "quality_not_reported_by_protocol"
+        ]
+      },
+      "original_measurement": {
+        "source_value": 1475,
+        "source_unit_state": "not_stated",
+        "source_timestamp": "2028-11-13T21:10:03Z",
+        "source_representation": "numeric_scalar"
+      },
+      "measurement_quality": {
+        "quality_code": "degraded",
+        "communication_quality": "good",
+        "validity_status": "suspect",
+        "missing_data_state": "present",
+        "stale_data_state": "fresh"
+      },
+      "comparability": {
+        "comparable": false,
+        "comparable_view_eligible": false,
+        "reason": "unit_not_stated_by_source"
+      },
+      "signal_context": {
+        "measurement_target_ref": "urn:ssom:asset:line-a-belt-drive-vfd-3",
+        "source_device_ref": "urn:ssom:asset:line-a-belt-drive-vfd-3",
+        "source_signal_ref": "src:line-a-vfd3-hr40021-20281113t211003z-raw",
+        "sampling_interval": "PT1S",
+        "aggregation_method": "raw_sample"
+      },
+      "time_synchronization_context": {
+        "source_timestamp": "2028-11-13T21:10:03Z",
+        "ingestion_timestamp": "2028-11-13T21:10:03Z",
+        "clock_source_context": "connector_host_clock_at_poll",
+        "ordering_state": "in_order"
+      },
+      "provenance": {
+        "source_platform": "edge_connector",
+        "source_authority_id": "connector-line-a",
+        "source_reference": "src:line-a-vfd3-hr40021-20281113t211003z-raw",
+        "lineage_id": "lin-line-a-vfd3-hr40021-20281113t211003z-raw",
+        "ingest_time": "2028-11-13T21:10:03Z",
+        "processing_time": "2028-11-13T21:10:03Z"
+      },
+      "temporal_integrity": {
+        "event_time": "2028-11-13T21:10:03Z",
+        "receive_time": "2028-11-13T21:10:03Z",
+        "processing_time": "2028-11-13T21:10:03Z",
+        "delivery_classification": "live",
+        "time_confidence": 0.6
+      }
+    },
+    {
+      "record_id": "urn:ssom:record:line-a-vfd3-hr40021-20281120t060000z",
+      "semantic_truth_state": "observation",
+      "ssom_version": "1.1.0-draft",
+      "subject_ref": "urn:ssom:asset:line-a-belt-drive-vfd-3",
+      "metric": "holding_register_40021",
+      "value": 1502,
+      "event_time": "2028-11-20T06:00:00Z",
+      "quality": {
+        "status": "good",
+        "validation_status": "valid"
+      },
+      "original_measurement": {
+        "source_value": 1502,
+        "source_unit_state": "supplied_by_mapping",
+        "source_timestamp": "2028-11-20T06:00:00Z",
+        "source_representation": "numeric_scalar"
+      },
+      "measurement_quality": {
+        "quality_code": "degraded",
+        "communication_quality": "good",
+        "validity_status": "suspect",
+        "missing_data_state": "present",
+        "stale_data_state": "fresh"
+      },
+      "comparability": {
+        "comparable": true,
+        "comparable_view_eligible": false,
+        "reason": "comparable_within_company_only"
+      },
+      "signal_context": {
+        "measurement_target_ref": "urn:ssom:asset:line-a-belt-drive-vfd-3",
+        "source_device_ref": "urn:ssom:asset:line-a-belt-drive-vfd-3",
+        "source_signal_ref": "src:line-a-vfd3-hr40021-20281120t060000z",
+        "sampling_interval": "PT1S",
+        "aggregation_method": "raw_sample"
+      },
+      "time_synchronization_context": {
+        "source_timestamp": "2028-11-20T06:00:00Z",
+        "ingestion_timestamp": "2028-11-20T06:00:00Z",
+        "clock_source_context": "connector_host_clock_at_poll",
+        "ordering_state": "in_order"
+      },
+      "provenance": {
+        "source_platform": "edge_connector",
+        "source_authority_id": "connector-line-a",
+        "source_reference": "src:line-a-vfd3-hr40021-20281120t060000z",
+        "lineage_id": "lin-line-a-vfd3-hr40021-20281120t060000z",
+        "ingest_time": "2028-11-20T06:00:00Z",
+        "processing_time": "2028-11-20T06:00:00Z",
+        "mapping_package_id": "orgc-example-make-vfd-x200-register-map",
+        "mapping_version": "1"
+      },
+      "temporal_integrity": {
+        "event_time": "2028-11-20T06:00:00Z",
+        "receive_time": "2028-11-20T06:00:00Z",
+        "processing_time": "2028-11-20T06:00:00Z",
+        "delivery_classification": "live",
+        "time_confidence": 0.6
+      },
+      "canonical_measurement": {
+        "quantity_kind": "frequency",
+        "canonical_value": 15.02,
+        "canonical_unit": {
+          "unit_code": "HZ",
+          "vocabulary_id": "ssom-core-quantity-kind-unit-vocabulary",
+          "symbol": "Hz"
+        }
+      },
+      "conversion_lineage": {
+        "source_unit": {
+          "unit_code": "raw_register_count",
+          "vocabulary_id": "urn:ssom:ext:example-make:vfd-x200:raw"
+        },
+        "canonical_unit": {
+          "unit_code": "HZ",
+          "vocabulary_id": "ssom-core-quantity-kind-unit-vocabulary",
+          "symbol": "Hz"
+        },
+        "formula_reference": "source_value * 0.01",
+        "conversion_method": "vocabulary_mapping_value_transform",
+        "conversion_service": "orgc-example-make-vfd-x200-register-map",
+        "conversion_version": "1",
+        "conversion_timestamp": "2028-11-20T06:00:00Z"
+      }
+    },
+    {
+      "record_id": "urn:ssom:record:line-a-vfd3-hr40021-20281113t211003z-read-under-map-v1",
+      "semantic_truth_state": "observation",
+      "ssom_version": "1.1.0-draft",
+      "subject_ref": "urn:ssom:asset:line-a-belt-drive-vfd-3",
+      "metric": "holding_register_40021",
+      "value": 1475,
+      "event_time": "2028-11-13T21:10:03Z",
+      "quality": {
+        "status": "good",
+        "validation_status": "valid"
+      },
+      "original_measurement": {
+        "source_value": 1475,
+        "source_unit_state": "supplied_by_mapping",
+        "source_timestamp": "2028-11-13T21:10:03Z",
+        "source_representation": "numeric_scalar"
+      },
+      "measurement_quality": {
+        "quality_code": "degraded",
+        "communication_quality": "good",
+        "validity_status": "suspect",
+        "missing_data_state": "present",
+        "stale_data_state": "fresh"
+      },
+      "comparability": {
+        "comparable": true,
+        "comparable_view_eligible": false,
+        "reason": "comparable_within_company_only"
+      },
+      "signal_context": {
+        "measurement_target_ref": "urn:ssom:asset:line-a-belt-drive-vfd-3",
+        "source_device_ref": "urn:ssom:asset:line-a-belt-drive-vfd-3",
+        "source_signal_ref": "src:line-a-vfd3-hr40021-20281113t211003z-raw",
+        "sampling_interval": "PT1S",
+        "aggregation_method": "raw_sample"
+      },
+      "time_synchronization_context": {
+        "source_timestamp": "2028-11-13T21:10:03Z",
+        "ingestion_timestamp": "2028-11-13T21:10:03Z",
+        "clock_source_context": "connector_host_clock_at_poll",
+        "ordering_state": "in_order"
+      },
+      "provenance": {
+        "source_platform": "edge_connector",
+        "source_authority_id": "connector-line-a",
+        "source_reference": "src:line-a-vfd3-hr40021-20281113t211003z-raw",
+        "lineage_id": "lin-line-a-vfd3-hr40021-20281113t211003z-read-under-map-v1",
+        "ingest_time": "2028-11-13T21:10:03Z",
+        "processing_time": "2028-11-13T21:10:03Z",
+        "mapping_package_id": "orgc-example-make-vfd-x200-register-map",
+        "mapping_version": "1"
+      },
+      "temporal_integrity": {
+        "event_time": "2028-11-13T21:10:03Z",
+        "receive_time": "2028-11-13T21:10:03Z",
+        "processing_time": "2028-11-13T21:10:03Z",
+        "delivery_classification": "live",
+        "time_confidence": 0.6
+      },
+      "canonical_measurement": {
+        "quantity_kind": "frequency",
+        "canonical_value": 14.75,
+        "canonical_unit": {
+          "unit_code": "HZ",
+          "vocabulary_id": "ssom-core-quantity-kind-unit-vocabulary",
+          "symbol": "Hz"
+        }
+      },
+      "conversion_lineage": {
+        "source_unit": {
+          "unit_code": "raw_register_count",
+          "vocabulary_id": "urn:ssom:ext:example-make:vfd-x200:raw"
+        },
+        "canonical_unit": {
+          "unit_code": "HZ",
+          "vocabulary_id": "ssom-core-quantity-kind-unit-vocabulary",
+          "symbol": "Hz"
+        },
+        "formula_reference": "source_value * 0.01",
+        "conversion_method": "vocabulary_mapping_value_transform",
+        "conversion_service": "orgc-example-make-vfd-x200-register-map",
+        "conversion_version": "1",
+        "conversion_timestamp": "2028-11-13T21:10:03Z"
+      },
+      "state_lineage": {
+        "valid_from": "2028-11-13T21:10:03Z",
+        "correction_of_ref": "urn:ssom:record:line-a-vfd3-hr40021-20281113t211003z-raw"
+      }
+    }
+  ],
+  "source_assertions": [
+    {
+      "assertion_id": "urn:ssom:assertion:orgc-vfd-x200-register-map-statement",
+      "semantic_truth_state": "source_assertion",
+      "ssom_version": "1.1.0-draft",
+      "assertion_type": "vocabulary_statement",
+      "subject_ref": "urn:ssom:asset:line-a-belt-drive-vfd-3",
+      "asserted_property": "register_meaning",
+      "asserted_value": {
+        "register": "holding_register_40021",
+        "meaning": "output_frequency",
+        "scale": 0.01,
+        "unit": "Hz",
+        "document": "vendor_register_map_revision_c_table_4"
+      },
+      "asserted_by": "urn:orgc:user:controls-engineer-2",
+      "asserted_at": "2028-11-18T10:00:00Z",
+      "assertion_state": "reported",
+      "confidence": 0.9,
+      "evidence_refs": [
+        "urn:ssom:record:line-a-vfd3-hr40021-20281113t211003z-raw"
+      ],
+      "provenance": {
+        "source_platform": "vocabulary_review",
+        "source_authority_id": "vocabulary-review",
+        "source_reference": "assert:orgc-vfd-x200-register-map-statement",
+        "lineage_id": "lin-assert-orgc-vfd-x200-register-map-statement",
+        "ingest_time": "2028-11-18T10:00:00Z",
+        "processing_time": "2028-11-18T10:00:00Z"
+      },
+      "temporal_integrity": {
+        "event_time": "2028-11-18T10:00:00Z",
+        "source_time": "2028-11-18T10:00:00Z",
+        "receive_time": "2028-11-18T10:00:00Z",
+        "processing_time": "2028-11-18T10:00:00Z",
+        "delivery_classification": "manual_entry"
+      },
+      "state_lineage": {
+        "valid_from": "2028-11-18T10:00:00Z"
+      }
+    }
+  ],
+  "decisions": [
+    {
+      "decision_id": "urn:ssom:decision:orgc-accept-vfd-x200-hr40021",
+      "semantic_truth_state": "decision",
+      "ssom_version": "1.1.0-draft",
+      "decision_type": "vocabulary_mapping_decision",
+      "decision_status": "approved",
+      "subject_ref": "urn:ssom:asset:line-a-belt-drive-vfd-3",
+      "context_refs": [
+        "urn:ssom:vocabulary-mapping:orgc-vfd-x200-hr40021"
+      ],
+      "evidence_refs": [
+        "urn:ssom:vocabulary-mapping:orgc-vfd-x200-hr40021",
+        "urn:ssom:assertion:orgc-vfd-x200-register-map-statement"
+      ],
+      "decision_actor": "urn:orgc:user:data-steward-1",
+      "decision_authority": {
+        "authority_id": "urn:orgc:user:data-steward-1",
+        "authority_type": "human",
+        "authority_scope": "company"
+      },
+      "rationale": "register_meaning_confirmed_against_vendor_document_and_drive_display",
+      "decision_time": "2028-11-19T15:00:00Z",
+      "provenance": {
+        "source_platform": "vocabulary_review",
+        "source_authority_id": "vocabulary-review",
+        "source_reference": "dec:orgc-accept-vfd-x200-hr40021",
+        "lineage_id": "lin-decision-orgc-accept-vfd-x200-hr40021",
+        "ingest_time": "2028-11-19T15:00:00Z",
+        "processing_time": "2028-11-19T15:00:00Z"
+      },
+      "temporal_integrity": {
+        "event_time": "2028-11-19T15:00:00Z",
+        "source_time": "2028-11-19T15:00:00Z",
+        "receive_time": "2028-11-19T15:00:00Z",
+        "processing_time": "2028-11-19T15:00:00Z",
+        "delivery_classification": "manual_entry"
+      },
+      "state_lineage": {
+        "valid_from": "2028-11-19T15:00:00Z"
+      }
+    }
+  ],
+  "vocabulary_mappings": [
+    {
+      "mapping_id": "urn:ssom:vocabulary-mapping:orgc-vfd-x200-hr40021",
+      "ssom_version": "1.1.0-draft",
+      "term_kind": "signal_metric",
+      "local_term": {
+        "scope": {
+          "scope_type": "vendor_product",
+          "scope_value": "example-make:vfd-x200"
+        },
+        "value": "holding_register_40021",
+        "record_refs": [
+          "urn:ssom:record:line-a-vfd3-hr40021-20281113t211003z-raw"
+        ]
+      },
+      "target": {
+        "target_state": "registered_term",
+        "registry_id": "ssom-core-quantity-kind-unit-vocabulary",
+        "registry_version": "1.1.0-draft",
+        "code": "frequency"
+      },
+      "method": "rule",
+      "evidence_refs": [
+        "urn:ssom:assertion:orgc-vfd-x200-register-map-statement"
+      ],
+      "confidence": 0.95,
+      "mapping_status": "accepted",
+      "comparability_scope": "across_companies",
+      "mapping_package_id": "orgc-example-make-vfd-x200-register-map",
+      "mapping_version": "1",
+      "valid_from": "2026-01-01T00:00:00Z",
+      "provenance": {
+        "source_platform": "vocabulary_review",
+        "source_authority_id": "vocabulary-review",
+        "source_reference": "map:orgc-vfd-x200-hr40021",
+        "lineage_id": "lin-map-orgc-vfd-x200-hr40021",
+        "ingest_time": "2028-11-19T15:00:00Z",
+        "processing_time": "2028-11-19T15:00:00Z"
+      },
+      "rule_ref": {
+        "rule_id": "example-make-vfd-x200-register-map",
+        "rule_version": "1"
+      },
+      "mapping_relation": "exact",
+      "decision_ref": "urn:ssom:decision:orgc-accept-vfd-x200-hr40021",
+      "value_transform": {
+        "scale": 0.01,
+        "offset": 0,
+        "unit": {
+          "unit_code": "HZ",
+          "vocabulary_id": "ssom-core-quantity-kind-unit-vocabulary",
+          "symbol": "Hz"
+        },
+        "quantity_kind": "frequency"
+      }
+    }
+  ]
+}

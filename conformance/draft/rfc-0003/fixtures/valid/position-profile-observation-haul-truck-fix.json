@@ -1,0 +1,35 @@
+{
+  "record_id": "urn:ssom:record:ht212-position-20281113t211000z",
+  "semantic_truth_state": "observation",
+  "ssom_version": "1.1.0-draft",
+  "subject_ref": "urn:ssom:asset:pit-north-haul-truck-212",
+  "metric": "geographic_position",
+  "value": {
+    "latitude": -23.36071,
+    "longitude": 119.67244,
+    "altitude_m": 712.4,
+    "crs": "EPSG:4326",
+    "horizontal_accuracy_m": 1.8,
+    "heading_deg": 214.0,
+    "fix_type": "gnss"
+  },
+  "event_time": "2028-11-13T21:10:00Z",
+  "quality": {
+    "status": "good",
+    "validation_status": "valid"
+  },
+  "provenance": {
+    "source_platform": "fleet_management",
+    "source_authority_id": "pit-north-fms",
+    "source_reference": "fms:HT212:gnss",
+    "lineage_id": "lin-ht212-gnss-fix-20281113t211000z",
+    "ingest_time": "2028-11-13T21:10:02Z",
+    "processing_time": "2028-11-13T21:10:03Z"
+  },
+  "temporal_integrity": {
+    "event_time": "2028-11-13T21:10:00Z",
+    "receive_time": "2028-11-13T21:10:02Z",
+    "processing_time": "2028-11-13T21:10:03Z",
+    "delivery_classification": "live"
+  }
+}

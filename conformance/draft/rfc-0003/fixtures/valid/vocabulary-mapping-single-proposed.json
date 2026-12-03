@@ -1,0 +1,37 @@
+{
+  "mapping_id": "urn:ssom:vocabulary-mapping:orgd-tank-class",
+  "ssom_version": "1.1.0-draft",
+  "term_kind": "asset_class",
+  "local_term": {
+    "scope": {
+      "scope_type": "company",
+      "scope_value": "orgd"
+    },
+    "value": "recirculating_culture_tank",
+    "record_refs": [
+      "urn:ssom:asset-class:orgd-recirculating-culture-tank"
+    ]
+  },
+  "target": {
+    "target_state": "proposed_new_term",
+    "proposed_code": "recirculating_culture_tank"
+  },
+  "method": "person",
+  "evidence_refs": [
+    "urn:ssom:assertion:orgd-tank-class-statement"
+  ],
+  "confidence": 0.9,
+  "mapping_status": "proposed",
+  "comparability_scope": "none",
+  "mapping_package_id": "orgd-vocabulary",
+  "mapping_version": "1",
+  "valid_from": "2029-01-12T08:00:00Z",
+  "provenance": {
+    "source_platform": "vocabulary_review",
+    "source_authority_id": "vocabulary-review",
+    "source_reference": "map:orgd-tank-class",
+    "lineage_id": "lin-map-orgd-tank-class",
+    "ingest_time": "2029-01-12T09:00:00Z",
+    "processing_time": "2029-01-12T09:00:00Z"
+  }
+}

@@ -1,0 +1,257 @@
+{
+  "asset_classes": [
+    {
+      "class_id": "urn:ssom:asset-class:orgd-recirculating-culture-tank",
+      "display_name": "Recirculating culture tank",
+      "class_scheme": "urn:ssom:ext:orgd:aquaculture",
+      "class_code": "recirculating_culture_tank",
+      "ssom_version": "1.1.0-draft",
+      "provenance": {
+        "source_platform": "company_asset_register",
+        "source_authority_id": "orgd-asset-register",
+        "source_reference": "class:recirculating_culture_tank",
+        "lineage_id": "lin-class-recirculating_culture_tank",
+        "ingest_time": "2029-01-12T07:55:00Z",
+        "processing_time": "2029-01-12T07:55:00Z"
+      }
+    }
+  ],
+  "observations": [
+    {
+      "record_id": "urn:ssom:record:orgd-tank3-salinity-20290112t080000z",
+      "semantic_truth_state": "observation",
+      "ssom_version": "1.1.0-draft",
+      "subject_ref": "urn:ssom:asset:orgd-hatchery-tank-3",
+      "metric": "tank3/water/salinity",
+      "value": 31.4,
+      "event_time": "2029-01-12T08:00:00Z",
+      "quality": {
+        "status": "uncertain",
+        "validation_status": "partial",
+        "reasons": [
+          "quantity_kind_not_in_shared_vocabulary"
+        ]
+      },
+      "original_measurement": {
+        "source_value": 31.4,
+        "source_unit_state": "stated",
+        "source_timestamp": "2029-01-12T08:00:00Z",
+        "source_representation": "numeric_scalar",
+        "source_unit": {
+          "unit_code": "PSU",
+          "vocabulary_id": "urn:ssom:ext:orgd:source-units",
+          "symbol": "PSU"
+        }
+      },
+      "measurement_quality": {
+        "quality_code": "degraded",
+        "communication_quality": "good",
+        "validity_status": "suspect",
+        "missing_data_state": "present",
+        "stale_data_state": "fresh"
+      },
+      "comparability": {
+        "comparable": false,
+        "comparable_view_eligible": false,
+        "reason": "quantity_kind_not_in_shared_vocabulary"
+      },
+      "signal_context": {
+        "measurement_target_ref": "urn:ssom:asset:orgd-hatchery-tank-3",
+        "source_device_ref": "urn:ssom:asset:orgd-hatchery-tank-3",
+        "source_signal_ref": "src:orgd-tank3-salinity-20290112t080000z",
+        "sampling_interval": "PT1S",
+        "aggregation_method": "raw_sample"
+      },
+      "time_synchronization_context": {
+        "source_timestamp": "2029-01-12T08:00:00Z",
+        "ingestion_timestamp": "2029-01-12T08:00:00Z",
+        "clock_source_context": "connector_host_clock_at_poll",
+        "ordering_state": "in_order"
+      },
+      "provenance": {
+        "source_platform": "edge_connector",
+        "source_authority_id": "connector-line-a",
+        "source_reference": "src:orgd-tank3-salinity-20290112t080000z",
+        "lineage_id": "lin-orgd-tank3-salinity-20290112t080000z",
+        "ingest_time": "2029-01-12T08:00:00Z",
+        "processing_time": "2029-01-12T08:00:00Z"
+      },
+      "temporal_integrity": {
+        "event_time": "2029-01-12T08:00:00Z",
+        "receive_time": "2029-01-12T08:00:00Z",
+        "processing_time": "2029-01-12T08:00:00Z",
+        "delivery_classification": "live",
+        "time_confidence": 0.6
+      }
+    }
+  ],
+  "inferences": [
+    {
+      "inference_id": "urn:ssom:inference:orgd-salinity-kind-suggestion",
+      "semantic_truth_state": "inference",
+      "ssom_version": "1.1.0-draft",
+      "inference_type": "vocabulary_mapping_suggestion",
+      "subject_ref": "urn:ssom:asset:orgd-hatchery-tank-3",
+      "conclusion": {
+        "suggested_term_kind": "quantity_kind",
+        "suggested_code": "salinity",
+        "nearest_registered_terms": [
+          "electrical_conductivity",
+          "concentration"
+        ],
+        "reason": "metric_name_and_source_unit"
+      },
+      "evidence_refs": [
+        "urn:ssom:record:orgd-tank3-salinity-20290112t080000z"
+      ],
+      "derivation_method": "name_and_unit_similarity_against_shared_vocabulary",
+      "confidence": 0.62,
+      "responsible_party": {
+        "model_id": "vocabulary-suggester",
+        "model_version": "0.1.0"
+      },
+      "inferred_at": "2029-01-12T08:05:00Z",
+      "provenance": {
+        "source_platform": "vocabulary_suggester",
+        "source_authority_id": "vocabulary-suggester",
+        "source_reference": "inf:orgd-salinity-kind-suggestion",
+        "lineage_id": "lin-inf-orgd-salinity-kind-suggestion",
+        "ingest_time": "2029-01-12T08:05:00Z",
+        "processing_time": "2029-01-12T08:05:00Z"
+      },
+      "temporal_integrity": {
+        "event_time": "2029-01-12T08:05:00Z",
+        "source_time": "2029-01-12T08:05:00Z",
+        "receive_time": "2029-01-12T08:05:00Z",
+        "processing_time": "2029-01-12T08:05:00Z",
+        "delivery_classification": "reconstructed"
+      },
+      "state_lineage": {
+        "valid_from": "2029-01-12T08:05:00Z"
+      }
+    }
+  ],
+  "source_assertions": [
+    {
+      "assertion_id": "urn:ssom:assertion:orgd-tank-class-statement",
+      "semantic_truth_state": "source_assertion",
+      "ssom_version": "1.1.0-draft",
+      "assertion_type": "vocabulary_statement",
+      "subject_ref": "urn:ssom:asset-class:orgd-recirculating-culture-tank",
+      "asserted_property": "asset_class_meaning",
+      "asserted_value": {
+        "local_class": "recirculating_culture_tank",
+        "nearest_registered_class": "not_found"
+      },
+      "asserted_by": "urn:orgd:user:process-engineer-1",
+      "asserted_at": "2029-01-12T09:00:00Z",
+      "assertion_state": "reported",
+      "confidence": 0.9,
+      "evidence_refs": [
+        "urn:ssom:record:orgd-tank3-salinity-20290112t080000z"
+      ],
+      "provenance": {
+        "source_platform": "vocabulary_review",
+        "source_authority_id": "vocabulary-review",
+        "source_reference": "assert:orgd-tank-class-statement",
+        "lineage_id": "lin-assert-orgd-tank-class-statement",
+        "ingest_time": "2029-01-12T09:00:00Z",
+        "processing_time": "2029-01-12T09:00:00Z"
+      },
+      "temporal_integrity": {
+        "event_time": "2029-01-12T09:00:00Z",
+        "source_time": "2029-01-12T09:00:00Z",
+        "receive_time": "2029-01-12T09:00:00Z",
+        "processing_time": "2029-01-12T09:00:00Z",
+        "delivery_classification": "manual_entry"
+      },
+      "state_lineage": {
+        "valid_from": "2029-01-12T09:00:00Z"
+      }
+    }
+  ],
+  "vocabulary_mappings": [
+    {
+      "mapping_id": "urn:ssom:vocabulary-mapping:orgd-salinity-kind",
+      "ssom_version": "1.1.0-draft",
+      "term_kind": "quantity_kind",
+      "local_term": {
+        "scope": {
+          "scope_type": "company",
+          "scope_value": "orgd"
+        },
+        "value": "salinity (PSU)",
+        "record_refs": [
+          "urn:ssom:record:orgd-tank3-salinity-20290112t080000z"
+        ]
+      },
+      "target": {
+        "target_state": "proposed_new_term",
+        "proposed_code": "salinity",
+        "proposed_registry_id": "ssom-core-quantity-kind-unit-vocabulary",
+        "external_references": [
+          {
+            "scheme": "qudt_unit",
+            "identifier": "http://qudt.org/vocab/unit/PSU"
+          }
+        ]
+      },
+      "method": "machine_suggestion",
+      "evidence_refs": [
+        "urn:ssom:inference:orgd-salinity-kind-suggestion",
+        "urn:ssom:record:orgd-tank3-salinity-20290112t080000z"
+      ],
+      "confidence": 0.62,
+      "mapping_status": "proposed",
+      "comparability_scope": "within_company",
+      "mapping_package_id": "orgd-vocabulary",
+      "mapping_version": "1",
+      "valid_from": "2029-01-12T08:00:00Z",
+      "provenance": {
+        "source_platform": "vocabulary_review",
+        "source_authority_id": "vocabulary-review",
+        "source_reference": "map:orgd-salinity-kind",
+        "lineage_id": "lin-map-orgd-salinity-kind",
+        "ingest_time": "2029-01-12T08:05:00Z",
+        "processing_time": "2029-01-12T08:05:00Z"
+      }
+    },
+    {
+      "mapping_id": "urn:ssom:vocabulary-mapping:orgd-tank-class",
+      "ssom_version": "1.1.0-draft",
+      "term_kind": "asset_class",
+      "local_term": {
+        "scope": {
+          "scope_type": "company",
+          "scope_value": "orgd"
+        },
+        "value": "recirculating_culture_tank",
+        "record_refs": [
+          "urn:ssom:asset-class:orgd-recirculating-culture-tank"
+        ]
+      },
+      "target": {
+        "target_state": "proposed_new_term",
+        "proposed_code": "recirculating_culture_tank"
+      },
+      "method": "person",
+      "evidence_refs": [
+        "urn:ssom:assertion:orgd-tank-class-statement"
+      ],
+      "confidence": 0.9,
+      "mapping_status": "proposed",
+      "comparability_scope": "none",
+      "mapping_package_id": "orgd-vocabulary",
+      "mapping_version": "1",
+      "valid_from": "2029-01-12T08:00:00Z",
+      "provenance": {
+        "source_platform": "vocabulary_review",
+        "source_authority_id": "vocabulary-review",
+        "source_reference": "map:orgd-tank-class",
+        "lineage_id": "lin-map-orgd-tank-class",
+        "ingest_time": "2029-01-12T09:00:00Z",
+        "processing_time": "2029-01-12T09:00:00Z"
+      }
+    }
+  ]
+}

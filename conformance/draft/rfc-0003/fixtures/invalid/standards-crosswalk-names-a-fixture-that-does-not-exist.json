@@ -1,0 +1,97 @@
+{
+  "artifact_id": "urn:ssom:standards-mapping:crosswalk-matrix:rfc-0003-draft-invalid",
+  "artifact_type": "crosswalk_matrix",
+  "artifact_version": "1.1.0-draft",
+  "ssom_version": "1.1.0-draft",
+  "primary_source_refs": [
+    {
+      "source_id": "ucum-essence",
+      "organization": "Regenstrief Institute / UCUM Organization",
+      "title": "ucum-essence.xml, revision date 2024-06-17",
+      "url": "https://github.com/ucum-org/ucum/blob/main/ucum-essence.xml",
+      "note": "public_file_read; sha256: dfccea1b5dc284245ebae97edd1dc03c45864da4e87df55bc9851797b4fd0b61; commit: e6660c5745d460c2f5e98675594f7ae9c8efc2a3; retrieved: 2026-12-03"
+    },
+    {
+      "source_id": "ucum-spec",
+      "organization": "UCUM Organization",
+      "title": "The Unified Code for Units of Measure",
+      "url": "https://ucum.org/ucum",
+      "note": "public_page_read; retrieved: 2026-12-03"
+    }
+  ],
+  "standards_areas": [
+    {
+      "standard_id": "ucum",
+      "standard_label": "UCUM (Unified Code for Units of Measure)",
+      "scope_summary": "A code system for units of measure with a formal grammar, so that a unit code can be parsed and checked by a machine.",
+      "primary_source_refs": [
+        {
+          "source_id": "ucum-essence",
+          "organization": "Regenstrief Institute / UCUM Organization",
+          "title": "ucum-essence.xml, revision date 2024-06-17",
+          "url": "https://github.com/ucum-org/ucum/blob/main/ucum-essence.xml",
+          "note": "public_file_read; sha256: dfccea1b5dc284245ebae97edd1dc03c45864da4e87df55bc9851797b4fd0b61; commit: e6660c5745d460c2f5e98675594f7ae9c8efc2a3; retrieved: 2026-12-03"
+        },
+        {
+          "source_id": "ucum-spec",
+          "organization": "UCUM Organization",
+          "title": "The Unified Code for Units of Measure",
+          "url": "https://ucum.org/ucum",
+          "note": "public_page_read; retrieved: 2026-12-03"
+        }
+      ],
+      "mappings": [
+        {
+          "mapping_id": "ucum-unit-reference-code",
+          "ssom_object_or_field": "registry units[].reference_code, units[].references.ucum",
+          "external_standard_concept": "UCUM case-sensitive unit expression",
+          "mapping_relationship": "maps_to",
+          "mapping_direction": "bidirectional_semantic",
+          "transformation_requirement": "none",
+          "information_loss_risk": "none",
+          "required_profile": null,
+          "maturity": "fixture_backed",
+          "repo_evidence": [
+            {
+              "artifact_ref": "conformance/draft/rfc-0003/fixtures/valid/unit-registry-extract-pressure-and-length.json",
+              "evidence_type": "fixture"
+            },
+            {
+              "artifact_ref": "conformance/validate-schemas.mjs",
+              "evidence_type": "validator"
+            }
+          ],
+          "known_limitation": "Basis: public file read. 73 of 73 SSOM unit codes parse as valid UCUM in the NLM parser (@lhncbc/ucum-lhc 8.0.1). Where QUDT lists a UCUM code for a unit, the registry uses that form.",
+          "test_fixture_refs": [
+            "conformance/draft/rfc-0003/fixtures/valid/no-such-fixture.json"
+          ]
+        },
+        {
+          "mapping_id": "ucum-annotation-carries-no-meaning",
+          "ssom_object_or_field": "quantity_kinds[].code for relative humidity, turbidity, standard gas volume",
+          "external_standard_concept": "UCUM annotation in curly braces, for example %{RH}, {NTU}, m3/h{normal}",
+          "mapping_relationship": "requires_transformation",
+          "mapping_direction": "ssom_to_external",
+          "transformation_requirement": "lossy_transform",
+          "information_loss_risk": "medium",
+          "required_profile": null,
+          "maturity": "partial",
+          "repo_evidence": [
+            {
+              "artifact_ref": "conformance/draft/rfc-0003/fixtures/valid/unit-registry-extract-pressure-and-length.json",
+              "evidence_type": "fixture"
+            },
+            {
+              "artifact_ref": "conformance/validate-schemas.mjs",
+              "evidence_type": "validator"
+            }
+          ],
+          "known_limitation": "Basis: public file read. UCUM defines an annotation as carrying no meaning. The reference conditions of a standard gas volume and the method behind NTU are not in the code. SSOM must carry them elsewhere and does not yet.",
+          "test_fixture_refs": [
+            "conformance/draft/rfc-0003/fixtures/valid/unit-registry-extract-pressure-and-length.json"
+          ]
+        }
+      ]
+    }
+  ]
+}

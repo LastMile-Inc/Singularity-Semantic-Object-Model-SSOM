@@ -1,0 +1,134 @@
+{
+  "asset_id": "urn:ssom:asset:sub132-transformer-t4",
+  "asset_type": "power_transformer",
+  "display_name": "Transformer T4",
+  "lifecycle_state": "in_service",
+  "asset_form": "machine",
+  "equipment_roles": [
+    "utility_equipment"
+  ],
+  "lifecycle_roles": [
+    "serialized_asset",
+    "maintainable_asset",
+    "monitored_asset",
+    "critical_asset"
+  ],
+  "ssom_version": "1.1.0-draft",
+  "equipment_model_ref": "urn:ssom:equipment-model:example-make-tx-50000-132-onaf",
+  "identity": {
+    "source_references": [
+      {
+        "source_platform": "eam",
+        "source_reference": "eam:equipment:T4:2020"
+      }
+    ],
+    "confidence": 0.99,
+    "identifier_assignments": [
+      {
+        "assignment_id": "asg-t4-new-tag",
+        "identifier_value": "T4",
+        "identifier_role": "engineering_tag",
+        "semantic_usage": "external_identity",
+        "identifier_scope": {
+          "scope_type": "site",
+          "scope_value": "example-132-33kv-substation"
+        },
+        "identifier_authority": {
+          "authority_id": "substation-engineering",
+          "authority_type": "organization"
+        },
+        "verification_status": "verified",
+        "valid_from": "2020-10-06T00:00:00Z",
+        "confidence": 0.99,
+        "provenance": {
+          "source_platform": "eam",
+          "source_authority_id": "substation-engineering",
+          "source_reference": "eam:T4",
+          "lineage_id": "lin-t4-new-tag",
+          "ingest_time": "2028-11-16T05:00:00Z",
+          "processing_time": "2028-11-16T05:00:01Z"
+        }
+      },
+      {
+        "assignment_id": "asg-t4-new-serial",
+        "identifier_value": "EM-TX50-000417",
+        "identifier_role": "manufacturer_serial_number",
+        "semantic_usage": "external_identity",
+        "identifier_scope": {
+          "scope_type": "site",
+          "scope_value": "example-132-33kv-substation"
+        },
+        "identifier_authority": {
+          "authority_id": "substation-engineering",
+          "authority_type": "organization"
+        },
+        "verification_status": "verified",
+        "valid_from": "2020-10-06T00:00:00Z",
+        "confidence": 0.99,
+        "provenance": {
+          "source_platform": "eam",
+          "source_authority_id": "substation-engineering",
+          "source_reference": "eam:EM-TX50-000417",
+          "lineage_id": "lin-t4-new-serial",
+          "ingest_time": "2028-11-16T05:00:00Z",
+          "processing_time": "2028-11-16T05:00:01Z"
+        }
+      },
+      {
+        "assignment_id": "asg-t4-new-floc",
+        "identifier_value": "orgc.north-yard.transformer-t4",
+        "identifier_role": "functional_location_reference",
+        "semantic_usage": "contextual_reference",
+        "identifier_scope": {
+          "scope_type": "site",
+          "scope_value": "example-132-33kv-substation"
+        },
+        "identifier_authority": {
+          "authority_id": "substation-engineering",
+          "authority_type": "organization"
+        },
+        "verification_status": "verified",
+        "valid_from": "2020-10-06T00:00:00Z",
+        "confidence": 0.99,
+        "provenance": {
+          "source_platform": "eam",
+          "source_authority_id": "substation-engineering",
+          "source_reference": "eam:orgc.north-yard.transformer-t4",
+          "lineage_id": "lin-t4-new-floc",
+          "ingest_time": "2028-11-16T05:00:00Z",
+          "processing_time": "2028-11-16T05:00:01Z"
+        }
+      }
+    ]
+  },
+  "attribute_assertions": [
+    {
+      "attribute_code": "in_service_date",
+      "value": "2020-10-06",
+      "asserted_by": "eam",
+      "valid_from": "2020-10-06T00:00:00Z",
+      "confidence": 0.99
+    },
+    {
+      "attribute_code": "firmware_version",
+      "value": "2.3.0",
+      "asserted_by": "device_self_report",
+      "valid_from": "2020-10-06T00:00:00Z",
+      "confidence": 0.99
+    },
+    {
+      "attribute_code": "firmware_version",
+      "value": "3.1.0",
+      "asserted_by": "device_self_report",
+      "valid_from": "2025-02-10T09:00:00Z",
+      "confidence": 0.99
+    },
+    {
+      "attribute_code": "cooling_stage_configuration",
+      "value": "ONAF",
+      "asserted_by": "manufacturer_nameplate",
+      "valid_from": "2020-10-06T00:00:00Z",
+      "confidence": 0.99
+    }
+  ]
+}

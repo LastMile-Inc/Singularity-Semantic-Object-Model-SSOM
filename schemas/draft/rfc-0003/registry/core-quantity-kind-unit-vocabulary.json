@@ -1,0 +1,1488 @@
+{
+  "registry_id": "ssom-core-quantity-kind-unit-vocabulary",
+  "registry_version": "1.1.0-draft",
+  "status": "draft_proposal",
+  "description": "Governed quantity kinds and the unit codes accepted for each. Every unit carries its UCUM code, its QUDT unit identifier where QUDT has one, and the QUDT dimension vector. Every quantity kind carries its QUDT quantity kind where one fits and says how closely it fits. This registry is a conformance index of references. It is not a new universal unit catalogue (RFC-0002 section 5.5.2 rule 10). The notices for the UCUM codes and the QUDT identifiers carried here are in schemas/draft/rfc-0003/THIRD-PARTY-NOTICES.md.",
+  "unit_reference_vocabulary": {
+    "vocabulary_id": "ucum",
+    "name": "Unified Code for Units of Measure"
+  },
+  "quantity_kinds": [
+    {
+      "code": "pressure",
+      "introduced_in": "1.0.0",
+      "description": "Force per unit area, gauge, absolute or differential as stated by the signal.",
+      "references": {
+        "match": "exact",
+        "qudt_quantity_kind": "http://qudt.org/vocab/quantitykind/Pressure"
+      },
+      "dimension_vectors": [
+        "A0E0L-1I0M1H0T-2D0"
+      ]
+    },
+    {
+      "code": "temperature",
+      "introduced_in": "1.0.0",
+      "description": "Thermodynamic temperature.",
+      "references": {
+        "match": "exact",
+        "qudt_quantity_kind": "http://qudt.org/vocab/quantitykind/Temperature"
+      },
+      "dimension_vectors": [
+        "A0E0L0I0M0H1T0D0"
+      ]
+    },
+    {
+      "code": "volumetric_flow_rate",
+      "introduced_in": "1.0.0",
+      "description": "Volume passing a point per unit time at flowing conditions.",
+      "references": {
+        "match": "exact",
+        "qudt_quantity_kind": "http://qudt.org/vocab/quantitykind/VolumeFlowRate"
+      },
+      "dimension_vectors": [
+        "A0E0L3I0M0H0T-1D0"
+      ]
+    },
+    {
+      "code": "vibration_velocity",
+      "introduced_in": "1.0.0",
+      "description": "Vibration expressed as velocity.",
+      "references": {
+        "match": "broader",
+        "qudt_quantity_kind": "http://qudt.org/vocab/quantitykind/Velocity"
+      },
+      "dimension_vectors": [
+        "A0E0L1I0M0H0T-1D0"
+      ],
+      "reference_note": "QUDT has no vibration-specific kind. The detector (rms, peak) is carried by the Signal, not the kind."
+    },
+    {
+      "code": "vibration_acceleration",
+      "introduced_in": "1.0.0",
+      "description": "Vibration expressed as acceleration.",
+      "references": {
+        "match": "broader",
+        "qudt_quantity_kind": "http://qudt.org/vocab/quantitykind/Acceleration"
+      },
+      "dimension_vectors": [
+        "A0E0L1I0M0H0T-2D0"
+      ],
+      "reference_note": "QUDT has no vibration-specific kind."
+    },
+    {
+      "code": "voltage",
+      "introduced_in": "1.0.0",
+      "description": "Electric potential difference.",
+      "references": {
+        "match": "exact",
+        "qudt_quantity_kind": "http://qudt.org/vocab/quantitykind/Voltage"
+      },
+      "dimension_vectors": [
+        "A0E-1L2I0M1H0T-3D0"
+      ]
+    },
+    {
+      "code": "current",
+      "introduced_in": "1.0.0",
+      "description": "Electric current.",
+      "references": {
+        "match": "exact",
+        "qudt_quantity_kind": "http://qudt.org/vocab/quantitykind/ElectricCurrent"
+      },
+      "dimension_vectors": [
+        "A0E1L0I0M0H0T0D0"
+      ]
+    },
+    {
+      "code": "rotational_speed",
+      "introduced_in": "1.0.0",
+      "description": "Revolutions per unit time.",
+      "references": {
+        "match": "close",
+        "qudt_quantity_kind": "http://qudt.org/vocab/quantitykind/RotationalVelocity"
+      },
+      "dimension_vectors": [
+        "A0E0L0I0M0H0T-1D0"
+      ],
+      "reference_note": "QUDT expresses revolutions per minute as an angular rate in radians per second. SSOM compares rotational speed in revolutions per minute."
+    },
+    {
+      "code": "energy",
+      "introduced_in": "1.0.0",
+      "description": "Energy or work.",
+      "references": {
+        "match": "exact",
+        "qudt_quantity_kind": "http://qudt.org/vocab/quantitykind/Energy"
+      },
+      "dimension_vectors": [
+        "A0E0L2I0M1H0T-2D0"
+      ]
+    },
+    {
+      "code": "level",
+      "introduced_in": "1.0.0",
+      "description": "Height or filled fraction of a vessel.",
+      "references": {
+        "match": "close",
+        "qudt_quantity_kind": "http://qudt.org/vocab/quantitykind/Height"
+      },
+      "dimension_vectors": [
+        "A0E0L0I0M0H0T0D1",
+        "A0E0L1I0M0H0T0D0"
+      ],
+      "reference_note": "SSOM level accepts a length or a percentage of span. QUDT Height covers the length form only."
+    },
+    {
+      "code": "concentration",
+      "introduced_in": "1.0.0",
+      "description": "Amount of a substance in a mixture.",
+      "references": {
+        "match": "none"
+      },
+      "dimension_vectors": [
+        "A0E0L0I0M0H0T0D1",
+        "A0E0L-3I0M1H0T0D0"
+      ],
+      "reference_note": "SSOM v1.0 concentration is a family, not one quantity kind: mass per volume (QUDT MassConcentration) and fractions (QUDT MassFraction, VolumeFraction, DimensionlessRatio). QUDT Concentration is amount of substance per volume and fits neither registered unit. See RFC-0003 section F1 open point."
+    },
+    {
+      "code": "position",
+      "introduced_in": "1.0.0",
+      "description": "Linear position along a stated axis.",
+      "references": {
+        "match": "close",
+        "qudt_quantity_kind": "http://qudt.org/vocab/quantitykind/Displacement"
+      },
+      "dimension_vectors": [
+        "A0E0L1I0M0H0T0D0"
+      ],
+      "reference_note": "A one-dimensional travel or position along an axis. A geographic position is a different thing (profile P2)."
+    },
+    {
+      "code": "valve_position_fraction_open",
+      "introduced_in": "1.0.0",
+      "description": "Valve opening as a fraction of full travel.",
+      "references": {
+        "match": "broader",
+        "qudt_quantity_kind": "http://qudt.org/vocab/quantitykind/DimensionlessRatio"
+      },
+      "dimension_vectors": [
+        "A0E0L0I0M0H0T0D1"
+      ]
+    },
+    {
+      "code": "valve_travel_length",
+      "introduced_in": "1.0.0",
+      "description": "Valve stem travel as a length.",
+      "references": {
+        "match": "broader",
+        "qudt_quantity_kind": "http://qudt.org/vocab/quantitykind/Length"
+      },
+      "dimension_vectors": [
+        "A0E0L1I0M0H0T0D0"
+      ]
+    },
+    {
+      "code": "active_power",
+      "introduced_in": "1.1.0-draft",
+      "description": "Rate of real energy transfer.",
+      "references": {
+        "match": "exact",
+        "qudt_quantity_kind": "http://qudt.org/vocab/quantitykind/ActivePower"
+      },
+      "dimension_vectors": [
+        "A0E0L2I0M1H0T-3D0"
+      ]
+    },
+    {
+      "code": "reactive_power",
+      "introduced_in": "1.1.0-draft",
+      "description": "Reactive component of AC power.",
+      "references": {
+        "match": "exact",
+        "qudt_quantity_kind": "http://qudt.org/vocab/quantitykind/ReactivePower"
+      },
+      "dimension_vectors": [
+        "A0E0L2I0M1H0T-3D0"
+      ]
+    },
+    {
+      "code": "apparent_power",
+      "introduced_in": "1.1.0-draft",
+      "description": "Product of RMS voltage and RMS current.",
+      "references": {
+        "match": "exact",
+        "qudt_quantity_kind": "http://qudt.org/vocab/quantitykind/ApparentPower"
+      },
+      "dimension_vectors": [
+        "A0E0L2I0M1H0T-3D0"
+      ]
+    },
+    {
+      "code": "power_factor",
+      "introduced_in": "1.1.0-draft",
+      "description": "Ratio of active to apparent power, -1 to 1.",
+      "references": {
+        "match": "exact",
+        "qudt_quantity_kind": "http://qudt.org/vocab/quantitykind/PowerFactor"
+      },
+      "dimension_vectors": [
+        "A0E0L0I0M0H0T0D1"
+      ]
+    },
+    {
+      "code": "frequency",
+      "introduced_in": "1.1.0-draft",
+      "description": "Cycles per unit time of a periodic quantity.",
+      "references": {
+        "match": "exact",
+        "qudt_quantity_kind": "http://qudt.org/vocab/quantitykind/Frequency"
+      },
+      "dimension_vectors": [
+        "A0E0L0I0M0H0T-1D0"
+      ]
+    },
+    {
+      "code": "mass_flow_rate",
+      "introduced_in": "1.1.0-draft",
+      "description": "Mass passing a point per unit time.",
+      "references": {
+        "match": "exact",
+        "qudt_quantity_kind": "http://qudt.org/vocab/quantitykind/MassFlowRate"
+      },
+      "dimension_vectors": [
+        "A0E0L0I0M1H0T-1D0"
+      ]
+    },
+    {
+      "code": "standard_volumetric_flow_rate",
+      "introduced_in": "1.1.0-draft",
+      "description": "Volume flow referred to stated standard conditions.",
+      "references": {
+        "match": "broader",
+        "qudt_quantity_kind": "http://qudt.org/vocab/quantitykind/VolumeFlowRate"
+      },
+      "dimension_vectors": [
+        "A0E0L3I0M0H0T-1D0"
+      ],
+      "reference_note": "The reference temperature and pressure are not part of any unit code. They must be stated on the Signal."
+    },
+    {
+      "code": "density",
+      "introduced_in": "1.1.0-draft",
+      "description": "Mass per unit volume.",
+      "references": {
+        "match": "exact",
+        "qudt_quantity_kind": "http://qudt.org/vocab/quantitykind/MassDensity"
+      },
+      "dimension_vectors": [
+        "A0E0L-3I0M1H0T0D0"
+      ]
+    },
+    {
+      "code": "dynamic_viscosity",
+      "introduced_in": "1.1.0-draft",
+      "description": "Resistance of a fluid to shear.",
+      "references": {
+        "match": "exact",
+        "qudt_quantity_kind": "http://qudt.org/vocab/quantitykind/DynamicViscosity"
+      },
+      "dimension_vectors": [
+        "A0E0L-1I0M1H0T-1D0"
+      ]
+    },
+    {
+      "code": "ph",
+      "introduced_in": "1.1.0-draft",
+      "description": "Acidity on the pH scale.",
+      "references": {
+        "match": "close",
+        "qudt_quantity_kind": "http://qudt.org/vocab/quantitykind/Acidity"
+      },
+      "dimension_vectors": [
+        "A0E0L0I0M0H0T0D1"
+      ],
+      "reference_note": "QUDT lists the pH unit under Acidity and Basicity."
+    },
+    {
+      "code": "electrical_conductivity",
+      "introduced_in": "1.1.0-draft",
+      "description": "Conductance per unit length of a medium.",
+      "references": {
+        "match": "exact",
+        "qudt_quantity_kind": "http://qudt.org/vocab/quantitykind/ElectricConductivity"
+      },
+      "dimension_vectors": [
+        "A0E2L-3I0M-1H0T3D0"
+      ]
+    },
+    {
+      "code": "turbidity",
+      "introduced_in": "1.1.0-draft",
+      "description": "Cloudiness of a fluid by light scatter.",
+      "references": {
+        "match": "exact",
+        "qudt_quantity_kind": "http://qudt.org/vocab/quantitykind/Turbidity"
+      },
+      "dimension_vectors": [
+        "A0E0L0I0M0H0T0D1"
+      ]
+    },
+    {
+      "code": "relative_humidity",
+      "introduced_in": "1.1.0-draft",
+      "description": "Water vapour content as a fraction of saturation.",
+      "references": {
+        "match": "exact",
+        "qudt_quantity_kind": "http://qudt.org/vocab/quantitykind/RelativeHumidity"
+      },
+      "dimension_vectors": [
+        "A0E0L0I0M0H0T0D1"
+      ]
+    },
+    {
+      "code": "irradiance",
+      "introduced_in": "1.1.0-draft",
+      "description": "Radiant power per unit area.",
+      "references": {
+        "match": "exact",
+        "qudt_quantity_kind": "http://qudt.org/vocab/quantitykind/Irradiance"
+      },
+      "dimension_vectors": [
+        "A0E0L0I0M1H0T-3D0"
+      ]
+    },
+    {
+      "code": "illuminance",
+      "introduced_in": "1.1.0-draft",
+      "description": "Luminous flux per unit area.",
+      "references": {
+        "match": "exact",
+        "qudt_quantity_kind": "http://qudt.org/vocab/quantitykind/Illuminance"
+      },
+      "dimension_vectors": [
+        "A0E0L-2I1M0H0T0D0"
+      ]
+    },
+    {
+      "code": "speed",
+      "introduced_in": "1.1.0-draft",
+      "description": "Linear distance per unit time.",
+      "references": {
+        "match": "exact",
+        "qudt_quantity_kind": "http://qudt.org/vocab/quantitykind/Speed"
+      },
+      "dimension_vectors": [
+        "A0E0L1I0M0H0T-1D0"
+      ]
+    },
+    {
+      "code": "angle",
+      "introduced_in": "1.1.0-draft",
+      "description": "Plane angle.",
+      "references": {
+        "match": "exact",
+        "qudt_quantity_kind": "http://qudt.org/vocab/quantitykind/PlaneAngle"
+      },
+      "dimension_vectors": [
+        "A0E0L0I0M0H0T0D1"
+      ]
+    },
+    {
+      "code": "torque",
+      "introduced_in": "1.1.0-draft",
+      "description": "Moment of force.",
+      "references": {
+        "match": "exact",
+        "qudt_quantity_kind": "http://qudt.org/vocab/quantitykind/Torque"
+      },
+      "dimension_vectors": [
+        "A0E0L2I0M1H0T-2D0"
+      ]
+    },
+    {
+      "code": "force",
+      "introduced_in": "1.1.0-draft",
+      "description": "Force.",
+      "references": {
+        "match": "exact",
+        "qudt_quantity_kind": "http://qudt.org/vocab/quantitykind/Force"
+      },
+      "dimension_vectors": [
+        "A0E0L1I0M1H0T-2D0"
+      ]
+    },
+    {
+      "code": "mass",
+      "introduced_in": "1.1.0-draft",
+      "description": "Mass.",
+      "references": {
+        "match": "exact",
+        "qudt_quantity_kind": "http://qudt.org/vocab/quantitykind/Mass"
+      },
+      "dimension_vectors": [
+        "A0E0L0I0M1H0T0D0"
+      ]
+    },
+    {
+      "code": "length",
+      "introduced_in": "1.1.0-draft",
+      "description": "Length or distance.",
+      "references": {
+        "match": "exact",
+        "qudt_quantity_kind": "http://qudt.org/vocab/quantitykind/Length"
+      },
+      "dimension_vectors": [
+        "A0E0L1I0M0H0T0D0"
+      ]
+    },
+    {
+      "code": "duration",
+      "introduced_in": "1.1.0-draft",
+      "description": "Elapsed time.",
+      "references": {
+        "match": "close",
+        "qudt_quantity_kind": "http://qudt.org/vocab/quantitykind/Time"
+      },
+      "dimension_vectors": [
+        "A0E0L0I0M0H0T1D0"
+      ]
+    },
+    {
+      "code": "count",
+      "introduced_in": "1.1.0-draft",
+      "description": "Dimensionless number of things or steps.",
+      "references": {
+        "match": "exact",
+        "qudt_quantity_kind": "http://qudt.org/vocab/quantitykind/Count"
+      },
+      "dimension_vectors": [
+        "A0E0L0I0M0H0T0D1"
+      ]
+    },
+    {
+      "code": "ratio",
+      "introduced_in": "1.1.0-draft",
+      "description": "Dimensionless ratio or fraction of a stated whole.",
+      "references": {
+        "match": "exact",
+        "qudt_quantity_kind": "http://qudt.org/vocab/quantitykind/DimensionlessRatio"
+      },
+      "dimension_vectors": [
+        "A0E0L0I0M0H0T0D1"
+      ]
+    },
+    {
+      "code": "number_concentration",
+      "introduced_in": "1.1.0-draft",
+      "description": "Number of entities per unit volume.",
+      "references": {
+        "match": "exact",
+        "qudt_quantity_kind": "http://qudt.org/vocab/quantitykind/NumberDensity"
+      },
+      "dimension_vectors": [
+        "A0E0L-3I0M0H0T0D0"
+      ]
+    },
+    {
+      "code": "event_rate",
+      "introduced_in": "1.1.0-draft",
+      "description": "Number of occurrences per unit time.",
+      "references": {
+        "match": "close",
+        "qudt_quantity_kind": "http://qudt.org/vocab/quantitykind/CountRate"
+      },
+      "dimension_vectors": [
+        "A0E0L0I0M0H0T-1D0"
+      ]
+    }
+  ],
+  "units": [
+    {
+      "unit_code": "BAR",
+      "reference_code": "bar",
+      "quantity_kinds": [
+        "pressure"
+      ],
+      "references": {
+        "ucum": "bar",
+        "qudt_unit": "http://qudt.org/vocab/unit/BAR",
+        "unece_rec20": "BAR"
+      },
+      "dimension_vector": "A0E0L-1I0M1H0T-2D0"
+    },
+    {
+      "unit_code": "KPA",
+      "reference_code": "kPa",
+      "quantity_kinds": [
+        "pressure"
+      ],
+      "references": {
+        "ucum": "kPa",
+        "qudt_unit": "http://qudt.org/vocab/unit/KiloPA",
+        "unece_rec20": "KPA"
+      },
+      "dimension_vector": "A0E0L-1I0M1H0T-2D0"
+    },
+    {
+      "unit_code": "PA",
+      "reference_code": "Pa",
+      "quantity_kinds": [
+        "pressure"
+      ],
+      "references": {
+        "ucum": "Pa",
+        "qudt_unit": "http://qudt.org/vocab/unit/PA",
+        "unece_rec20": "PAL"
+      },
+      "dimension_vector": "A0E0L-1I0M1H0T-2D0"
+    },
+    {
+      "unit_code": "PSI",
+      "reference_code": "[psi]",
+      "quantity_kinds": [
+        "pressure"
+      ],
+      "references": {
+        "ucum": "[psi]",
+        "qudt_unit": "http://qudt.org/vocab/unit/PSI",
+        "unece_rec20": "PS"
+      },
+      "dimension_vector": "A0E0L-1I0M1H0T-2D0"
+    },
+    {
+      "unit_code": "DEG_F",
+      "reference_code": "[degF]",
+      "quantity_kinds": [
+        "temperature"
+      ],
+      "references": {
+        "ucum": "[degF]",
+        "qudt_unit": "http://qudt.org/vocab/unit/DEG_F",
+        "unece_rec20": "FAH"
+      },
+      "dimension_vector": "A0E0L0I0M0H1T0D0"
+    },
+    {
+      "unit_code": "DEG_C",
+      "reference_code": "Cel",
+      "quantity_kinds": [
+        "temperature"
+      ],
+      "references": {
+        "ucum": "Cel",
+        "qudt_unit": "http://qudt.org/vocab/unit/DEG_C",
+        "unece_rec20": "CEL"
+      },
+      "dimension_vector": "A0E0L0I0M0H1T0D0"
+    },
+    {
+      "unit_code": "K",
+      "reference_code": "K",
+      "quantity_kinds": [
+        "temperature"
+      ],
+      "references": {
+        "ucum": "K",
+        "qudt_unit": "http://qudt.org/vocab/unit/K",
+        "unece_rec20": "KEL"
+      },
+      "dimension_vector": "A0E0L0I0M0H1T0D0"
+    },
+    {
+      "unit_code": "GAL_US_PER_MIN",
+      "reference_code": "[gal_us].min-1",
+      "quantity_kinds": [
+        "volumetric_flow_rate"
+      ],
+      "references": {
+        "ucum": "[gal_us].min-1",
+        "qudt_unit": "http://qudt.org/vocab/unit/GAL_US-PER-MIN",
+        "unece_rec20": "G2"
+      },
+      "dimension_vector": "A0E0L3I0M0H0T-1D0"
+    },
+    {
+      "unit_code": "L_PER_S",
+      "reference_code": "L.s-1",
+      "quantity_kinds": [
+        "volumetric_flow_rate"
+      ],
+      "references": {
+        "ucum": "L.s-1",
+        "qudt_unit": "http://qudt.org/vocab/unit/L-PER-SEC",
+        "unece_rec20": "G51"
+      },
+      "dimension_vector": "A0E0L3I0M0H0T-1D0"
+    },
+    {
+      "unit_code": "L_PER_MIN",
+      "reference_code": "L.min-1",
+      "quantity_kinds": [
+        "volumetric_flow_rate"
+      ],
+      "references": {
+        "ucum": "L.min-1",
+        "qudt_unit": "http://qudt.org/vocab/unit/L-PER-MIN",
+        "unece_rec20": "L2"
+      },
+      "dimension_vector": "A0E0L3I0M0H0T-1D0"
+    },
+    {
+      "unit_code": "L_PER_H",
+      "reference_code": "L.h-1",
+      "quantity_kinds": [
+        "volumetric_flow_rate"
+      ],
+      "references": {
+        "ucum": "L.h-1",
+        "qudt_unit": "http://qudt.org/vocab/unit/L-PER-HR",
+        "unece_rec20": "E32"
+      },
+      "dimension_vector": "A0E0L3I0M0H0T-1D0"
+    },
+    {
+      "unit_code": "M3_PER_H",
+      "reference_code": "m3.h-1",
+      "quantity_kinds": [
+        "volumetric_flow_rate"
+      ],
+      "references": {
+        "ucum": "m3.h-1",
+        "qudt_unit": "http://qudt.org/vocab/unit/M3-PER-HR",
+        "unece_rec20": "MQH"
+      },
+      "dimension_vector": "A0E0L3I0M0H0T-1D0"
+    },
+    {
+      "unit_code": "STD_G",
+      "reference_code": "[g]",
+      "quantity_kinds": [
+        "vibration_acceleration"
+      ],
+      "references": {
+        "ucum": "[g]",
+        "qudt_unit": "http://qudt.org/vocab/unit/G",
+        "unece_rec20": "K40"
+      },
+      "dimension_vector": "A0E0L1I0M0H0T-2D0"
+    },
+    {
+      "unit_code": "M_PER_S2",
+      "reference_code": "m.s-2",
+      "quantity_kinds": [
+        "vibration_acceleration"
+      ],
+      "references": {
+        "ucum": "m.s-2",
+        "qudt_unit": "http://qudt.org/vocab/unit/M-PER-SEC2",
+        "unece_rec20": "MSK"
+      },
+      "dimension_vector": "A0E0L1I0M0H0T-2D0"
+    },
+    {
+      "unit_code": "MM_PER_S",
+      "reference_code": "mm.s-1",
+      "quantity_kinds": [
+        "vibration_velocity"
+      ],
+      "references": {
+        "ucum": "mm.s-1",
+        "qudt_unit": "http://qudt.org/vocab/unit/MilliM-PER-SEC",
+        "unece_rec20": "C16"
+      },
+      "dimension_vector": "A0E0L1I0M0H0T-1D0"
+    },
+    {
+      "unit_code": "IN_PER_S",
+      "reference_code": "[in_i].s-1",
+      "quantity_kinds": [
+        "vibration_velocity"
+      ],
+      "references": {
+        "ucum": "[in_i].s-1",
+        "qudt_unit": "http://qudt.org/vocab/unit/IN-PER-SEC",
+        "unece_rec20": "IU"
+      },
+      "dimension_vector": "A0E0L1I0M0H0T-1D0"
+    },
+    {
+      "unit_code": "PERCENT",
+      "reference_code": "%",
+      "quantity_kinds": [
+        "valve_position_fraction_open",
+        "ratio",
+        "level",
+        "concentration",
+        "relative_humidity"
+      ],
+      "references": {
+        "ucum": "%",
+        "qudt_unit": "http://qudt.org/vocab/unit/PERCENT",
+        "unece_rec20": "P1"
+      },
+      "dimension_vector": "A0E0L0I0M0H0T0D1"
+    },
+    {
+      "unit_code": "MM",
+      "reference_code": "mm",
+      "quantity_kinds": [
+        "valve_travel_length",
+        "length",
+        "position",
+        "level"
+      ],
+      "references": {
+        "ucum": "mm",
+        "qudt_unit": "http://qudt.org/vocab/unit/MilliM",
+        "unece_rec20": "MMT"
+      },
+      "dimension_vector": "A0E0L1I0M0H0T0D0"
+    },
+    {
+      "unit_code": "M",
+      "reference_code": "m",
+      "quantity_kinds": [
+        "length",
+        "position",
+        "level"
+      ],
+      "references": {
+        "ucum": "m",
+        "qudt_unit": "http://qudt.org/vocab/unit/M",
+        "unece_rec20": "MTR"
+      },
+      "dimension_vector": "A0E0L1I0M0H0T0D0"
+    },
+    {
+      "unit_code": "KM",
+      "reference_code": "km",
+      "quantity_kinds": [
+        "length"
+      ],
+      "references": {
+        "ucum": "km",
+        "qudt_unit": "http://qudt.org/vocab/unit/KiloM",
+        "unece_rec20": "KMT"
+      },
+      "dimension_vector": "A0E0L1I0M0H0T0D0"
+    },
+    {
+      "unit_code": "FT",
+      "reference_code": "[ft_i]",
+      "quantity_kinds": [
+        "length",
+        "position",
+        "level"
+      ],
+      "references": {
+        "ucum": "[ft_i]",
+        "qudt_unit": "http://qudt.org/vocab/unit/FT",
+        "unece_rec20": "FOT"
+      },
+      "dimension_vector": "A0E0L1I0M0H0T0D0"
+    },
+    {
+      "unit_code": "V",
+      "reference_code": "V",
+      "quantity_kinds": [
+        "voltage"
+      ],
+      "references": {
+        "ucum": "V",
+        "qudt_unit": "http://qudt.org/vocab/unit/V",
+        "unece_rec20": "VLT"
+      },
+      "dimension_vector": "A0E-1L2I0M1H0T-3D0"
+    },
+    {
+      "unit_code": "MV",
+      "reference_code": "mV",
+      "quantity_kinds": [
+        "voltage"
+      ],
+      "references": {
+        "ucum": "mV",
+        "qudt_unit": "http://qudt.org/vocab/unit/MilliV",
+        "unece_rec20": "2Z"
+      },
+      "dimension_vector": "A0E-1L2I0M1H0T-3D0"
+    },
+    {
+      "unit_code": "KV",
+      "reference_code": "kV",
+      "quantity_kinds": [
+        "voltage"
+      ],
+      "references": {
+        "ucum": "kV",
+        "qudt_unit": "http://qudt.org/vocab/unit/KiloV",
+        "unece_rec20": "KVT"
+      },
+      "dimension_vector": "A0E-1L2I0M1H0T-3D0"
+    },
+    {
+      "unit_code": "A",
+      "reference_code": "A",
+      "quantity_kinds": [
+        "current"
+      ],
+      "references": {
+        "ucum": "A",
+        "qudt_unit": "http://qudt.org/vocab/unit/A",
+        "unece_rec20": "AMP"
+      },
+      "dimension_vector": "A0E1L0I0M0H0T0D0"
+    },
+    {
+      "unit_code": "KA",
+      "reference_code": "kA",
+      "quantity_kinds": [
+        "current"
+      ],
+      "references": {
+        "ucum": "kA",
+        "qudt_unit": "http://qudt.org/vocab/unit/KiloA",
+        "unece_rec20": "B22"
+      },
+      "dimension_vector": "A0E1L0I0M0H0T0D0"
+    },
+    {
+      "unit_code": "W",
+      "reference_code": "W",
+      "quantity_kinds": [
+        "active_power"
+      ],
+      "references": {
+        "ucum": "W",
+        "qudt_unit": "http://qudt.org/vocab/unit/W",
+        "unece_rec20": "WTT"
+      },
+      "dimension_vector": "A0E0L2I0M1H0T-3D0"
+    },
+    {
+      "unit_code": "KW",
+      "reference_code": "kW",
+      "quantity_kinds": [
+        "active_power"
+      ],
+      "references": {
+        "ucum": "kW",
+        "qudt_unit": "http://qudt.org/vocab/unit/KiloW",
+        "unece_rec20": "KWT"
+      },
+      "dimension_vector": "A0E0L2I0M1H0T-3D0"
+    },
+    {
+      "unit_code": "MW",
+      "reference_code": "MW",
+      "quantity_kinds": [
+        "active_power"
+      ],
+      "references": {
+        "ucum": "MW",
+        "qudt_unit": "http://qudt.org/vocab/unit/MegaW",
+        "unece_rec20": "MAW"
+      },
+      "dimension_vector": "A0E0L2I0M1H0T-3D0"
+    },
+    {
+      "unit_code": "VAR",
+      "reference_code": "V.A{reactive}",
+      "quantity_kinds": [
+        "reactive_power"
+      ],
+      "references": {
+        "ucum": "V.A{reactive}",
+        "qudt_unit": "http://qudt.org/vocab/unit/V-A_Reactive",
+        "unece_rec20": "D44"
+      },
+      "dimension_vector": "A0E0L2I0M1H0T-3D0"
+    },
+    {
+      "unit_code": "KVAR",
+      "reference_code": "kV.A{reactive}",
+      "quantity_kinds": [
+        "reactive_power"
+      ],
+      "references": {
+        "ucum": "kV.A{reactive}",
+        "qudt_unit": "http://qudt.org/vocab/unit/KiloV-A_Reactive",
+        "unece_rec20": "KVR"
+      },
+      "dimension_vector": "A0E0L2I0M1H0T-3D0"
+    },
+    {
+      "unit_code": "MVAR",
+      "reference_code": "MV.A{reactive}",
+      "quantity_kinds": [
+        "reactive_power"
+      ],
+      "references": {
+        "ucum": "MV.A{reactive}",
+        "qudt_unit": "http://qudt.org/vocab/unit/MegaV-A_Reactive",
+        "unece_rec20": "MAR"
+      },
+      "dimension_vector": "A0E0L2I0M1H0T-3D0"
+    },
+    {
+      "unit_code": "VA",
+      "reference_code": "V.A",
+      "quantity_kinds": [
+        "apparent_power"
+      ],
+      "references": {
+        "ucum": "V.A",
+        "qudt_unit": "http://qudt.org/vocab/unit/V-A",
+        "unece_rec20": "D46"
+      },
+      "dimension_vector": "A0E0L2I0M1H0T-3D0"
+    },
+    {
+      "unit_code": "KVA",
+      "reference_code": "kV.A",
+      "quantity_kinds": [
+        "apparent_power"
+      ],
+      "references": {
+        "ucum": "kV.A",
+        "qudt_unit": "http://qudt.org/vocab/unit/KiloV-A",
+        "unece_rec20": "KVA"
+      },
+      "dimension_vector": "A0E0L2I0M1H0T-3D0"
+    },
+    {
+      "unit_code": "MVA",
+      "reference_code": "MV.A",
+      "quantity_kinds": [
+        "apparent_power"
+      ],
+      "references": {
+        "ucum": "MV.A",
+        "qudt_unit": "http://qudt.org/vocab/unit/MegaV-A",
+        "unece_rec20": "MVA"
+      },
+      "dimension_vector": "A0E0L2I0M1H0T-3D0"
+    },
+    {
+      "unit_code": "ONE",
+      "reference_code": "1",
+      "quantity_kinds": [
+        "power_factor",
+        "count",
+        "ratio"
+      ],
+      "references": {
+        "ucum": "1",
+        "qudt_unit": "http://qudt.org/vocab/unit/UNITLESS",
+        "unece_rec20": "C62"
+      },
+      "dimension_vector": "A0E0L0I0M0H0T0D1",
+      "reference_note": "QUDT lists no UCUM code for its UNITLESS unit. UCUM defines the unity as 1."
+    },
+    {
+      "unit_code": "HZ",
+      "reference_code": "Hz",
+      "quantity_kinds": [
+        "frequency"
+      ],
+      "references": {
+        "ucum": "Hz",
+        "qudt_unit": "http://qudt.org/vocab/unit/HZ",
+        "unece_rec20": "HTZ"
+      },
+      "dimension_vector": "A0E0L0I0M0H0T-1D0"
+    },
+    {
+      "unit_code": "RPM",
+      "reference_code": "{#}.min-1",
+      "quantity_kinds": [
+        "rotational_speed"
+      ],
+      "references": {
+        "ucum": "{#}.min-1",
+        "qudt_unit": "http://qudt.org/vocab/unit/REV-PER-MIN",
+        "unece_rec20": "M46"
+      },
+      "dimension_vector": "A0E0L0I0M0H0T-1D0"
+    },
+    {
+      "unit_code": "J",
+      "reference_code": "J",
+      "quantity_kinds": [
+        "energy"
+      ],
+      "references": {
+        "ucum": "J",
+        "qudt_unit": "http://qudt.org/vocab/unit/J",
+        "unece_rec20": "JOU"
+      },
+      "dimension_vector": "A0E0L2I0M1H0T-2D0"
+    },
+    {
+      "unit_code": "KWH",
+      "reference_code": "kW.h",
+      "quantity_kinds": [
+        "energy"
+      ],
+      "references": {
+        "ucum": "kW.h",
+        "qudt_unit": "http://qudt.org/vocab/unit/KiloW-HR",
+        "unece_rec20": "KWH"
+      },
+      "dimension_vector": "A0E0L2I0M1H0T-2D0"
+    },
+    {
+      "unit_code": "MWH",
+      "reference_code": "MW.h",
+      "quantity_kinds": [
+        "energy"
+      ],
+      "references": {
+        "ucum": "MW.h",
+        "qudt_unit": "http://qudt.org/vocab/unit/MegaW-HR",
+        "unece_rec20": "MWH"
+      },
+      "dimension_vector": "A0E0L2I0M1H0T-2D0"
+    },
+    {
+      "unit_code": "KG_PER_S",
+      "reference_code": "kg.s-1",
+      "quantity_kinds": [
+        "mass_flow_rate"
+      ],
+      "references": {
+        "ucum": "kg.s-1",
+        "qudt_unit": "http://qudt.org/vocab/unit/KiloGM-PER-SEC",
+        "unece_rec20": "KGS"
+      },
+      "dimension_vector": "A0E0L0I0M1H0T-1D0"
+    },
+    {
+      "unit_code": "KG_PER_H",
+      "reference_code": "kg.h-1",
+      "quantity_kinds": [
+        "mass_flow_rate"
+      ],
+      "references": {
+        "ucum": "kg.h-1",
+        "qudt_unit": "http://qudt.org/vocab/unit/KiloGM-PER-HR",
+        "unece_rec20": "E93"
+      },
+      "dimension_vector": "A0E0L0I0M1H0T-1D0"
+    },
+    {
+      "unit_code": "T_PER_H",
+      "reference_code": "t.h-1",
+      "quantity_kinds": [
+        "mass_flow_rate"
+      ],
+      "references": {
+        "ucum": "t.h-1",
+        "qudt_unit": "http://qudt.org/vocab/unit/TONNE-PER-HR",
+        "unece_rec20": "E18"
+      },
+      "dimension_vector": "A0E0L0I0M1H0T-1D0"
+    },
+    {
+      "unit_code": "MSCF_PER_D",
+      "reference_code": "10*3.[cft_i]/d{standard}",
+      "quantity_kinds": [
+        "standard_volumetric_flow_rate"
+      ],
+      "references": {
+        "ucum": "10*3.[cft_i]/d{standard}"
+      },
+      "dimension_vector": "A0E0L3I0M0H0T-1D0",
+      "reference_note": "QUDT has no unit for thousand standard cubic feet per day. The UCUM code is built from UCUM atoms with an annotation. The reference conditions are not carried by the code."
+    },
+    {
+      "unit_code": "NM3_PER_H",
+      "reference_code": "m3/h{normal}",
+      "quantity_kinds": [
+        "standard_volumetric_flow_rate"
+      ],
+      "references": {
+        "ucum": "m3/h{normal}"
+      },
+      "dimension_vector": "A0E0L3I0M0H0T-1D0",
+      "reference_note": "QUDT has no unit for normal cubic metres per hour. The UCUM code is cubic metres per hour with an annotation. The reference conditions are not carried by the code."
+    },
+    {
+      "unit_code": "KG_PER_M3",
+      "reference_code": "kg.m-3",
+      "quantity_kinds": [
+        "density"
+      ],
+      "references": {
+        "ucum": "kg.m-3",
+        "qudt_unit": "http://qudt.org/vocab/unit/KiloGM-PER-M3",
+        "unece_rec20": "KMQ"
+      },
+      "dimension_vector": "A0E0L-3I0M1H0T0D0"
+    },
+    {
+      "unit_code": "CP",
+      "reference_code": "cP",
+      "quantity_kinds": [
+        "dynamic_viscosity"
+      ],
+      "references": {
+        "ucum": "cP",
+        "qudt_unit": "http://qudt.org/vocab/unit/CentiPOISE",
+        "unece_rec20": "C7"
+      },
+      "dimension_vector": "A0E0L-1I0M1H0T-1D0"
+    },
+    {
+      "unit_code": "PH",
+      "reference_code": "[pH]",
+      "quantity_kinds": [
+        "ph"
+      ],
+      "references": {
+        "ucum": "[pH]",
+        "qudt_unit": "http://qudt.org/vocab/unit/PH"
+      },
+      "dimension_vector": "A0E0L0I0M0H0T0D1"
+    },
+    {
+      "unit_code": "US_PER_CM",
+      "reference_code": "uS.cm-1",
+      "quantity_kinds": [
+        "electrical_conductivity"
+      ],
+      "references": {
+        "ucum": "uS.cm-1",
+        "qudt_unit": "http://qudt.org/vocab/unit/MicroS-PER-CentiM",
+        "unece_rec20": "G42"
+      },
+      "dimension_vector": "A0E2L-3I0M-1H0T3D0"
+    },
+    {
+      "unit_code": "NTU",
+      "reference_code": "{NTU}",
+      "quantity_kinds": [
+        "turbidity"
+      ],
+      "references": {
+        "ucum": "{NTU}",
+        "qudt_unit": "http://qudt.org/vocab/unit/NTU"
+      },
+      "dimension_vector": "A0E0L0I0M0H0T0D1",
+      "reference_note": "QUDT lists no UCUM code for NTU. UCUM has no atom for it; the code is the unity with an annotation."
+    },
+    {
+      "unit_code": "MG_PER_L",
+      "reference_code": "mg.L-1",
+      "quantity_kinds": [
+        "concentration"
+      ],
+      "references": {
+        "ucum": "mg.L-1",
+        "qudt_unit": "http://qudt.org/vocab/unit/MilliGM-PER-L",
+        "unece_rec20": "M1"
+      },
+      "dimension_vector": "A0E0L-3I0M1H0T0D0"
+    },
+    {
+      "unit_code": "PPM",
+      "reference_code": "[ppm]",
+      "quantity_kinds": [
+        "concentration"
+      ],
+      "references": {
+        "ucum": "[ppm]",
+        "qudt_unit": "http://qudt.org/vocab/unit/PPM",
+        "unece_rec20": "59"
+      },
+      "dimension_vector": "A0E0L0I0M0H0T0D1"
+    },
+    {
+      "unit_code": "PPB",
+      "reference_code": "[ppb]",
+      "quantity_kinds": [
+        "concentration"
+      ],
+      "references": {
+        "ucum": "[ppb]",
+        "qudt_unit": "http://qudt.org/vocab/unit/PPB",
+        "unece_rec20": "61"
+      },
+      "dimension_vector": "A0E0L0I0M0H0T0D1"
+    },
+    {
+      "unit_code": "PERCENT_RH",
+      "reference_code": "%{RH}",
+      "quantity_kinds": [
+        "relative_humidity"
+      ],
+      "references": {
+        "ucum": "%{RH}",
+        "qudt_unit": "http://qudt.org/vocab/unit/PERCENT_RH"
+      },
+      "dimension_vector": "A0E0L0I0M0H0T0D1",
+      "reference_note": "QUDT lists no UCUM code for percent relative humidity. The code is the UCUM percent with an annotation."
+    },
+    {
+      "unit_code": "W_PER_M2",
+      "reference_code": "W.m-2",
+      "quantity_kinds": [
+        "irradiance"
+      ],
+      "references": {
+        "ucum": "W.m-2",
+        "qudt_unit": "http://qudt.org/vocab/unit/W-PER-M2",
+        "unece_rec20": "D54"
+      },
+      "dimension_vector": "A0E0L0I0M1H0T-3D0"
+    },
+    {
+      "unit_code": "LX",
+      "reference_code": "lx",
+      "quantity_kinds": [
+        "illuminance"
+      ],
+      "references": {
+        "ucum": "lx",
+        "qudt_unit": "http://qudt.org/vocab/unit/LUX",
+        "unece_rec20": "LUX"
+      },
+      "dimension_vector": "A0E0L-2I1M0H0T0D0"
+    },
+    {
+      "unit_code": "M_PER_S",
+      "reference_code": "m.s-1",
+      "quantity_kinds": [
+        "speed"
+      ],
+      "references": {
+        "ucum": "m.s-1",
+        "qudt_unit": "http://qudt.org/vocab/unit/M-PER-SEC",
+        "unece_rec20": "MTS"
+      },
+      "dimension_vector": "A0E0L1I0M0H0T-1D0"
+    },
+    {
+      "unit_code": "M_PER_MIN",
+      "reference_code": "m.min-1",
+      "quantity_kinds": [
+        "speed"
+      ],
+      "references": {
+        "ucum": "m.min-1",
+        "qudt_unit": "http://qudt.org/vocab/unit/M-PER-MIN",
+        "unece_rec20": "2X"
+      },
+      "dimension_vector": "A0E0L1I0M0H0T-1D0"
+    },
+    {
+      "unit_code": "KM_PER_H",
+      "reference_code": "km.h-1",
+      "quantity_kinds": [
+        "speed"
+      ],
+      "references": {
+        "ucum": "km.h-1",
+        "qudt_unit": "http://qudt.org/vocab/unit/KiloM-PER-HR",
+        "unece_rec20": "KMH"
+      },
+      "dimension_vector": "A0E0L1I0M0H0T-1D0"
+    },
+    {
+      "unit_code": "DEG",
+      "reference_code": "deg",
+      "quantity_kinds": [
+        "angle"
+      ],
+      "references": {
+        "ucum": "deg",
+        "qudt_unit": "http://qudt.org/vocab/unit/DEG",
+        "unece_rec20": "DD"
+      },
+      "dimension_vector": "A0E0L0I0M0H0T0D1"
+    },
+    {
+      "unit_code": "RAD",
+      "reference_code": "rad",
+      "quantity_kinds": [
+        "angle"
+      ],
+      "references": {
+        "ucum": "rad",
+        "qudt_unit": "http://qudt.org/vocab/unit/RAD",
+        "unece_rec20": "C81"
+      },
+      "dimension_vector": "A0E0L0I0M0H0T0D1"
+    },
+    {
+      "unit_code": "N_M",
+      "reference_code": "N.m",
+      "quantity_kinds": [
+        "torque"
+      ],
+      "references": {
+        "ucum": "N.m",
+        "qudt_unit": "http://qudt.org/vocab/unit/N-M",
+        "unece_rec20": "NU"
+      },
+      "dimension_vector": "A0E0L2I0M1H0T-2D0"
+    },
+    {
+      "unit_code": "N",
+      "reference_code": "N",
+      "quantity_kinds": [
+        "force"
+      ],
+      "references": {
+        "ucum": "N",
+        "qudt_unit": "http://qudt.org/vocab/unit/N",
+        "unece_rec20": "NEW"
+      },
+      "dimension_vector": "A0E0L1I0M1H0T-2D0"
+    },
+    {
+      "unit_code": "KN",
+      "reference_code": "kN",
+      "quantity_kinds": [
+        "force"
+      ],
+      "references": {
+        "ucum": "kN",
+        "qudt_unit": "http://qudt.org/vocab/unit/KiloN",
+        "unece_rec20": "B47"
+      },
+      "dimension_vector": "A0E0L1I0M1H0T-2D0"
+    },
+    {
+      "unit_code": "KG",
+      "reference_code": "kg",
+      "quantity_kinds": [
+        "mass"
+      ],
+      "references": {
+        "ucum": "kg",
+        "qudt_unit": "http://qudt.org/vocab/unit/KiloGM",
+        "unece_rec20": "KGM"
+      },
+      "dimension_vector": "A0E0L0I0M1H0T0D0"
+    },
+    {
+      "unit_code": "T",
+      "reference_code": "t",
+      "quantity_kinds": [
+        "mass"
+      ],
+      "references": {
+        "ucum": "t",
+        "qudt_unit": "http://qudt.org/vocab/unit/TONNE",
+        "unece_rec20": "TNE"
+      },
+      "dimension_vector": "A0E0L0I0M1H0T0D0"
+    },
+    {
+      "unit_code": "S",
+      "reference_code": "s",
+      "quantity_kinds": [
+        "duration"
+      ],
+      "references": {
+        "ucum": "s",
+        "qudt_unit": "http://qudt.org/vocab/unit/SEC",
+        "unece_rec20": "SEC"
+      },
+      "dimension_vector": "A0E0L0I0M0H0T1D0"
+    },
+    {
+      "unit_code": "MIN",
+      "reference_code": "min",
+      "quantity_kinds": [
+        "duration"
+      ],
+      "references": {
+        "ucum": "min",
+        "qudt_unit": "http://qudt.org/vocab/unit/MIN",
+        "unece_rec20": "MIN"
+      },
+      "dimension_vector": "A0E0L0I0M0H0T1D0"
+    },
+    {
+      "unit_code": "H",
+      "reference_code": "h",
+      "quantity_kinds": [
+        "duration"
+      ],
+      "references": {
+        "ucum": "h",
+        "qudt_unit": "http://qudt.org/vocab/unit/HR",
+        "unece_rec20": "HUR"
+      },
+      "dimension_vector": "A0E0L0I0M0H0T1D0"
+    },
+    {
+      "unit_code": "PER_M3",
+      "reference_code": "m-3",
+      "quantity_kinds": [
+        "number_concentration"
+      ],
+      "references": {
+        "ucum": "m-3",
+        "qudt_unit": "http://qudt.org/vocab/unit/PER-M3",
+        "unece_rec20": "C86"
+      },
+      "dimension_vector": "A0E0L-3I0M0H0T0D0"
+    },
+    {
+      "unit_code": "PER_H",
+      "reference_code": "h-1",
+      "quantity_kinds": [
+        "event_rate"
+      ],
+      "references": {
+        "ucum": "h-1",
+        "qudt_unit": "http://qudt.org/vocab/unit/PER-HR",
+        "unece_rec20": "H10"
+      },
+      "dimension_vector": "A0E0L0I0M0H0T-1D0"
+    },
+    {
+      "unit_code": "PER_MIN",
+      "reference_code": "min-1",
+      "quantity_kinds": [
+        "event_rate"
+      ],
+      "references": {
+        "ucum": "min-1",
+        "qudt_unit": "http://qudt.org/vocab/unit/PER-MIN",
+        "unece_rec20": "C94"
+      },
+      "dimension_vector": "A0E0L0I0M0H0T-1D0"
+    }
+  ],
+  "reference_vocabularies": [
+    {
+      "vocabulary_id": "ucum",
+      "role": "unit_code",
+      "name": "Unified Code for Units of Measure",
+      "version": "2.2 (ucum-essence.xml revision-date 2024-06-17)",
+      "source": "https://github.com/ucum-org/ucum/blob/main/ucum-essence.xml",
+      "sha256": "dfccea1b5dc284245ebae97edd1dc03c45864da4e87df55bc9851797b4fd0b61"
+    },
+    {
+      "vocabulary_id": "qudt",
+      "role": "unit_and_quantity_kind_identifier",
+      "name": "QUDT units and quantity kinds vocabularies",
+      "version": "qudt-public-repo main, commit 930f0476ca7dbf5703bb7586d0426f640582ab77 (read 2026-12-03)",
+      "source": "https://github.com/qudt/qudt-public-repo/tree/main/src/main/rdf/vocab",
+      "sha256": "5f653c8a871253ef712ddea6d6212d6553304bc4465ddebd71d8c35e4676f245"
+    },
+    {
+      "vocabulary_id": "unece-rec20",
+      "role": "cross_reference_only",
+      "name": "UN/CEFACT Recommendation 20 common codes, as listed by QUDT",
+      "version": "as carried in the QUDT file above; not checked against the UNECE code list",
+      "source": "https://unece.org/trade/uncefact/cl-recommendations"
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "assertion_id": "urn:ssom:assertion:t4-aging-acceleration-20281113t211000z",
+  "semantic_truth_state": "derived_assertion",
+  "ssom_version": "1.1.0-draft",
+  "assertion_type": "derived_measurement",
+  "subject_ref": "urn:ssom:asset:sub132-transformer-t4",
+  "asserted_property": "insulation_aging_acceleration_factor",
+  "asserted_value": 3.82,
+  "derived_at": "2028-11-13T21:10:05Z",
+  "evidence_refs": [
+    "urn:ssom:record:t4-hot-spot-20281113t211000z"
+  ],
+  "derivation_method": "ieee_c57_91_2011_eq2_aging_acceleration_factor@calc-engine-1.4.0",
+  "confidence": 0.9,
+  "state_lineage": {
+    "valid_from": "2028-11-13T21:10:00Z"
+  },
+  "provenance": {
+    "source_platform": "calc_engine",
+    "source_authority_id": "example-control",
+    "source_reference": "calc:t4:faa",
+    "lineage_id": "lin-t4-faa-0001",
+    "ingest_time": "2028-11-13T21:10:05Z",
+    "processing_time": "2028-11-13T21:10:05Z"
+  },
+  "temporal_integrity": {
+    "event_time": "2028-11-13T21:10:00Z",
+    "receive_time": "2028-11-13T21:10:05Z",
+    "processing_time": "2028-11-13T21:10:05Z",
+    "delivery_classification": "reconstructed"
+  },
+  "asserted_measurement": {
+    "quantity_kind": "ratio",
+    "value": 3.82,
+    "unit": {
+      "unit_code": "ONE",
+      "vocabulary_id": "ssom-core-quantity-kind-unit-vocabulary",
+      "symbol": "1"
+    }
+  }
+}

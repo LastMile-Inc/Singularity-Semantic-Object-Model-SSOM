@@ -1,0 +1,101 @@
+{
+  "signal_id": "urn:ssom:signal:t4-top-oil-temperature-with-limits-with-hysteresis",
+  "ssom_version": "1.1.0-draft",
+  "subject_ref": "urn:ssom:asset:sub132-transformer-t4",
+  "metric": "top_oil_temperature",
+  "display_name": "Transformer T4 top-oil temperature",
+  "quantity_kind": "temperature",
+  "signal_context": {
+    "measurement_target_ref": "urn:ssom:asset:sub132-transformer-t4",
+    "source_device_ref": "urn:ssom:asset:example-monitor-m5-sn-0042",
+    "source_signal_ref": "modbus:GW-A2:unit=1:hr:41213",
+    "engineering_unit": {
+      "unit_code": "DEG_C",
+      "vocabulary_id": "ssom-core-quantity-kind-unit-vocabulary",
+      "symbol": "degC"
+    },
+    "engineering_range": {
+      "low": -40,
+      "high": 200,
+      "unit": {
+        "unit_code": "DEG_C",
+        "vocabulary_id": "ssom-core-quantity-kind-unit-vocabulary",
+        "symbol": "degC"
+      }
+    },
+    "sampling_interval": "PT5S",
+    "aggregation_method": "raw_sample",
+    "signal_role": "measured",
+    "value_kind": "instantaneous",
+    "reporting": {
+      "mode": "periodic",
+      "expected_interval": "PT5S"
+    },
+    "limits": [
+      {
+        "limit_id": "t4-top-oil-warning-v1",
+        "threshold_type": "high",
+        "threshold_value": 75,
+        "unit": {
+          "unit_code": "DEG_C",
+          "vocabulary_id": "ssom-core-quantity-kind-unit-vocabulary",
+          "symbol": "degC"
+        },
+        "valid_from": "2020-10-06T00:00:00Z",
+        "valid_to": "2024-04-22T23:59:59Z",
+        "hysteresis": {
+          "value": 2
+        },
+        "clear_delay_duration": "PT1M"
+      },
+      {
+        "limit_id": "t4-top-oil-warning-v2",
+        "threshold_type": "high",
+        "threshold_value": 82,
+        "unit": {
+          "unit_code": "DEG_C",
+          "vocabulary_id": "ssom-core-quantity-kind-unit-vocabulary",
+          "symbol": "degC"
+        },
+        "valid_from": "2024-04-23T00:00:00Z",
+        "hysteresis": {
+          "value": 2
+        },
+        "clear_delay_duration": "PT1M"
+      },
+      {
+        "limit_id": "t4-top-oil-breach-v1",
+        "threshold_type": "high_high",
+        "threshold_value": 92,
+        "unit": {
+          "unit_code": "DEG_C",
+          "vocabulary_id": "ssom-core-quantity-kind-unit-vocabulary",
+          "symbol": "degC"
+        },
+        "persistence_duration": "PT10M",
+        "valid_from": "2020-10-06T00:00:00Z",
+        "hysteresis": {
+          "value": 2
+        },
+        "clear_delay_duration": "PT1M"
+      }
+    ]
+  },
+  "calibration_context": {
+    "calibration_status": "calibrated",
+    "sensor_ref": "urn:ssom:asset:example-monitor-m5-sn-0042"
+  },
+  "source_identifier_assignments": [],
+  "state_lineage": {
+    "valid_from": "2020-10-06T00:00:00Z"
+  },
+  "confidence": 0.99,
+  "provenance": {
+    "source_platform": "signal_binding_registry",
+    "source_authority_id": "substation-engineering",
+    "source_reference": "signal:t4-top-oil-temperature-v2",
+    "lineage_id": "lin-t4-top-oil-temperature-v2",
+    "ingest_time": "2028-11-16T05:00:00Z",
+    "processing_time": "2028-11-16T05:00:00Z"
+  }
+}

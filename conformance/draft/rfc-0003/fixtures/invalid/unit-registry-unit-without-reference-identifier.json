@@ -1,0 +1,101 @@
+{
+  "registry_id": "example-registry-for-negative-test",
+  "registry_version": "1.1.0-draft",
+  "status": "draft_proposal",
+  "description": "Governed quantity kinds and the unit codes accepted for each. Every unit carries its UCUM code, its QUDT unit identifier where QUDT has one, and the QUDT dimension vector. Every quantity kind carries its QUDT quantity kind where one fits and says how closely it fits. This registry is a conformance index of references. It is not a new universal unit catalogue (RFC-0002 section 5.5.2 rule 10).",
+  "unit_reference_vocabulary": {
+    "vocabulary_id": "ucum",
+    "name": "Unified Code for Units of Measure"
+  },
+  "reference_vocabularies": [
+    {
+      "vocabulary_id": "ucum",
+      "role": "unit_code",
+      "name": "Unified Code for Units of Measure",
+      "version": "2.2 (ucum-essence.xml revision-date 2024-06-17)",
+      "source": "https://github.com/ucum-org/ucum/blob/main/ucum-essence.xml",
+      "sha256": "dfccea1b5dc284245ebae97edd1dc03c45864da4e87df55bc9851797b4fd0b61"
+    },
+    {
+      "vocabulary_id": "qudt",
+      "role": "unit_and_quantity_kind_identifier",
+      "name": "QUDT units and quantity kinds vocabularies",
+      "version": "qudt-public-repo main, commit 930f0476ca7dbf5703bb7586d0426f640582ab77 (read 2026-12-03)",
+      "source": "https://github.com/qudt/qudt-public-repo/tree/main/src/main/rdf/vocab",
+      "sha256": "5f653c8a871253ef712ddea6d6212d6553304bc4465ddebd71d8c35e4676f245"
+    },
+    {
+      "vocabulary_id": "unece-rec20",
+      "role": "cross_reference_only",
+      "name": "UN/CEFACT Recommendation 20 common codes, as listed by QUDT",
+      "version": "as carried in the QUDT file above; not checked against the UNECE code list",
+      "source": "https://unece.org/trade/uncefact/cl-recommendations"
+    }
+  ],
+  "quantity_kinds": [
+    {
+      "code": "pressure",
+      "introduced_in": "1.0.0",
+      "description": "Force per unit area, gauge, absolute or differential as stated by the signal.",
+      "references": {
+        "match": "exact",
+        "qudt_quantity_kind": "http://qudt.org/vocab/quantitykind/Pressure"
+      },
+      "dimension_vectors": [
+        "A0E0L-1I0M1H0T-2D0"
+      ]
+    },
+    {
+      "code": "length",
+      "introduced_in": "1.1.0-draft",
+      "description": "Length or distance.",
+      "references": {
+        "match": "exact",
+        "qudt_quantity_kind": "http://qudt.org/vocab/quantitykind/Length"
+      },
+      "dimension_vectors": [
+        "A0E0L1I0M0H0T0D0"
+      ]
+    }
+  ],
+  "units": [
+    {
+      "unit_code": "BAR",
+      "reference_code": "bar",
+      "quantity_kinds": [
+        "pressure"
+      ],
+      "references": {
+        "ucum": "bar",
+        "qudt_unit": "http://qudt.org/vocab/unit/BAR",
+        "unece_rec20": "BAR"
+      },
+      "dimension_vector": "A0E0L-1I0M1H0T-2D0"
+    },
+    {
+      "unit_code": "KPA",
+      "reference_code": "kPa",
+      "quantity_kinds": [
+        "pressure"
+      ],
+      "references": {
+        "ucum": "kPa",
+        "unece_rec20": "KPA"
+      },
+      "dimension_vector": "A0E0L-1I0M1H0T-2D0"
+    },
+    {
+      "unit_code": "MM",
+      "reference_code": "mm",
+      "quantity_kinds": [
+        "length"
+      ],
+      "references": {
+        "ucum": "mm",
+        "qudt_unit": "http://qudt.org/vocab/unit/MilliM",
+        "unece_rec20": "MMT"
+      },
+      "dimension_vector": "A0E0L1I0M0H0T0D0"
+    }
+  ]
+}
