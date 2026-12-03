@@ -1,6 +1,6 @@
 # SSOM v1.0.1 Release Notes
 
-- Date: 2026-12-03
+- Date: the date in the heading `## v1.0.1` of `CHANGELOG.md`, which is the one place where the release date is stated
 - Kind: patch release of `SSOM Core v1.0.0`
 
 ## Overview
