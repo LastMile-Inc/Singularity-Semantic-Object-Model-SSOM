@@ -52,6 +52,7 @@ Rationale:
 
 ## 5. Current Version Surface
 
+- Later note, 2026-12-03: this section states the version surface at the date of this audit. The current release is `SSOM Core v1.0.1`, a patch release that corrects the schema identifier base and changes no meaning; see `docs/releases/SSOM_v1_0_1_Release_Notes.md`. This audit is the record of the v1.0.0 release gate and is otherwise unchanged.
 - Current core semantic version: `SSOM Core v1.0.0`
 - Current proprietary profile designation: `Last Mile Platform Operations and SSOM Master Profile v1.0.0`
 - Current authoritative release checklist: `conformance/checklist-v1.0.md`

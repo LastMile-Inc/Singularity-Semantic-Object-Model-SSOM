@@ -2,7 +2,7 @@
 
 ## Unreleased / draft
 
-Nothing under this heading is part of a release. SSOM Core v1.0.0 is unchanged.
+Nothing under this heading is part of a release. It changes nothing in SSOM Core v1.0.1.
 
 ### Added: RFC-0003 Draft, Telemetry Coverage And Extensions (Not Part Of The Standard; Open For Comment)
 
@@ -15,12 +15,39 @@ Nothing under this heading is part of a release. SSOM Core v1.0.0 is unchanged.
 - Added the scripts `npm run validate:draft` and `npm run examples:rfc-0003`.
 - Added `docs/design-decision-register.md`, a living register that states what SSOM is intended to be, indexes ADR-0001 to ADR-0003, records the design decisions behind the RFC-0003 draft with their rationale, alternatives, cost, and compatibility impact, and lists what the design asks of an implementation for integrity, safety, security, and performance. The entries are the proposer's decisions and the editor's rulings while drafting; none is an accepted change to the standard.
 
+### Changed: Draft Schema Identifiers Follow The Published Base
+
+- The `$id` of each of the 22 draft schemas under `schemas/draft/rfc-0003/jsonschema/` moves from `https://ssom.dev/schema/<file>.json` to `https://openssom.org/schema/<file>.json`, with the published schemas (see v1.0.1). The `$id` line is the only line that changes in each file. A draft schema that replaces a published schema still has the same file name and the same `$id`. `npm run validate:draft` gives the same 151 results.
+- The site serves the draft schemas only under `/draft/rfc-0003/schema/`. A draft schema's `$id` is the address it would have if it were published; that address serves the published schema of the same name, or nothing where the draft schema is new. The draft schemas are loaded as a set, as `schemas/draft/rfc-0003/README.md` describes, and are not fetched one at a time.
+
 ### Unchanged
 
-- The published schemas, registry, fixtures, checklists, and `conformance/validate-schemas.mjs` are byte-for-byte unchanged. `npm run validate` gives the same 102 results.
+- The draft material changes no published schema, registry, fixture, or checklist, and does not change `conformance/validate-schemas.mjs`. `npm run validate` gives the same 102 results. The only change to the published schemas since v1.0.0 is the identifier base recorded under v1.0.1.
+
+## v1.0.1 - 2026-12-03
+
+Patch release. It corrects the address under which the schemas are identified and carries one correction to standards-mapping claims that was made after v1.0.0. No field, rule, vocabulary, fixture, or checklist requirement changes. A record that is valid under `SSOM Core v1.0.0` is valid under `SSOM Core v1.0.1`.
+
+### Changed: Schema Identifier Base Corrected
+
+- The `$id` of each of the 48 published schemas under `schemas/jsonschema/` moves from `https://ssom.dev/schema/<file>.json` to `https://openssom.org/schema/<file>.json`. The `$id` line is the only line that changes in each file.
+- Reason: the earlier base was a placeholder address that the project never registered and does not control. `openssom.org` is registered for the project.
+- References between the schemas are relative and are unchanged. `conformance/validate-schemas.mjs` is unchanged, and `npm run validate` gives the same 102 results.
+- Compatibility, in the terms `governance.md` asks for: the change adds nothing and changes no meaning. It is breaking in one respect only, for an implementation that stored, compared, or referred to a schema by its absolute `$id`; such an implementation must update those strings. Affected schema field: `$id`. Affected fixture families: none. Migration path: `docs/migration-v1.0.1.md`. Claim impact: none.
+- Records are unaffected. No fixture carries a schema address, and a record that states `ssom_version` `1.0.0` stays valid and need not be rewritten.
+- The project does not control what the earlier address serves. A schema should not be fetched from it.
+- The decision, the alternatives set aside, and the cost are recorded in `docs/design-decision-register.md`, entry DD-51. Release notes: `docs/releases/SSOM_v1_0_1_Release_Notes.md`.
+
+### Added: Schemas Served At Their Identifiers
+
+- Added `site/build.mjs`, `site/static/`, and `.github/workflows/pages.yml`. They build and deploy a static site in which every published schema is at the path of its `$id`, `/schema/<file>.json`, and the governed relationship registry is at `/registry/`, so that a relative path between a schema and the registry is the same on the site as in the repository.
+- The RFC-0003 draft schemas are served only under `/draft/rfc-0003/schema/`, never under `/schema/`.
+- The build fails if a published schema's `$id` is not the address the file is served at, if a draft schema's `$id` breaks the overlay rule, or if a reference in a served schema does not resolve. `.github/workflows/validate.yml` runs the same build on every push and pull request.
+- Added the script `npm run site:build`.
 
 ### Changed: Two Standards Crosswalk Claims Lowered To What Is Shown
 
+- This correction was made on the main line after v1.0.0 and is first released here. Claim impact: the two standards-mapping claims named below are lower than in v1.0.0.
 - `docs/standards-crosswalk-matrix-v0.9.json`: `iso14224-failure-work-outcome` moves from `maps_to`, low loss, fixture backed to `requires_profile`, medium loss, partial. `isa18-alarm-lifecycle-context` moves from `maps_to`, low loss, fixture backed to `supports_interoperability_with`, medium loss, partial. Each entry states what was not checked.
 - `docs/standards-mapping-v0.9.md`: the ISO 14224 highlight is qualified and an ISA-18.2 and IEC 62682 highlight is added.
 - No schema, fixture, checklist, or harness changes. `npm run validate` gives the same 102 results.
