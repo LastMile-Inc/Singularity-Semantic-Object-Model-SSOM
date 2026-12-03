@@ -4,7 +4,7 @@
 - Repository: `LastMile-Inc/Standardized-Semantic-Object-Model-SSOM`
 - Baseline reviewed: `SSOM Core v1.0.0` as published on `main`
 - Draft reviewed: `RFC-0003-SSOM-Telemetry-Coverage-and-Extensions.md` and the draft material it names
-- Later note, 2026-12-03: after this review was written, the patch release `SSOM Core v1.0.1` changed the `$id` line of each published schema and of each draft schema to the base `https://openssom.org/schema/`. Nothing else in a schema changed, both harnesses give the same results with the same text, and the statements in this review about v1.0.0 hold for v1.0.1. Where this review says the published schemas are unchanged, it means unchanged by the draft.
+- Later note, added with SSOM Core v1.0.1: after this review was written, the patch release `SSOM Core v1.0.1` changed the `$id` line of each published schema and of each draft schema to the base `https://openssom.org/schema/`. Nothing else in a schema changed, both harnesses give the same results with the same text, and the statements in this review about v1.0.0 hold for v1.0.1. Where this review says the published schemas are unchanged, it means unchanged by the draft.
 
 ## Review scope
 
