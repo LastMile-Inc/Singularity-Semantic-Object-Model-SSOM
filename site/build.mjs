@@ -5,6 +5,7 @@
 // The build fails, and writes nothing, if:
 //   - a published schema's `$id` is not exactly the address the schema is served at;
 //   - a draft schema's `$id` breaks the overlay rule of schemas/draft/rfc-0003/README.md;
+//   - a schema of a later draft has the file name of a published schema or of an earlier draft;
 //   - a `$ref` in a served schema does not resolve to a served schema and an existing location in it;
 //   - a draft file would be served under /schema/;
 //   - CONTRIBUTING.md does not state the comment period in its one line, or README.md states a
@@ -35,6 +36,16 @@ const draft = {
   registry: { from: "schemas/draft/rfc-0003/registry", to: "draft/rfc-0003/registry" },
   notices: { from: "schemas/draft/rfc-0003/THIRD-PARTY-NOTICES.md", to: "draft/rfc-0003/THIRD-PARTY-NOTICES.md" }
 };
+
+// Drafts after RFC-0003. Each adds new schemas on top of the published schemas and the RFC-0003
+// overlay, and replaces none.
+const laterDrafts = [
+  {
+    label: "RFC-0004",
+    document: "RFC-0004-SSOM-Operating-History-Episodes-and-Class-Templates.md",
+    schemas: { from: "schemas/draft/rfc-0004/jsonschema", to: "draft/rfc-0004/schema" }
+  }
+];
 
 const failures = [];
 const fail = (message) => failures.push(message);
@@ -162,11 +173,35 @@ if (draft.schemas.to === published.schemas.to || draft.schemas.to.startsWith(`${
   fail(`Draft schemas must not be served under /${published.schemas.to}/.`);
 }
 
+// 2b. Later drafts add schemas and replace none. Each is checked on top of the overlay above and is
+//     served only under its own draft path.
+const laterDraftById = new Map(overlayById);
+const laterDraftNames = new Map();
+for (const set of laterDrafts) {
+  const names = jsonFiles(set.schemas.from);
+  laterDraftNames.set(set, names);
+  for (const name of names) {
+    const schema = readJson(`${set.schemas.from}/${name}`);
+    const publishedAddress = `${origin}/${published.schemas.to}/${name}`;
+    if (schema.$id !== publishedAddress) {
+      fail(`${set.schemas.from}/${name}: "$id" is ${JSON.stringify(schema.$id)}; a draft schema takes the address it would have if published, ${publishedAddress}.`);
+    } else if (laterDraftById.has(schema.$id)) {
+      fail(`${set.schemas.from}/${name}: a schema of this name already exists. ${set.label} adds schemas and replaces none.`);
+    } else {
+      laterDraftById.set(schema.$id, schema);
+    }
+  }
+  if (set.schemas.to === published.schemas.to || set.schemas.to.startsWith(`${published.schemas.to}/`)) {
+    fail(`Draft schemas must not be served under /${published.schemas.to}/.`);
+  }
+}
+
 // 3. References. A published schema must resolve within the published set alone. A draft schema
 //    must resolve within the overlay: the published set with each draft file replacing the
 //    published file of the same name.
 let publishedRefCount = 0;
 let draftRefCount = 0;
+let laterDraftRefCount = 0;
 if (failures.length === 0) {
   for (const name of publishedNames) {
     const schema = publishedById.get(`${origin}/${published.schemas.to}/${name}`);
@@ -175,6 +210,12 @@ if (failures.length === 0) {
   for (const name of draftNames) {
     const schema = overlayById.get(`${origin}/${published.schemas.to}/${name}`);
     draftRefCount += checkRefs(`${draft.schemas.from}/${name}`, schema, overlayById);
+  }
+  for (const set of laterDrafts) {
+    for (const name of laterDraftNames.get(set)) {
+      const schema = laterDraftById.get(`${origin}/${published.schemas.to}/${name}`);
+      laterDraftRefCount += checkRefs(`${set.schemas.from}/${name}`, schema, laterDraftById);
+    }
   }
 }
 
@@ -299,6 +340,26 @@ ${fileList(added, draftTitles)}
   )
 );
 
+for (const set of laterDrafts) {
+  const names = laterDraftNames.get(set);
+  const titles = new Map();
+  for (const name of names) {
+    copy(`${set.schemas.from}/${name}`, `${set.schemas.to}/${name}`);
+    titles.set(name, laterDraftById.get(`${origin}/${published.schemas.to}/${name}`).title);
+  }
+  write(
+    `${set.schemas.to}/index.html`,
+    page(
+      `SSOM ${set.label} draft schemas`,
+      `<h1>SSOM ${set.label} draft schemas</h1>
+<p><strong>Draft. Not part of the standard. Open for comment.</strong> These are the ${names.length} schemas proposed by <a href="${repositoryUrl}/blob/main/${set.document}">${set.label}</a>, copied byte for byte from <code>${set.schemas.from}/</code> of the <a href="${repositoryUrl}">repository</a>. They are served here, apart from the published schemas, so that a draft is never served at a published address.</p>
+<p>Every file is new. Its <code>$id</code> is the address it would have if it were published, under <code>${escapeHtml(origin)}/${published.schemas.to}/</code>; that address serves nothing until the schema is released. The schemas refer to the published schemas as changed by the <a href="../../rfc-0003/schema/">RFC-0003 draft</a>, so they are to be loaded as a set on top of both. The <a href="${repositoryUrl}/blob/main/${set.schemas.from.replace(/\/jsonschema$/, "")}/README.md">draft schemas README</a> states the rule.</p>
+${fileList(names, titles)}
+<p><a href="../../../">SSOM</a></p>`
+    )
+  );
+}
+
 // 5. Check what was written: /schema/ holds the published schemas and nothing else, unchanged.
 const servedSchemaFiles = fs.readdirSync(path.join(outDir, published.schemas.to)).filter((name) => name.endsWith(".json")).sort();
 if (JSON.stringify(servedSchemaFiles) !== JSON.stringify(publishedNames)) {
@@ -319,5 +380,9 @@ console.log(`- ${publishedNames.length} published schemas, each with an "$id" eq
 console.log(`- ${publishedRefCount} references in the published schemas resolve to a served published schema and an existing location in it`);
 console.log(`- ${draftNames.length} draft schemas served only under /${draft.schemas.to}/, each with the "$id" the overlay rule requires`);
 console.log(`- ${draftRefCount} references in the draft schemas resolve within the overlay of the published and the draft schemas`);
+for (const set of laterDrafts) {
+  console.log(`- ${laterDraftNames.get(set).length} ${set.label} draft schemas served only under /${set.schemas.to}/, each new, with the "$id" it would have if published`);
+}
+console.log(`- ${laterDraftRefCount} references in the later draft schemas resolve within the published schemas, the RFC-0003 overlay and their own draft`);
 console.log(`- comment period ${commentPeriod.start} to ${commentPeriod.end} (${commentPeriod.days} days), read from CONTRIBUTING.md; README.md states the same closing date`);
 console.log(`- ${written.length} files written to ${path.relative(repoRoot, outDir) || "."}/`);
