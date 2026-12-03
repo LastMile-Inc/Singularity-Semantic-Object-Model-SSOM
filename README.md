@@ -1,4 +1,30 @@
-# SSOM RFCs
+# Standardized Semantic Object Model (SSOM)
+
+SSOM is an open set of record definitions for industrial operations data: assets, readings, alarms and events, statements worked out from readings, and work and its outcome. It gives a machine one identity that joins all of these, keeps with every value where it came from and how far it can be trusted, and keeps a measurement apart from a derivation or a prediction. It defines meaning only: it is not a protocol, it controls nothing, and it does not replace the standards it refers to.
+
+**Where it stands.** SSOM Core v1.0.1 is the first public release line. It is self-assessed by the maintainer, and no outside party has reviewed it yet. RFC-0003 is a draft.
+
+**Comments are open until 3 March 2027.** [CONTRIBUTING.md](CONTRIBUTING.md) says how to comment and what happens to a comment.
+
+Start here:
+
+- [SSOM in ten minutes](docs/overview.md): what it is, one worked example with the actual records, and what has and has not been shown
+- [Why SSOM, and how it relates to the standards you already use](docs/why-ssom.md)
+- [How to comment](CONTRIBUTING.md), and the [ten open questions on RFC-0003](docs/rfc-0003-open-questions-for-comment.md)
+- The RFCs: [RFC-0002](RFC-0002-SSOM-Core-Operational-Context-and-Conformance.md), the specification of the release; [RFC-0003](RFC-0003-SSOM-Telemetry-Coverage-and-Extensions.md), the draft open for comment; [RFC-0001](RFC-0001-SSOM.md), the foundation
+- [Design decision register](docs/design-decision-register.md): what was decided, why, and what was set aside
+
+Check it yourself:
+
+```sh
+git clone https://github.com/LastMile-Inc/Standardized-Semantic-Object-Model-SSOM.git && cd Standardized-Semantic-Object-Model-SSOM
+npm ci
+npm run validate
+```
+
+The rest of this page is the fuller description and the index of the repository.
+
+## SSOM in more detail
 
 The **Standardized Semantic Object Model (SSOM)** is a draft, vendor-neutral, evidence-aware semantic standard for industrial operations data. SSOM is an AI-native semantic bridge designed to align with and preserve relevant semantics from established OT interoperability, lifecycle, and operations standards. SSOM models industrial **Assets** as the canonical lifecycle entities for identity, identifier continuity, relationships, condition, measurement safety, and a governed operational truth-state lifecycle from observation through verified work outcome.
 
@@ -209,6 +235,7 @@ Each published schema is identified by `https://openssom.org/schema/<file>.json`
 
 ## Participation
 
+- Comments on the released core and on RFC-0003 are open for the period stated in [CONTRIBUTING.md](CONTRIBUTING.md), which also says what a good comment contains and how a decision on it is recorded. Conduct is covered by [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md).
 - Open an issue for feedback, questions, or proposed clarifications.
 - Submit a pull request for documented improvements.
 - Propose extensions through the extension process.
@@ -220,4 +247,4 @@ SSOM is currently maintained by Rodney Runolfson (rrunolfson) and developed in t
 
 ## License
 
-Apache License 2.0
+Apache License 2.0. The text is in [LICENSE](LICENSE). The copyright notice, and a pointer to the notices for third-party material, are in [NOTICE](NOTICE).
