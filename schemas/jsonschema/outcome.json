@@ -1,6 +1,6 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "$id": "https://ssom.dev/schema/outcome.json",
+  "$id": "https://openssom.org/schema/outcome.json",
   "title": "SSOM Outcome",
   "description": "A measured or assessed result following an action, decision, event, or operational condition. Intended and observed outcomes remain distinct.",
   "type": "object",

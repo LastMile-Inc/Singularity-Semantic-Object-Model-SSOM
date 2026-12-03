@@ -1,6 +1,6 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "$id": "https://ssom.dev/schema/profile-origin-free-release-manifest.json",
+  "$id": "https://openssom.org/schema/profile-origin-free-release-manifest.json",
   "title": "SSOM Origin-free Release Profile: Release Manifest",
   "description": "The statement a releasing party makes about one release. It states the conformance level, the base-level facts (the holding window, the token rule, every release group with the number of independent contributing parties behind it, and what each metric follows), and, for each reserve option, whether it is applied and with what setting. It names no contributing party.",
   "type": "object",

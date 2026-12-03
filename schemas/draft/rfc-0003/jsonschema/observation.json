@@ -1,6 +1,6 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "$id": "https://ssom.dev/schema/observation.json",
+  "$id": "https://openssom.org/schema/observation.json",
   "title": "SSOM Observation",
   "description": "A time-indexed measurement or state value that may retain both original source measurement semantics and canonical normalized measurement semantics.",
   "type": "object",

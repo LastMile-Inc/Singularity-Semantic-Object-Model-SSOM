@@ -1,6 +1,6 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "$id": "https://ssom.dev/schema/work-verification.json",
+  "$id": "https://openssom.org/schema/work-verification.json",
   "title": "SSOM Work Verification",
   "description": "Post-work validation or rejection evidence. Work verification must identify the evidence used to validate or reject restoration.",
   "type": "object",

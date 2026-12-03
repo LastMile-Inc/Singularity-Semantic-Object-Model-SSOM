@@ -1,6 +1,6 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "$id": "https://ssom.dev/schema/source-assertion.json",
+  "$id": "https://openssom.org/schema/source-assertion.json",
   "title": "SSOM Source Assertion",
   "description": "A source-attributed statement that remains distinct from observation, inference, recommendation, and fact claims.",
   "type": "object",

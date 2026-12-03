@@ -1,6 +1,6 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "$id": "https://ssom.dev/schema/prediction.json",
+  "$id": "https://openssom.org/schema/prediction.json",
   "title": "SSOM Prediction",
   "description": "A future-oriented estimate or forecast derived from evidence with an explicit target and prediction horizon.",
   "type": "object",

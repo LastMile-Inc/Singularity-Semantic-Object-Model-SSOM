@@ -1,6 +1,6 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "$id": "https://ssom.dev/schema/vocabulary-mapping.json",
+  "$id": "https://openssom.org/schema/vocabulary-mapping.json",
   "title": "SSOM Vocabulary Mapping",
   "description": "A statement that a term used by one source means a registered term, with the evidence for it, how it was produced, whether it has been accepted, and by which decision.",
   "type": "object",

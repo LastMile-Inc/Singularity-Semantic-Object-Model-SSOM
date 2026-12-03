@@ -1,6 +1,6 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "$id": "https://ssom.dev/schema/prognostic.json",
+  "$id": "https://openssom.org/schema/prognostic.json",
   "title": "SSOM Prognostic",
   "description": "A future-oriented maintenance or failure progression projection tied to evidence and an explicit responsible party.",
   "type": "object",

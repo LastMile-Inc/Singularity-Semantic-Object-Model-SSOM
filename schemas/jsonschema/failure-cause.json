@@ -1,6 +1,6 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "$id": "https://ssom.dev/schema/failure-cause.json",
+  "$id": "https://openssom.org/schema/failure-cause.json",
   "title": "SSOM Failure Cause",
   "description": "The causal factor attributed to a failure event or mechanism. A cause is not the same as a failure mode or failure mechanism.",
   "type": "object",

@@ -1,6 +1,6 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "$id": "https://ssom.dev/schema/inference.json",
+  "$id": "https://openssom.org/schema/inference.json",
   "title": "SSOM Inference",
   "description": "A reasoned interpretation derived from evidence, with explicit derivation method, confidence, and responsible model or actor.",
   "type": "object",

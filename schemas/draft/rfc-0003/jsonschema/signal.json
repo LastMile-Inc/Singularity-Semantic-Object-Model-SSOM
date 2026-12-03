@@ -1,6 +1,6 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "$id": "https://ssom.dev/schema/signal.json",
+  "$id": "https://openssom.org/schema/signal.json",
   "title": "SSOM Signal",
   "description": "The standing definition of one series of Observations on one subject: what it measures, how its values are read, and which source point supplies it over which period. It holds once what `signal_context` otherwise repeats on every Observation.",
   "type": "object",

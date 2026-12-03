@@ -1,6 +1,6 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "$id": "https://ssom.dev/schema/profile-deidentified-observation.json",
+  "$id": "https://openssom.org/schema/profile-deidentified-observation.json",
   "title": "SSOM De-identified Contribution Profile: Observation",
   "description": "An Observation with the identity of its owner removed. Every reference is an irreversible token. Every other string is a governed code, a version, or a time. Unknown properties are rejected.",
   "allOf": [

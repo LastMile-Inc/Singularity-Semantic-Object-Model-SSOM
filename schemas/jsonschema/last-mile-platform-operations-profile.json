@@ -1,6 +1,6 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "$id": "https://ssom.dev/schema/last-mile-platform-operations-profile.json",
+  "$id": "https://openssom.org/schema/last-mile-platform-operations-profile.json",
   "title": "Last Mile Platform Operations And SSOM Master Profile",
   "description": "Proprietary Last Mile operating-layer profile that depends on SSOM core semantics without redefining them.",
   "type": "object",

@@ -1,6 +1,6 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "$id": "https://ssom.dev/schema/industry-profile-bundle.json",
+  "$id": "https://openssom.org/schema/industry-profile-bundle.json",
   "title": "SSOM Industry Profile Bundle",
   "description": "Bounded industry-profile scaffold with scope, semantic expectations, exclusions, and an end-to-end example.",
   "type": "object",

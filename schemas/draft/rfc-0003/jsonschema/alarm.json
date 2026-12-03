@@ -1,6 +1,6 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "$id": "https://ssom.dev/schema/alarm.json",
+  "$id": "https://openssom.org/schema/alarm.json",
   "title": "SSOM Alarm",
   "description": "A governed operational alert condition that requires, permits, suppresses, shelves, escalates, or otherwise drives human or automated attention.",
   "type": "object",

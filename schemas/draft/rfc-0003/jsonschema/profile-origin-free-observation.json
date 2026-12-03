@@ -1,6 +1,6 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "$id": "https://ssom.dev/schema/profile-origin-free-observation.json",
+  "$id": "https://openssom.org/schema/profile-origin-free-observation.json",
   "title": "SSOM Origin-free Release Profile: Observation",
   "description": "An Observation as released under the origin-free release profile. It has no place for a source system, a host, an address, a tag, a clock source, a transport time, a software version, a person, a grouping token, or any text. At base level the original measurement keeps the value and unit the source gave; the reserve option rounding_and_source_measurement_removal replaces them with the released value and unit. Unknown properties are rejected.",
   "allOf": [

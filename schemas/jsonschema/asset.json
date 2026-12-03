@@ -1,6 +1,6 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "$id": "https://ssom.dev/schema/asset.json",
+  "$id": "https://openssom.org/schema/asset.json",
   "title": "SSOM Asset",
   "description": "Asset is the canonical lifecycle identity for physical or logical entities participating in industrial operations. Equipment and Device are overlapping operational classifications of an Asset.",
   "type": "object",

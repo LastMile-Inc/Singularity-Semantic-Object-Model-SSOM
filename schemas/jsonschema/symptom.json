@@ -1,6 +1,6 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "$id": "https://ssom.dev/schema/symptom.json",
+  "$id": "https://openssom.org/schema/symptom.json",
   "title": "SSOM Symptom",
   "description": "A directly observed operational symptom. A symptom is not automatically a diagnosis.",
   "type": "object",

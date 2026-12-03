@@ -1,6 +1,6 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "$id": "https://ssom.dev/schema/operational-boundary.json",
+  "$id": "https://openssom.org/schema/operational-boundary.json",
   "title": "SSOM Operational Boundary",
   "description": "A non-serialized operational boundary or organizing context such as a System, Subsystem, Functional System, Process Segment, Production Unit, or Control Entity.",
   "type": "object",

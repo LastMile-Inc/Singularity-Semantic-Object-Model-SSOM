@@ -1,6 +1,6 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "$id": "https://ssom.dev/schema/profile-origin-free-relationship.json",
+  "$id": "https://openssom.org/schema/profile-origin-free-relationship.json",
   "title": "SSOM Origin-free Release Profile: Relationship",
   "description": "A Relationship between two released Assets. Both ends are tokens. Unknown properties are rejected.",
   "allOf": [

@@ -1,6 +1,6 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "$id": "https://ssom.dev/schema/work-outcome.json",
+  "$id": "https://openssom.org/schema/work-outcome.json",
   "title": "SSOM Work Outcome",
   "description": "A specialization of Outcome for work results, including verification linkage, recurrence, and reliability or operational impacts.",
   "allOf": [

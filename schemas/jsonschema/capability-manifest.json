@@ -1,6 +1,6 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "$id": "https://ssom.dev/schema/capability-manifest.json",
+  "$id": "https://openssom.org/schema/capability-manifest.json",
   "title": "SSOM Capability Manifest",
   "description": "Declares the SSOM profiles, evidence, compatibility posture, and qualified standards-mapping claims an implementation supports.",
   "type": "object",

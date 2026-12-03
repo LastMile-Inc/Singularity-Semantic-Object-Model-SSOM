@@ -1,6 +1,6 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "$id": "https://ssom.dev/schema/work-execution.json",
+  "$id": "https://openssom.org/schema/work-execution.json",
   "title": "SSOM Work Execution",
   "description": "A specialization of Action for maintenance or repair work. Completed work is not proof of restored function.",
   "allOf": [

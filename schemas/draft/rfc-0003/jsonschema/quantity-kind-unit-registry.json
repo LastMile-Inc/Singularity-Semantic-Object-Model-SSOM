@@ -1,6 +1,6 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "$id": "https://ssom.dev/schema/quantity-kind-unit-registry.json",
+  "$id": "https://openssom.org/schema/quantity-kind-unit-registry.json",
   "title": "SSOM Quantity Kind And Unit Registry",
   "description": "Machine-readable index of governed quantity kinds and the unit codes accepted for each, with a reference into a recognised unit vocabulary.",
   "type": "object",

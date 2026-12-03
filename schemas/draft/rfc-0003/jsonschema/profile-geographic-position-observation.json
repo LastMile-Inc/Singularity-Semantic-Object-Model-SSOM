@@ -1,6 +1,6 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "$id": "https://ssom.dev/schema/profile-geographic-position-observation.json",
+  "$id": "https://openssom.org/schema/profile-geographic-position-observation.json",
   "title": "SSOM Mobile Asset Profile: Geographic Position Observation",
   "description": "One position fix of a mobile asset as one Observation whose value is a structured position.",
   "allOf": [

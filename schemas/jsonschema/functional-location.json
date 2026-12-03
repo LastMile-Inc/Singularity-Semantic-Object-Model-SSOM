@@ -1,6 +1,6 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "$id": "https://ssom.dev/schema/functional-location.json",
+  "$id": "https://openssom.org/schema/functional-location.json",
   "title": "SSOM Functional Location",
   "description": "A distinct operational or engineering location reference used for placement, context, and succession scenarios without being treated as an Asset identity.",
   "type": "object",

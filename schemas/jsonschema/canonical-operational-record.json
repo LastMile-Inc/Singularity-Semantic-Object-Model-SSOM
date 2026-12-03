@@ -1,6 +1,6 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "$id": "https://ssom.dev/schema/canonical-operational-record.json",
+  "$id": "https://openssom.org/schema/canonical-operational-record.json",
   "title": "SSOM Canonical Operational Record",
   "type": "object",
   "required": [
