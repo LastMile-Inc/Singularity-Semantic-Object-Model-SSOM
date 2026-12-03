@@ -1,7 +1,7 @@
 # SSOM Design Decision Register
 
 - **Status:** Living record. It is updated in batches as the design and the build of SSOM continue. No entry is ever erased; see "Changing this register" and "Revision history" at the end. It records decisions and their reasons. It changes nothing in the standard.
-- **Covers:** what SSOM is intended to be, the three released architecture decision records, the design decisions behind the draft RFC-0003, and what the design asks of an implementation for integrity, safety, security and performance.
+- **Covers:** what SSOM is intended to be, the three released architecture decision records, the design decisions behind the draft RFC-0003, what the design asks of an implementation for integrity, safety, security and performance, and the decisions on the identifiers of the standard itself.
 - **Last updated:** 2026-12-03
 - **License:** Apache-2.0
 
@@ -22,6 +22,8 @@ These are statements of intent. SSOM Core v1.0.0 is a first release and RFC-0003
 
 RFC-0003 is a draft. It is not part of the standard and it is open for comment. Entries DD-01 to DD-50 are therefore the proposer's design decisions behind that draft, and the editor's rulings while drafting it. DD-47 to DD-49 are editor's rulings that are not yet in the RFC text. None is an accepted change to SSOM Core v1.0.0. Any of them can change, or be withdrawn, through the comment process in `governance.md`. Where an entry and the RFC differ, the RFC text is the proposal and the entry is in error.
 
+DD-51 and DD-52, in part I, are of a different kind. They concern the identifiers of the standard itself and not the draft. DD-51 is a decision that is released as SSOM Core v1.0.1. DD-52 is an open point.
+
 The limits stated in the RFC under "Limits of this draft" apply to every entry: the examples are hand-built, nothing has been run on data from a real plant, nothing has had outside review, and several standards were not read.
 
 ## How to read an entry
@@ -39,7 +41,7 @@ Status values:
 
 | Status | Meaning |
 |---|---|
-| `released` | Part of SSOM Core v1.0.0. Recorded in an ADR. |
+| `released` | Part of a release of SSOM Core. Recorded in an ADR, or in the entry itself, which then names the release. |
 | `draft` | A design decision of the proposer, embodied in the RFC-0003 draft. Open for comment. |
 | `editor ruling` | A ruling by the editor on method or scope while drafting. Open for comment. |
 | `build ruling` | A ruling made by a first implementation of the draft where the draft is silent. Provisional, pending build evidence, and a candidate for clarification in the RFC. |
@@ -54,6 +56,7 @@ Conventions:
 - C1 to C10 and P1 to P6 are sections of RFC-0003. "The review" is `docs/reviews/SSOM_RFC_0003_Telemetry_Coverage_And_Standards_Alignment_Review.md`.
 - Draft schemas are in `schemas/draft/rfc-0003/jsonschema/`. Fixtures are named without their directory and are in `conformance/draft/rfc-0003/fixtures/valid/` or `invalid/`. Function names are functions of `conformance/draft/rfc-0003/validate-draft.mjs`.
 - An entry is never erased and an id is never reused. An entry that changes is marked "Replaced by DD-nn" and keeps its text. A withdrawn entry is marked as withdrawn, with the reason. The rules are under "Changing this register".
+- SSOM Core v1.0.1 is a patch release of v1.0.0. It changes the base address of the schema identifiers and no meaning (DD-51). Where an entry or a row of part H says v1.0.0 or v1.0, the statement holds for v1.0.1. Where an entry says that the published schemas are unchanged, it means unchanged by the draft.
 
 ## Contents
 
@@ -123,6 +126,9 @@ Conventions:
   - [H.7 Conformance and versioning](#h7-conformance-and-versioning)
   - [H.8 Performance and scale](#h8-performance-and-scale)
   - [What the repository does not specify](#what-the-repository-does-not-specify)
+- [I. Identifiers of the standard](#i-identifiers-of-the-standard)
+  - [DD-51 Schema identifiers are under an address the project controls and each schema is served there](#dd-51-schema-identifiers-are-under-an-address-the-project-controls-and-each-schema-is-served-there)
+  - [DD-52 The URN prefix of SSOM identifiers is not a registered namespace](#dd-52-the-urn-prefix-of-ssom-identifiers-is-not-a-registered-namespace)
 - [Changing this register](#changing-this-register)
 - [Revision history](#revision-history)
 
@@ -767,6 +773,38 @@ A reader who looks for the following will not find it. It is stated so that the 
 - **Clock synchronisation.** The times and a time confidence can be stated; no accuracy is required.
 - **Retention periods and a deletion procedure,** and how a required deletion (S-54) is reconciled with "no row is rewritten" (S-87). This is an open point.
 - **Safety integrity levels and security levels.** The loss register says they are not modelled (S-77).
+- **A version in a schema identifier.** The address a `$id` names serves the schema of the current main line (DD-51).
+- **A registered namespace for the `urn:ssom:` prefix of identifiers** (DD-52).
+
+## I. Identifiers of the standard
+
+These two entries concern the identifiers of the standard itself: the address that identifies each schema, and the prefix of the identifiers that records carry. They do not belong to the RFC-0003 draft.
+
+### DD-51 Schema identifiers are under an address the project controls and each schema is served there
+
+- **Context.** Every schema carries a `$id`: the address that identifies it, and against which its references to other schemas resolve. From the first draft of the schemas, every `$id` was under `https://ssom.dev/schema/`. That base was a placeholder. The project never registered the address and does not control it, and the address has since been registered by another party. The 48 published schemas of SSOM Core v1.0.0 and the 22 draft schemas of RFC-0003 therefore named an address at which the project could publish nothing, and for whose content the project could not answer. Neither RFC-0002 nor `governance.md` says what a schema identifier must be or how one may change.
+- **Decision.** The base of every `$id` is `https://openssom.org/schema/`, an address registered for the project. The file name after the base is unchanged, and nothing else in any schema changes. Each published schema is served at exactly the address its `$id` names, by a site built from this repository, and the build fails if an identifier and an address differ. The draft schemas move to the same base, keep the overlay rule of DD-03, and are served only under a separate draft path. The change is released as SSOM Core v1.0.1, a patch release, with its one incompatibility stated.
+- **Rationale.** An identifier should be under the control of whoever issues it. Otherwise the issuer can neither serve what the identifier names nor prevent something else from being served there. A reader or a tool that follows a `$id` should reach the schema; that is how a reader checks that an identifier is real. The address is not under the name of any one company, in keeping with the vendor neutrality that `governance.md` lists first among its principles. The change is made now because its cost grows with every implementation that stores the earlier identifiers. It is numbered as a patch because it removes no field, changes no meaning and adds no field, so RFC-0002 section 9 calls for neither a major nor a minor version, and because a major version would require consumers to reject or quarantine records whose meaning has not changed.
+- **Alternatives set aside.**
+  - Keep the earlier base and obtain the address from its holder. Set aside: the identifiers of the standard would depend on a purchase from a party the project does not know, at a price and on a timetable the project does not set. Until it completed, the identifiers would still name an address the project does not control.
+  - Use an address under the name of one company. Set aside: SSOM is meant to be vendor neutral. Its identifiers would carry one organisation's name and would depend on that organisation keeping the address.
+  - Use a URN that does not resolve, for example under `urn:ssom:`. Set aside for three reasons. A URN cannot be followed, so a reader could not fetch a schema from its identifier. The references between the schemas are relative file names, which resolve against an address with a path and would have to be rewritten against a URN. And `urn:ssom:` is not a registered namespace (DD-52), so the identifiers would rest on a name that nobody has assigned to the project.
+  - Change the identifiers and call the result a major version. Set aside: see the rationale. No meaning changes, and RFC-0002 section 9 would have consumers turn away the records of an unsupported major version.
+  - Change the published files in place with no release. Set aside: what was released as v1.0.0 would differ from the files with no record of when or why.
+- **Cost.** An implementation that stored, compared or referred to a schema by its absolute `$id` must update those strings (`docs/migration-v1.0.1.md`). The published files of v1.0.0 change, by one line each. The project must keep the address registered and the site running for as long as the identifiers are in use; if the registration lapsed, the same problem would return. The site is one more thing to maintain. The identifier carries no version, so the address serves the schema of the current main line, and an earlier release is obtained from the history of the repository; this was equally so under the earlier base, and it is not solved here. A draft schema's `$id` is the address it would have if it were published: for the 9 draft schemas that replace a published schema that address serves the published schema, and for the 13 new draft schemas it serves nothing until release, so a draft schema cannot be fetched alone by its identifier and is loaded as a set (DD-03).
+- **Compatibility, specification, status.** Breaking for stored or compared `$id` strings only. No field, fixture or record changes, and a record valid under v1.0.0 is valid under v1.0.1; both harnesses give the same results with the same text. `CHANGELOG.md`, v1.0.1; `docs/releases/SSOM_v1_0_1_Release_Notes.md`; `docs/migration-v1.0.1.md`; `site/build.mjs`; `.github/workflows/pages.yml`. Status: `released`, in SSOM Core v1.0.1.
+
+### DD-52 The URN prefix of SSOM identifiers is not a registered namespace
+
+- **Context.** SSOM identifiers begin with `urn:ssom:`. In the published schemas, 41 patterns, 35 of them distinct, in 37 of the 48 files require an identifier to begin with `urn:ssom:<kind>:`, and RFC-0002 section 7.1 requires an extension to be named `urn:ssom:ext:<organization-or-community>:<domain>:<name>`. The RFC-0003 draft adds tokens of the form `urn:ssom:<kind>:tok:<hex>` in P4 and P6. Under RFC 8141, a URN namespace is either formal, registered with IANA under a name the registrant proposes, or informal, registered with IANA under an assigned name of the form `urn-<number>`. `ssom` is neither. It does not appear in the IANA registry of URN namespaces, read on 2026-12-03, when the registry gave 2026-10-28 as its last update. The prefix is a convention of this project and has no standing outside it. This was found while deciding DD-51.
+- **Decision.** None yet. The open point is whether and when to register `ssom` as a formal URN namespace, to state in the specification that the prefix is a project convention and not a registered namespace, or to move to identifiers of another form.
+- **Rationale.** It is recorded so that no reader takes the prefix for a registered namespace. Record identifiers live as long as the records, so the standing of their prefix is better settled before wide use than after. While the name is unregistered, nothing reserves it for SSOM: the rule in RFC 8141 section 5.1 is that a new formal namespace must not take a name that is already registered.
+- **Alternatives set aside.** None is set aside, because no decision has been taken. The options seen so far:
+  1. Register `ssom` as a formal namespace under RFC 8141 section 6. Registration is by expert review of a completed template, which asks for the purpose, the syntax, how identifiers are assigned, security and privacy, interoperability, and resolution. SSOM has not written down who assigns identifiers under the prefix or how uniqueness is kept.
+  2. Keep the prefix and say in RFC-0002 that it is a project convention and not a registered namespace. No identifier changes. The exposure described in the rationale remains.
+  3. Move to identifiers of another form, for example an address under `https://openssom.org/`. This would change the patterns that the published schemas require and every stored identifier, and would need a major version and a migration path.
+- **Cost.** Of leaving the point open: the exposure described in the rationale, and identifiers that have the syntax of a URN and no registered meaning. Of each option: stated with the option.
+- **Compatibility, specification, status.** None; nothing changes. RFC-0002 section 7.1; the `pattern` values of the published schemas; RFC-0003 P4 and P6. Status: `open point`.
 
 ## Changing this register
 
@@ -783,3 +821,4 @@ A comment on a decision is made through the issue and pull-request process in `g
 ## Revision history
 
 - 2026-12-03. First issue. The statement of what SSOM is intended to be; the index of ADR-0001 to ADR-0003; entries DD-01 to DD-50; rows S-01 to S-90.
+- 2026-12-03. Second batch. Added part I with DD-51, the schema identifier base, released as SSOM Core v1.0.1, and DD-52, an open point on the `urn:ssom:` prefix. The meaning of the status `released` is widened from v1.0.0 to any release of SSOM Core. A convention is added that statements about v1.0.0 hold for v1.0.1. Two lines are added to "What the repository does not specify". No earlier entry is changed.
