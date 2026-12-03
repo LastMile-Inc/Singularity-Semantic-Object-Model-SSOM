@@ -27,3 +27,6 @@ jobs:
 
       - name: Run validation harness
         run: npm run validate
+
+      - name: Build site and check schema identifiers
+        run: npm run site:build
