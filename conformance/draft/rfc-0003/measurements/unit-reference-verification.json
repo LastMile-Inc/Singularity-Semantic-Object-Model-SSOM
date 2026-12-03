@@ -1,0 +1,58 @@
+{
+  "ucum_parser": "@lhncbc/ucum-lhc 8.0.1",
+  "qudt_files_sha256": {
+    "units": "5f653c8a871253ef712ddea6d6212d6553304bc4465ddebd71d8c35e4676f245",
+    "quantity_kinds": "1e668e84f3ccc455277ad34f6793bedaf2cecd3db025dc309bba9dbfed8b9843"
+  },
+  "summary": {
+    "units": 73,
+    "ucum_code_valid": 73,
+    "units_with_qudt_identifier": 71,
+    "qudt_identifier_found": 71,
+    "ucum_code_equals_qudt_listing": 68,
+    "dimension_equals_qudt": 71,
+    "magnitude_checked": 69,
+    "magnitude_agrees": 66,
+    "quantity_kinds": 40,
+    "quantity_kinds_with_qudt_identifier": 39,
+    "quantity_kind_identifier_found": 39,
+    "quantity_kind_dimension_allowed": 39,
+    "problems": []
+  },
+  "differences_to_explain": {
+    "ucum_code_differs_from_qudt_listing": [
+      {
+        "unit_code": "ONE",
+        "registry": "1",
+        "qudt": []
+      },
+      {
+        "unit_code": "NTU",
+        "registry": "{NTU}",
+        "qudt": []
+      },
+      {
+        "unit_code": "PERCENT_RH",
+        "registry": "%{RH}",
+        "qudt": []
+      }
+    ],
+    "magnitude_differs": [
+      {
+        "unit_code": "RPM",
+        "ucum_magnitude_si": 0.016666666666666666,
+        "qudt_multiplier": 0.10471975511965978
+      },
+      {
+        "unit_code": "PH",
+        "ucum_magnitude_si": 6.0221367e+25,
+        "qudt_multiplier": 0
+      },
+      {
+        "unit_code": "NTU",
+        "ucum_magnitude_si": 1,
+        "qudt_multiplier": 0
+      }
+    ]
+  }
+}

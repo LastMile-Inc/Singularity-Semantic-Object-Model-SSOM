@@ -1,0 +1,109 @@
+{
+  "record_id": "urn:ssom:record:cs2-k101-discharge-pressure-20281113t211000z",
+  "semantic_truth_state": "observation",
+  "ssom_version": "1.0.0",
+  "subject_ref": "urn:ssom:asset:compressor-station-2-k-101",
+  "metric": "discharge_pressure",
+  "value": 1184.0,
+  "unit": "psi",
+  "event_time": "2028-11-13T21:10:00.118Z",
+  "quality": {
+    "status": "good",
+    "validation_status": "valid",
+    "score": 0.99,
+    "source_quality": {
+      "opcua_status_code": "0x00000000",
+      "opcua_status_name": "Good",
+      "opcua_eu_unit_id": 5066068
+    }
+  },
+  "original_measurement": {
+    "source_value": 1184.0,
+    "source_unit": {
+      "unit_code": "PSI",
+      "vocabulary_id": "ucum-compatible",
+      "symbol": "psi",
+      "dimension": "pressure"
+    },
+    "source_timestamp": "2028-11-13T21:10:00.118Z",
+    "source_representation": "numeric_scalar"
+  },
+  "canonical_measurement": {
+    "quantity_kind": "pressure",
+    "canonical_value": 8163.39,
+    "canonical_unit": {
+      "unit_code": "KPA",
+      "vocabulary_id": "ucum-compatible",
+      "symbol": "kPa",
+      "dimension": "pressure"
+    }
+  },
+  "conversion_lineage": {
+    "source_unit": {
+      "unit_code": "PSI",
+      "vocabulary_id": "ucum-compatible",
+      "symbol": "psi"
+    },
+    "canonical_unit": {
+      "unit_code": "KPA",
+      "vocabulary_id": "ucum-compatible",
+      "symbol": "kPa"
+    },
+    "formula_reference": "1 psi = 6.894757 kPa",
+    "conversion_method": "deterministic_unit_conversion",
+    "conversion_service": "ssom-unit-normalizer",
+    "conversion_version": "2026.11.1",
+    "conversion_timestamp": "2028-11-13T21:10:00.500Z"
+  },
+  "measurement_quality": {
+    "quality_code": "good",
+    "communication_quality": "good",
+    "validity_status": "valid",
+    "missing_data_state": "present",
+    "stale_data_state": "fresh"
+  },
+  "signal_context": {
+    "measurement_target_ref": "urn:ssom:asset:compressor-station-2-k-101",
+    "source_device_ref": "urn:ssom:asset:cs2-k101-pt-1203",
+    "source_signal_ref": "nsu=urn:cs2:plc1;s=K101.PT1203.PV",
+    "engineering_unit": {
+      "unit_code": "PSI",
+      "vocabulary_id": "ucum-compatible",
+      "symbol": "psi",
+      "dimension": "pressure"
+    },
+    "engineering_range": {
+      "low": 0,
+      "high": 2000,
+      "unit": {
+        "unit_code": "PSI",
+        "vocabulary_id": "ucum-compatible",
+        "symbol": "psi",
+        "dimension": "pressure"
+      }
+    },
+    "sampling_interval": "PT0.5S",
+    "aggregation_method": "raw_sample"
+  },
+  "time_synchronization_context": {
+    "source_timestamp": "2028-11-13T21:10:00.118Z",
+    "ingestion_timestamp": "2028-11-13T21:10:00.300Z",
+    "clock_source_context": "opcua_source_timestamp; server_timestamp=2028-11-13T21:10:00.131Z",
+    "ordering_state": "in_order"
+  },
+  "provenance": {
+    "source_platform": "opcua_server",
+    "source_authority_id": "cs2-plc1",
+    "source_reference": "nsu=urn:cs2:plc1;s=K101.PT1203.PV",
+    "lineage_id": "lin-cs2-k101-pt1203-0001",
+    "ingest_time": "2028-11-13T21:10:00.300Z",
+    "processing_time": "2028-11-13T21:10:00.500Z"
+  },
+  "temporal_integrity": {
+    "event_time": "2028-11-13T21:10:00.118Z",
+    "source_time": "2028-11-13T21:10:00.118Z",
+    "receive_time": "2028-11-13T21:10:00.300Z",
+    "processing_time": "2028-11-13T21:10:00.500Z",
+    "delivery_classification": "live"
+  }
+}

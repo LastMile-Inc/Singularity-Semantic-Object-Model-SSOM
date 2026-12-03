@@ -1,0 +1,75 @@
+{
+  "record_id": "urn:ssom:record:pv-east-inv04-energy-interval-20281113t211500z",
+  "semantic_truth_state": "observation",
+  "ssom_version": "1.0.0",
+  "subject_ref": "urn:ssom:asset:pv-east-inverter-04",
+  "metric": "ac_energy_exported",
+  "value": 12.4,
+  "unit": "kWh",
+  "event_time": "2028-11-13T21:15:00Z",
+  "quality": {
+    "status": "uncertain",
+    "validation_status": "partial",
+    "reasons": [
+      "no_governed_unit_mapping_for_kwh"
+    ]
+  },
+  "original_measurement": {
+    "source_value": 12.4,
+    "source_unit": {
+      "unit_code": "KWH",
+      "vocabulary_id": "ucum-compatible",
+      "symbol": "kWh",
+      "dimension": "energy"
+    },
+    "source_timestamp": "2028-11-13T21:15:00Z",
+    "source_representation": "numeric_scalar"
+  },
+  "measurement_quality": {
+    "quality_code": "good",
+    "communication_quality": "good",
+    "validity_status": "valid",
+    "missing_data_state": "present",
+    "stale_data_state": "fresh"
+  },
+  "signal_context": {
+    "measurement_target_ref": "urn:ssom:asset:pv-east-inverter-04",
+    "source_signal_ref": "sunspec:inv04:WH:interval",
+    "engineering_unit": {
+      "unit_code": "KWH",
+      "vocabulary_id": "ucum-compatible",
+      "symbol": "kWh",
+      "dimension": "energy"
+    },
+    "sampling_interval": "PT15M",
+    "aggregation_method": "delta"
+  },
+  "time_synchronization_context": {
+    "source_timestamp": "2028-11-13T21:15:00Z",
+    "ingestion_timestamp": "2028-11-13T21:15:03Z",
+    "clock_source_context": "inverter_ntp",
+    "ordering_state": "in_order"
+  },
+  "provenance": {
+    "source_platform": "plant_controller",
+    "source_authority_id": "pv-east-ppc",
+    "source_reference": "sunspec:inv04:WH:interval",
+    "lineage_id": "lin-pv-inv04-wh-0001",
+    "ingest_time": "2028-11-13T21:15:03Z",
+    "processing_time": "2028-11-13T21:15:04Z"
+  },
+  "temporal_integrity": {
+    "event_time": "2028-11-13T21:15:00Z",
+    "source_time": "2028-11-13T21:15:00Z",
+    "receive_time": "2028-11-13T21:15:03Z",
+    "processing_time": "2028-11-13T21:15:04Z",
+    "delivery_classification": "live"
+  },
+  "extensions": {
+    "measurement_comparability": {
+      "comparable": false,
+      "comparable_view_eligible": false,
+      "reason": "no_governed_unit_mapping_in_ssom_v1_0"
+    }
+  }
+}

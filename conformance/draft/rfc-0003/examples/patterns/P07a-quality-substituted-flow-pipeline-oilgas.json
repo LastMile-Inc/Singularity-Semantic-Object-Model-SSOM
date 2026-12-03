@@ -1,0 +1,107 @@
+{
+  "record_id": "urn:ssom:record:pl12-station4-flow-20281113t211000z",
+  "semantic_truth_state": "observation",
+  "ssom_version": "1.0.0",
+  "subject_ref": "urn:ssom:asset:pl12-station4-meter-run-a",
+  "metric": "volumetric_flow",
+  "value": 1840.0,
+  "unit": "gal/min",
+  "event_time": "2028-11-13T21:10:00Z",
+  "quality": {
+    "status": "estimated",
+    "validation_status": "valid",
+    "score": 0.6,
+    "reasons": [
+      "operator_substituted_value",
+      "transmitter_out_of_service"
+    ],
+    "source_quality": {
+      "scada_flags": [
+        "MANUAL_OVERRIDE"
+      ]
+    }
+  },
+  "original_measurement": {
+    "source_value": 1840.0,
+    "source_unit": {
+      "unit_code": "GAL_US_PER_MIN",
+      "vocabulary_id": "ucum-compatible",
+      "symbol": "gal/min",
+      "dimension": "volumetric_flow_rate"
+    },
+    "source_timestamp": "2028-11-13T21:10:00Z",
+    "source_representation": "numeric_scalar"
+  },
+  "canonical_measurement": {
+    "quantity_kind": "volumetric_flow_rate",
+    "canonical_value": 116.08,
+    "canonical_unit": {
+      "unit_code": "L_PER_S",
+      "vocabulary_id": "ucum-compatible",
+      "symbol": "L/s",
+      "dimension": "volumetric_flow_rate"
+    }
+  },
+  "conversion_lineage": {
+    "source_unit": {
+      "unit_code": "GAL_US_PER_MIN",
+      "vocabulary_id": "ucum-compatible",
+      "symbol": "gal/min"
+    },
+    "canonical_unit": {
+      "unit_code": "L_PER_S",
+      "vocabulary_id": "ucum-compatible",
+      "symbol": "L/s"
+    },
+    "formula_reference": "1 gal(US)/min = 0.0630902 L/s",
+    "conversion_method": "deterministic_unit_conversion",
+    "conversion_service": "ssom-unit-normalizer",
+    "conversion_version": "2026.11.1",
+    "conversion_timestamp": "2028-11-13T21:10:03Z"
+  },
+  "measurement_quality": {
+    "quality_code": "estimated",
+    "communication_quality": "good",
+    "validity_status": "substituted",
+    "missing_data_state": "present",
+    "stale_data_state": "fresh"
+  },
+  "calibration_context": {
+    "calibration_status": "out_of_service",
+    "instrument_ref": "urn:ssom:asset:pl12-station4-ft-401"
+  },
+  "signal_context": {
+    "measurement_target_ref": "urn:ssom:asset:pl12-station4-meter-run-a",
+    "source_device_ref": "urn:ssom:asset:pl12-station4-ft-401",
+    "source_signal_ref": "scada:PL12:STN4:FT401.PV",
+    "engineering_unit": {
+      "unit_code": "GAL_US_PER_MIN",
+      "vocabulary_id": "ucum-compatible",
+      "symbol": "gal/min",
+      "dimension": "volumetric_flow_rate"
+    },
+    "sampling_interval": "PT5S",
+    "aggregation_method": "raw_sample"
+  },
+  "time_synchronization_context": {
+    "source_timestamp": "2028-11-13T21:10:00Z",
+    "ingestion_timestamp": "2028-11-13T21:10:02Z",
+    "clock_source_context": "scada_host_ntp",
+    "ordering_state": "in_order"
+  },
+  "provenance": {
+    "source_platform": "scada",
+    "source_authority_id": "pl12-scada",
+    "source_reference": "scada:PL12:STN4:FT401.PV",
+    "lineage_id": "lin-pl12-ft401-0001",
+    "ingest_time": "2028-11-13T21:10:02Z",
+    "processing_time": "2028-11-13T21:10:03Z"
+  },
+  "temporal_integrity": {
+    "event_time": "2028-11-13T21:10:00Z",
+    "source_time": "2028-11-13T21:10:00Z",
+    "receive_time": "2028-11-13T21:10:02Z",
+    "processing_time": "2028-11-13T21:10:03Z",
+    "delivery_classification": "live"
+  }
+}

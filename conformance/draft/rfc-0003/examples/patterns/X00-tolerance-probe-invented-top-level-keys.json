@@ -1,0 +1,31 @@
+{
+  "record_id": "urn:ssom:record:tolerance-probe-invented-top-level-key",
+  "semantic_truth_state": "observation",
+  "ssom_version": "1.0.0",
+  "subject_ref": "urn:ssom:asset:any",
+  "metric": "anything",
+  "value": 1,
+  "event_time": "2028-11-13T21:10:00Z",
+  "quality": {
+    "status": "good",
+    "validation_status": "valid"
+  },
+  "provenance": {
+    "source_platform": "probe",
+    "source_authority_id": "probe",
+    "source_reference": "probe",
+    "lineage_id": "probe",
+    "ingest_time": "2028-11-13T21:10:00Z",
+    "processing_time": "2028-11-13T21:10:00Z"
+  },
+  "temporal_integrity": {
+    "event_time": "2028-11-13T21:10:00Z",
+    "receive_time": "2028-11-13T21:10:00Z",
+    "processing_time": "2028-11-13T21:10:00Z",
+    "delivery_classification": "live"
+  },
+  "zz_not_in_ssom": {
+    "this_key": "is defined nowhere in SSOM v1.0"
+  },
+  "batch_id": "B-2028-1107"
+}

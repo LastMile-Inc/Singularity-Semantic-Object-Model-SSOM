@@ -1,0 +1,134 @@
+{
+  "observations": [
+    {
+      "record_id": "urn:ssom:record:t4-top-oil-20281113t211200z",
+      "semantic_truth_state": "observation",
+      "ssom_version": "1.0.0",
+      "subject_ref": "urn:ssom:asset:sub132-transformer-t4",
+      "metric": "top_oil_temperature",
+      "value": 92.4,
+      "unit": "degC",
+      "event_time": "2028-11-13T21:12:00Z",
+      "quality": {
+        "status": "good",
+        "validation_status": "valid"
+      },
+      "provenance": {
+        "source_platform": "modbus_gateway",
+        "source_authority_id": "gw-a2",
+        "source_reference": "modbus:GW-A2:hr:41213",
+        "lineage_id": "lin-t4-topoil-20281113t211200z",
+        "ingest_time": "2028-11-13T21:12:01Z",
+        "processing_time": "2028-11-13T21:12:01Z"
+      },
+      "temporal_integrity": {
+        "event_time": "2028-11-13T21:12:00Z",
+        "receive_time": "2028-11-13T21:12:01Z",
+        "processing_time": "2028-11-13T21:12:01Z",
+        "delivery_classification": "live"
+      }
+    },
+    {
+      "record_id": "urn:ssom:record:t4-top-oil-20281113t223300z",
+      "semantic_truth_state": "observation",
+      "ssom_version": "1.0.0",
+      "subject_ref": "urn:ssom:asset:sub132-transformer-t4",
+      "metric": "top_oil_temperature",
+      "value": 91.9,
+      "unit": "degC",
+      "event_time": "2028-11-13T22:33:00Z",
+      "quality": {
+        "status": "good",
+        "validation_status": "valid"
+      },
+      "provenance": {
+        "source_platform": "modbus_gateway",
+        "source_authority_id": "gw-a2",
+        "source_reference": "modbus:GW-A2:hr:41213",
+        "lineage_id": "lin-t4-topoil-20281113t223300z",
+        "ingest_time": "2028-11-13T22:33:01Z",
+        "processing_time": "2028-11-13T22:33:01Z"
+      },
+      "temporal_integrity": {
+        "event_time": "2028-11-13T22:33:00Z",
+        "receive_time": "2028-11-13T22:33:01Z",
+        "processing_time": "2028-11-13T22:33:01Z",
+        "delivery_classification": "live"
+      }
+    }
+  ],
+  "alarms": [
+    {
+      "alarm_id": "urn:ssom:alarm:t4-top-oil-limit-20281113",
+      "semantic_truth_state": "alarm",
+      "ssom_version": "1.0.0",
+      "subject_ref": "urn:ssom:asset:sub132-transformer-t4",
+      "alarm_type": "top_oil_temperature_high",
+      "alarm_state": "cleared",
+      "raised_at": "2028-11-13T21:12:00Z",
+      "cleared_at": "2028-11-13T22:33:00Z",
+      "severity": "critical",
+      "priority": "critical",
+      "derivation_type": "observation_threshold_breach",
+      "observation_ref": "urn:ssom:record:t4-top-oil-20281113t211200z",
+      "threshold": {
+        "threshold_type": "high_high",
+        "threshold_value": 92,
+        "unit": {
+          "unit_code": "DEG_C",
+          "vocabulary_id": "ucum-compatible",
+          "symbol": "degC",
+          "dimension": "temperature"
+        },
+        "source_reference": "limits:t4:top_oil:breach"
+      },
+      "lifecycle": {
+        "canonical_alarm_state": "cleared",
+        "original_source_alarm_state": "RTN",
+        "state_transitions": [
+          {
+            "from_state": "unknown",
+            "to_state": "active",
+            "transition_type": "raised",
+            "event_time": "2028-11-13T21:12:00Z",
+            "confidence": 0.99,
+            "evidence_refs": [
+              "urn:ssom:record:t4-top-oil-20281113t211200z"
+            ]
+          },
+          {
+            "from_state": "active",
+            "to_state": "acknowledged",
+            "transition_type": "acknowledged",
+            "event_time": "2028-11-13T21:17:00Z",
+            "confidence": 1.0
+          },
+          {
+            "from_state": "acknowledged",
+            "to_state": "cleared",
+            "transition_type": "cleared",
+            "event_time": "2028-11-13T22:33:00Z",
+            "confidence": 0.99,
+            "evidence_refs": [
+              "urn:ssom:record:t4-top-oil-20281113t223300z"
+            ]
+          }
+        ]
+      },
+      "provenance": {
+        "source_platform": "condition_engine",
+        "source_authority_id": "example-control",
+        "source_reference": "alarm:t4:top_oil:breach:20281113",
+        "lineage_id": "lin-t4-topoil-alarm-0001",
+        "ingest_time": "2028-11-13T21:12:01Z",
+        "processing_time": "2028-11-13T21:12:02Z"
+      },
+      "temporal_integrity": {
+        "event_time": "2028-11-13T21:12:00Z",
+        "receive_time": "2028-11-13T21:12:01Z",
+        "processing_time": "2028-11-13T21:12:02Z",
+        "delivery_classification": "live"
+      }
+    }
+  ]
+}

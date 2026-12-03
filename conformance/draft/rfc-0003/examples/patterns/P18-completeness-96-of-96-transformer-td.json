@@ -1,0 +1,36 @@
+{
+  "assertion_id": "urn:ssom:assertion:t4-load-completeness-20281116",
+  "semantic_truth_state": "derived_assertion",
+  "ssom_version": "1.0.0",
+  "assertion_type": "data_completeness",
+  "subject_ref": "urn:ssom:asset:sub132-transformer-t4",
+  "asserted_property": "reading_completeness:loading_mva",
+  "asserted_value": {
+    "expected_count": 96,
+    "received_count": 96,
+    "window_start": "2028-11-16T05:00:00Z",
+    "window_end": "2028-11-17T05:00:00Z",
+    "expected_interval": "PT15M"
+  },
+  "derived_at": "2028-11-17T05:00:30Z",
+  "evidence_refs": [
+    "urn:ssom:record:t4-load-20281116t050000z",
+    "urn:ssom:record:t4-load-20281117t045500z"
+  ],
+  "derivation_method": "count_of_accepted_observations_against_expected_interval@completeness-1.0.0",
+  "confidence": 1.0,
+  "provenance": {
+    "source_platform": "calc_engine",
+    "source_authority_id": "site-data-platform",
+    "source_reference": "calc:completeness:t4:loading_mva",
+    "lineage_id": "lin-t4-load-completeness-20281116",
+    "ingest_time": "2028-11-17T05:00:30Z",
+    "processing_time": "2028-11-17T05:00:30Z"
+  },
+  "temporal_integrity": {
+    "event_time": "2028-11-17T05:00:00Z",
+    "receive_time": "2028-11-17T05:00:30Z",
+    "processing_time": "2028-11-17T05:00:30Z",
+    "delivery_classification": "reconstructed"
+  }
+}

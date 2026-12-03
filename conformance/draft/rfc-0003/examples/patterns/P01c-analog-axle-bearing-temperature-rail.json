@@ -1,0 +1,88 @@
+{
+  "record_id": "urn:ssom:record:loco4411-axle3-bearing-temp-20281113t211000z",
+  "semantic_truth_state": "observation",
+  "ssom_version": "1.0.0",
+  "subject_ref": "urn:ssom:asset:loco-4411-wheelset-3",
+  "metric": "axle_bearing_temperature",
+  "value": 61.5,
+  "unit": "degC",
+  "event_time": "2028-11-13T21:10:00Z",
+  "quality": {
+    "status": "good",
+    "validation_status": "valid",
+    "score": 0.98
+  },
+  "original_measurement": {
+    "source_value": 61.5,
+    "source_unit": {
+      "unit_code": "DEG_C",
+      "vocabulary_id": "ucum-compatible",
+      "symbol": "degC",
+      "dimension": "temperature"
+    },
+    "source_timestamp": "2028-11-13T21:10:00Z",
+    "source_representation": "numeric_scalar"
+  },
+  "canonical_measurement": {
+    "quantity_kind": "temperature",
+    "canonical_value": 61.5,
+    "canonical_unit": {
+      "unit_code": "DEG_C",
+      "vocabulary_id": "ucum-compatible",
+      "symbol": "degC",
+      "dimension": "temperature"
+    }
+  },
+  "conversion_lineage": {
+    "source_unit": {
+      "unit_code": "DEG_C",
+      "vocabulary_id": "ucum-compatible",
+      "symbol": "degC"
+    },
+    "canonical_unit": {
+      "unit_code": "DEG_C",
+      "vocabulary_id": "ucum-compatible",
+      "symbol": "degC"
+    },
+    "formula_reference": "identity",
+    "conversion_method": "deterministic_unit_conversion",
+    "conversion_service": "ssom-unit-normalizer",
+    "conversion_version": "2026.11.1",
+    "conversion_timestamp": "2028-11-13T21:10:05Z"
+  },
+  "measurement_quality": {
+    "quality_code": "good",
+    "communication_quality": "good",
+    "validity_status": "valid",
+    "missing_data_state": "present",
+    "stale_data_state": "fresh"
+  },
+  "signal_context": {
+    "measurement_target_ref": "urn:ssom:asset:loco-4411-wheelset-3",
+    "source_device_ref": "urn:ssom:asset:loco-4411-tcms",
+    "source_signal_ref": "tcms:4411:axle3:brg_temp",
+    "sampling_interval": "PT10S",
+    "aggregation_method": "raw_sample"
+  },
+  "time_synchronization_context": {
+    "source_timestamp": "2028-11-13T21:10:00Z",
+    "ingestion_timestamp": "2028-11-13T21:10:04Z",
+    "clock_source_context": "onboard_gnss",
+    "ordering_state": "in_order"
+  },
+  "provenance": {
+    "source_platform": "onboard_gateway",
+    "source_authority_id": "loco-4411-tcms",
+    "source_reference": "tcms:4411:axle3:brg_temp",
+    "lineage_id": "lin-loco4411-brg3-0001",
+    "ingest_time": "2028-11-13T21:10:04Z",
+    "processing_time": "2028-11-13T21:10:05Z"
+  },
+  "temporal_integrity": {
+    "event_time": "2028-11-13T21:10:00Z",
+    "source_time": "2028-11-13T21:10:00Z",
+    "receive_time": "2028-11-13T21:10:04Z",
+    "processing_time": "2028-11-13T21:10:05Z",
+    "delivery_classification": "live"
+  }
+}

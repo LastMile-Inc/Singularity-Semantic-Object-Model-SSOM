@@ -1,0 +1,33 @@
+{
+  "assertion_id": "urn:ssom:assertion:t4-rated-power-50mva",
+  "semantic_truth_state": "source_assertion",
+  "ssom_version": "1.0.0",
+  "assertion_type": "nameplate_attribute",
+  "subject_ref": "urn:ssom:asset:sub132-transformer-t4",
+  "asserted_property": "rated_apparent_power",
+  "asserted_value": {
+    "value": 50,
+    "unit": "MVA"
+  },
+  "asserted_by": "manufacturer_nameplate",
+  "asserted_at": "2020-10-06T00:00:00Z",
+  "assertion_state": "confirmed",
+  "confidence": 0.99,
+  "state_lineage": {
+    "valid_from": "2020-10-06T00:00:00Z"
+  },
+  "provenance": {
+    "source_platform": "eam",
+    "source_authority_id": "substation-engineering",
+    "source_reference": "eam:T4:nameplate",
+    "lineage_id": "lin-t4-nameplate-rating",
+    "ingest_time": "2028-11-16T05:00:00Z",
+    "processing_time": "2028-11-16T05:00:01Z"
+  },
+  "temporal_integrity": {
+    "event_time": "2020-10-06T00:00:00Z",
+    "receive_time": "2028-11-16T05:00:00Z",
+    "processing_time": "2028-11-16T05:00:01Z",
+    "delivery_classification": "manual_entry"
+  }
+}

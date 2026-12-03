@@ -1,0 +1,34 @@
+{
+  "record_id": "urn:ssom:record:wtp2-clearwell-free-chlorine-20281113t190000z",
+  "semantic_truth_state": "observation",
+  "ssom_version": "1.0.0",
+  "subject_ref": "urn:ssom:asset:wtp2-clearwell",
+  "metric": "free_chlorine_residual",
+  "value": 1.12,
+  "unit": "mg/L",
+  "event_time": "2028-11-13T19:00:00Z",
+  "quality": {
+    "status": "good",
+    "validation_status": "valid",
+    "reasons": [
+      "grab_sample",
+      "dpd_colorimetric_method"
+    ]
+  },
+  "provenance": {
+    "source_platform": "lims",
+    "source_authority_id": "wtp2-lab:operator:17",
+    "source_reference": "lims:sample:WTP2-2028-11-13-0417",
+    "lineage_id": "lin-wtp2-cl2-0417",
+    "ingest_time": "2028-11-13T19:42:00Z",
+    "processing_time": "2028-11-13T19:42:01Z"
+  },
+  "temporal_integrity": {
+    "event_time": "2028-11-13T19:00:00Z",
+    "source_time": "2028-11-13T19:25:00Z",
+    "receive_time": "2028-11-13T19:42:00Z",
+    "processing_time": "2028-11-13T19:42:01Z",
+    "delivery_classification": "manual_entry",
+    "time_confidence": 0.7
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "record_id": "urn:ssom:record:bkr132-1-position-20281113t211300z",
+  "semantic_truth_state": "observation",
+  "ssom_version": "1.0.0",
+  "subject_ref": "urn:ssom:asset:sub132-breaker-132-1",
+  "metric": "breaker_position",
+  "value": "closed",
+  "event_time": "2028-11-13T21:13:00Z",
+  "quality": {
+    "status": "good",
+    "validation_status": "valid"
+  },
+  "provenance": {
+    "source_platform": "scada",
+    "source_authority_id": "rtu-115",
+    "source_reference": "dnp3:RTU-115:bi:4",
+    "lineage_id": "lin-bkr132-1-pos-0001",
+    "ingest_time": "2028-11-13T21:13:00.200Z",
+    "processing_time": "2028-11-13T21:13:00.600Z"
+  },
+  "temporal_integrity": {
+    "event_time": "2028-11-13T21:13:00Z",
+    "receive_time": "2028-11-13T21:13:00.200Z",
+    "processing_time": "2028-11-13T21:13:00.600Z",
+    "delivery_classification": "live"
+  }
+}

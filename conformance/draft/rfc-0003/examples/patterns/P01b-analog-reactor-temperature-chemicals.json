@@ -1,0 +1,104 @@
+{
+  "record_id": "urn:ssom:record:r310-jacket-temperature-20281113t211000z",
+  "semantic_truth_state": "observation",
+  "ssom_version": "1.0.0",
+  "subject_ref": "urn:ssom:asset:reactor-r310",
+  "metric": "jacket_outlet_temperature",
+  "value": 178.6,
+  "unit": "degF",
+  "event_time": "2028-11-13T21:10:00Z",
+  "quality": {
+    "status": "good",
+    "validation_status": "valid",
+    "score": 0.98
+  },
+  "original_measurement": {
+    "source_value": 178.6,
+    "source_unit": {
+      "unit_code": "DEG_F",
+      "vocabulary_id": "ucum-compatible",
+      "symbol": "degF",
+      "dimension": "temperature"
+    },
+    "source_timestamp": "2028-11-13T21:10:00Z",
+    "source_representation": "numeric_scalar"
+  },
+  "canonical_measurement": {
+    "quantity_kind": "temperature",
+    "canonical_value": 81.44,
+    "canonical_unit": {
+      "unit_code": "DEG_C",
+      "vocabulary_id": "ucum-compatible",
+      "symbol": "degC",
+      "dimension": "temperature"
+    }
+  },
+  "conversion_lineage": {
+    "source_unit": {
+      "unit_code": "DEG_F",
+      "vocabulary_id": "ucum-compatible",
+      "symbol": "degF"
+    },
+    "canonical_unit": {
+      "unit_code": "DEG_C",
+      "vocabulary_id": "ucum-compatible",
+      "symbol": "degC"
+    },
+    "formula_reference": "degC = (degF - 32) * 5 / 9",
+    "conversion_method": "deterministic_unit_conversion",
+    "conversion_service": "ssom-unit-normalizer",
+    "conversion_version": "2026.11.1",
+    "conversion_timestamp": "2028-11-13T21:10:00.900Z"
+  },
+  "measurement_quality": {
+    "quality_code": "good",
+    "communication_quality": "good",
+    "validity_status": "valid",
+    "missing_data_state": "present",
+    "stale_data_state": "fresh"
+  },
+  "signal_context": {
+    "measurement_target_ref": "urn:ssom:asset:reactor-r310",
+    "source_device_ref": "urn:ssom:asset:r310-tt-312",
+    "source_signal_ref": "opcua:ns=2;s=R310.TT312.PV",
+    "engineering_unit": {
+      "unit_code": "DEG_F",
+      "vocabulary_id": "ucum-compatible",
+      "symbol": "degF",
+      "dimension": "temperature"
+    },
+    "engineering_range": {
+      "low": 0,
+      "high": 400,
+      "unit": {
+        "unit_code": "DEG_F",
+        "vocabulary_id": "ucum-compatible",
+        "symbol": "degF",
+        "dimension": "temperature"
+      }
+    },
+    "sampling_interval": "PT1S",
+    "aggregation_method": "raw_sample"
+  },
+  "time_synchronization_context": {
+    "source_timestamp": "2028-11-13T21:10:00Z",
+    "ingestion_timestamp": "2028-11-13T21:10:00.400Z",
+    "clock_source_context": "dcs_ntp",
+    "ordering_state": "in_order"
+  },
+  "provenance": {
+    "source_platform": "dcs",
+    "source_authority_id": "plant-dcs",
+    "source_reference": "opcua:ns=2;s=R310.TT312.PV",
+    "lineage_id": "lin-r310-tt204-0001",
+    "ingest_time": "2028-11-13T21:10:00.400Z",
+    "processing_time": "2028-11-13T21:10:00.900Z"
+  },
+  "temporal_integrity": {
+    "event_time": "2028-11-13T21:10:00Z",
+    "source_time": "2028-11-13T21:10:00Z",
+    "receive_time": "2028-11-13T21:10:00.400Z",
+    "processing_time": "2028-11-13T21:10:00.900Z",
+    "delivery_classification": "live"
+  }
+}

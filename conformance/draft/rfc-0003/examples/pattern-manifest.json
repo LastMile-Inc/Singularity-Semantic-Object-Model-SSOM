@@ -1,0 +1,519 @@
+{
+  "description": "Hand-built examples, one or more per telemetry data pattern. Each file is an attempt to express the pattern with SSOM v1.0.0 as published. `kind` names the repository validation function the file is run through; `expect_v1_0` is the outcome under the published harness; `verdict` is a judgement recorded with the example (HOLDS: every piece of meaning sits in a field SSOM v1.0 names and defines; AWKWARD: accepted, but an essential part of the meaning sits in a free string, the untyped `value`, or an ungoverned convention; NOT: no SSOM v1.0 field carries the meaning). Statements in the notes about what a Sparkplug B or an OPC UA message carries rest on public files that were read. Statements about what Modbus, DNP3, BACnet and IEC 61850 messages carry are recalled and to be verified.",
+  "ssom_version_under_test": "1.0.0",
+  "entries": [
+    {
+      "id": "P01a-analog-discharge-pressure-lift-station-water",
+      "file": "patterns/P01a-analog-discharge-pressure-lift-station-water.json",
+      "kind": "measurement",
+      "expect_v1_0": "valid",
+      "pattern": "P01 periodic analog measurement",
+      "industry": "Water and wastewater",
+      "verdict": "HOLDS",
+      "note": "Pressure is one of the seven quantity kinds the repository validator can normalise. Every part of the reading sits in a named field."
+    },
+    {
+      "id": "P01b-analog-reactor-temperature-chemicals",
+      "file": "patterns/P01b-analog-reactor-temperature-chemicals.json",
+      "kind": "measurement",
+      "expect_v1_0": "valid",
+      "pattern": "P01 periodic analog measurement",
+      "industry": "Chemicals and process plants",
+      "verdict": "HOLDS",
+      "note": "Temperature normalises in the repository validator."
+    },
+    {
+      "id": "P01c-analog-axle-bearing-temperature-rail",
+      "file": "patterns/P01c-analog-axle-bearing-temperature-rail.json",
+      "kind": "measurement",
+      "expect_v1_0": "valid",
+      "pattern": "P01 periodic analog measurement",
+      "industry": "Rail and fleet",
+      "verdict": "HOLDS",
+      "note": "The reading holds. Where the locomotive was when it was taken does not (see P14)."
+    },
+    {
+      "id": "P01d-analog-motor-current-raw-chilled-water-pump-datacentre",
+      "file": "patterns/P01d-analog-motor-current-raw-chilled-water-pump-datacentre.json",
+      "kind": "measurement",
+      "expect_v1_0": "valid",
+      "pattern": "P01 periodic analog measurement",
+      "industry": "Data centres and critical facilities",
+      "verdict": "AWKWARD",
+      "note": "Current in amperes is stored, but only as an unnormalised value with a free-text unit. See P01e for what happens when it is given a quantity kind."
+    },
+    {
+      "id": "P01e-NEG-analog-motor-current-canonical-datacentre",
+      "file": "patterns/P01e-NEG-analog-motor-current-canonical-datacentre.json",
+      "kind": "measurement",
+      "expect_v1_0": "invalid",
+      "pattern": "P01 periodic analog measurement",
+      "industry": "Data centres and critical facilities",
+      "verdict": "NOT",
+      "note": "`current` is in the schema's quantityKind enum, so observation.json accepts this. The repository's measurement check rejects it: its unit catalogue has no ampere."
+    },
+    {
+      "id": "P01e-schema-only-motor-current-canonical-datacentre",
+      "file": "patterns/P01e-schema-only-motor-current-canonical-datacentre.json",
+      "kind": "schema",
+      "schema": "observation.json",
+      "expect_v1_0": "valid",
+      "pattern": "P01 periodic analog measurement",
+      "industry": "Data centres and critical facilities",
+      "verdict": "AWKWARD",
+      "note": "The same file as P01e-NEG, checked against observation.json alone: accepted. Schema and validator disagree for 7 of the 14 enum quantity kinds."
+    },
+    {
+      "id": "P01f-NEG-analog-transformer-load-mva-canonical-td",
+      "file": "patterns/P01f-NEG-analog-transformer-load-mva-canonical-td.json",
+      "kind": "schema",
+      "schema": "observation.json",
+      "expect_v1_0": "invalid",
+      "pattern": "P01 periodic analog measurement",
+      "industry": "Electric transmission and distribution",
+      "verdict": "NOT",
+      "note": "Apparent power is not one of the 14 values of common.json#/$defs/quantityKind. A transformer's load in MVA cannot be a canonical SSOM measurement."
+    },
+    {
+      "id": "P01g-analog-transformer-load-mva-raw-evidence-td",
+      "file": "patterns/P01g-analog-transformer-load-mva-raw-evidence-td.json",
+      "kind": "measurement",
+      "expect_v1_0": "valid",
+      "pattern": "P01 periodic analog measurement",
+      "industry": "Electric transmission and distribution",
+      "verdict": "AWKWARD",
+      "meaning_outside_named_fields": [
+        "extensions.measurement_comparability (required by the validator script, defined in no schema)"
+      ],
+      "note": "SSOM's own answer for a value it cannot normalise: keep it as raw evidence and mark it non-comparable. A well-defined MVA reading has to be stored as if its unit were unknown."
+    },
+    {
+      "id": "P02a-state-breaker-closed-as-observation-td",
+      "file": "patterns/P02a-state-breaker-closed-as-observation-td.json",
+      "kind": "schema",
+      "schema": "observation.json",
+      "expect_v1_0": "valid",
+      "pattern": "P02 discrete or enumerated state",
+      "industry": "Electric transmission and distribution",
+      "verdict": "AWKWARD",
+      "note": "Accepted. `value` is untyped, so 'closed', true, 1 and 'CLOSED' are all equally valid. SSOM has no place that lists the allowed states of a point or maps the source code (DNP3 double-bit 0b10) to a state."
+    },
+    {
+      "id": "P02b-state-pump-stopped-to-running-as-state-transition-datacentre",
+      "file": "patterns/P02b-state-pump-stopped-to-running-as-state-transition-datacentre.json",
+      "kind": "schema",
+      "schema": "state-transition.json",
+      "expect_v1_0": "valid",
+      "pattern": "P02 discrete or enumerated state",
+      "industry": "Data centres and critical facilities",
+      "verdict": "AWKWARD",
+      "note": "The same kind of fact as P02a, written as a State Transition. Both are valid SSOM. The standard does not say which to use for a polled status point, and `transition_type` only offers alarm verbs plus `state_change`."
+    },
+    {
+      "id": "P02c-NEG-state-breaker-structured-without-unit-td",
+      "file": "patterns/P02c-NEG-state-breaker-structured-without-unit-td.json",
+      "kind": "schema",
+      "schema": "observation.json",
+      "expect_v1_0": "invalid",
+      "pattern": "P02 discrete or enumerated state",
+      "industry": "Electric transmission and distribution",
+      "verdict": "NOT",
+      "note": "`source_representation` offers boolean_state and string_state, but originalMeasurement always requires `source_unit`. A breaker position has no unit, so the structured form cannot be used for a state without inventing one."
+    },
+    {
+      "id": "P03-counter-energy-register-rollover-building",
+      "file": "patterns/P03-counter-energy-register-rollover-building.json",
+      "kind": "event-alarm-bundle",
+      "expect_v1_0": "valid",
+      "pattern": "P03 counter or totaliser that resets or rolls over",
+      "industry": "Commercial buildings",
+      "verdict": "NOT",
+      "meaning_outside_named_fields": [
+        "extensions.counter.rollover_modulus",
+        "extensions.counter.reset_detected",
+        "event_type 'counter_rollover' (free string)"
+      ],
+      "note": "The two register readings are stored. Nothing in SSOM v1.0 says the point is a running total, at what value it wraps, or that 43 after 99,999,871 is a wrap and not a fall. `aggregation_method: sum` describes how one sample was built, not an accumulation. The meaning is carried by an invented extension and a free-text event type."
+    },
+    {
+      "id": "P04a-setpoint-as-context-supply-air-temperature-building",
+      "file": "patterns/P04a-setpoint-as-context-supply-air-temperature-building.json",
+      "kind": "measurement",
+      "expect_v1_0": "valid",
+      "pattern": "P04 setpoint and commanded value",
+      "industry": "Commercial buildings",
+      "verdict": "HOLDS",
+      "note": "A setpoint as context of a measured value has a named field: signal_context.setpoint."
+    },
+    {
+      "id": "P04b-setpoint-series-and-command-chilled-water-pump-datacentre",
+      "file": "patterns/P04b-setpoint-series-and-command-chilled-water-pump-datacentre.json",
+      "kind": "event-alarm-bundle",
+      "expect_v1_0": "valid",
+      "pattern": "P04 setpoint and commanded value",
+      "industry": "Data centres and critical facilities",
+      "verdict": "AWKWARD",
+      "meaning_outside_named_fields": [
+        "the word 'setpoint' inside the free-text `metric`",
+        "event_type 'run_command_issued' (free string)"
+      ],
+      "note": "A setpoint that is its own time series, and a command, are stored. That they are a setpoint and a command, and not measurements, is carried only by the wording of `metric` and `event_type`. A second implementer could equally use an Action record for the command."
+    },
+    {
+      "id": "P05-alarm-raised-acknowledged-cleared-top-oil-td",
+      "file": "patterns/P05-alarm-raised-acknowledged-cleared-top-oil-td.json",
+      "kind": "event-alarm-bundle",
+      "expect_v1_0": "valid",
+      "pattern": "P05 alarm or event with a start and an end",
+      "industry": "Electric transmission and distribution",
+      "verdict": "HOLDS",
+      "note": "Start (raised_at), acknowledgement and end (cleared_at) are named fields, and the repository checks the transition chain is ordered and ends in the stated state. An Event, by contrast, has one time and no end."
+    },
+    {
+      "id": "P06-limit-warning-and-breach-with-validity-top-oil-td",
+      "file": "patterns/P06-limit-warning-and-breach-with-validity-top-oil-td.json",
+      "kind": "truth-state-bundle-schema",
+      "expect_v1_0": "valid",
+      "pattern": "P06 limit with warning and breach levels and validity over time",
+      "industry": "Electric transmission and distribution",
+      "verdict": "AWKWARD",
+      "meaning_outside_named_fields": [
+        "asserted_property names (free strings)",
+        "asserted_value shape {value, unit} (untyped)",
+        "assertion_type 'operating_limit' (free string)"
+      ],
+      "note": "A limit that exists before any alarm fires has no record of its own in SSOM v1.0. thresholdReference appears only inside an Alarm that has already been raised, and signal_context.alarm_threshold holds one value with no level. The generic Source Assertion can carry it with validity and succession, but the property names, the level and the unit are conventions the standard does not define."
+    },
+    {
+      "id": "P07a-quality-substituted-flow-pipeline-oilgas",
+      "file": "patterns/P07a-quality-substituted-flow-pipeline-oilgas.json",
+      "kind": "measurement",
+      "expect_v1_0": "valid",
+      "pattern": "P07 quality flag and bad, stale or substituted value",
+      "industry": "Oil and gas",
+      "verdict": "HOLDS",
+      "note": "Substituted, estimated, out-of-service and the source's own flag each have a named field."
+    },
+    {
+      "id": "P07b-quality-bad-no-value-wet-well-level-water",
+      "file": "patterns/P07b-quality-bad-no-value-wet-well-level-water.json",
+      "kind": "schema",
+      "schema": "observation.json",
+      "expect_v1_0": "valid",
+      "pattern": "P07 quality flag and bad, stale or substituted value",
+      "industry": "Water and wastewater",
+      "verdict": "HOLDS",
+      "note": "A bad reading with no usable value is accepted with `value: null` and quality.status bad."
+    },
+    {
+      "id": "P08a-late-arrival-air-temperature-cold-chain",
+      "file": "patterns/P08a-late-arrival-air-temperature-cold-chain.json",
+      "kind": "measurement",
+      "expect_v1_0": "valid",
+      "pattern": "P08 late and out-of-order data and a correction",
+      "industry": "Food and cold chain",
+      "verdict": "HOLDS",
+      "note": "Event time 20:40, received 21:25 after an outage. delivery_classification and ordering_state name it."
+    },
+    {
+      "id": "P08b-correction-of-earlier-value-air-temperature-cold-chain",
+      "file": "patterns/P08b-correction-of-earlier-value-air-temperature-cold-chain.json",
+      "kind": "measurement",
+      "expect_v1_0": "valid",
+      "pattern": "P08 late and out-of-order data and a correction",
+      "industry": "Food and cold chain",
+      "verdict": "HOLDS",
+      "note": "A correction is a new record that points at the one it corrects (state_lineage.correction_of_ref, supersedes_refs). The earlier record is not rewritten."
+    },
+    {
+      "id": "P09-report-by-exception-deadband-dnp3-recloser-current-td",
+      "file": "patterns/P09-report-by-exception-deadband-dnp3-recloser-current-td.json",
+      "kind": "schema",
+      "schema": "observation.json",
+      "expect_v1_0": "valid",
+      "pattern": "P09 deadband or report-by-exception",
+      "protocol": "DNP3",
+      "industry": "Electric transmission and distribution",
+      "verdict": "NOT",
+      "meaning_outside_named_fields": [
+        "extensions.reporting.mode",
+        "extensions.reporting.deadband",
+        "extensions.reporting.integrity_poll_interval"
+      ],
+      "note": "The reading is stored. That the point reports only on a 5 A change, so the 16 silent minutes before it mean 'within 5 A of 403 A' and not 'no data', has no field in SSOM v1.0. signal_context.sampling_interval cannot say it. The repository's own guidance says historian compression and exception semantics are not standardised."
+    },
+    {
+      "id": "P10-waveform-gearbox-vibration-wind-turbine",
+      "file": "patterns/P10-waveform-gearbox-vibration-wind-turbine.json",
+      "kind": "schema",
+      "schema": "observation.json",
+      "expect_v1_0": "valid",
+      "pattern": "P10 high-rate waveform or vibration spectrum",
+      "industry": "Power generation including wind and solar",
+      "verdict": "NOT",
+      "meaning_outside_named_fields": [
+        "extensions.waveform.sample_rate_hz",
+        "extensions.waveform.sample_count",
+        "extensions.waveform.axis",
+        "extensions.waveform.full_payload_reference"
+      ],
+      "note": "`value` is untyped, so an array is accepted. SSOM v1.0 names no field for the sample rate, the number of samples, whether the axis is time or frequency, or a pointer to the full block. Without those the array cannot be read back as a waveform."
+    },
+    {
+      "id": "P11-profile-rack-inlet-temperature-map-datacentre",
+      "file": "patterns/P11-profile-rack-inlet-temperature-map-datacentre.json",
+      "kind": "event-alarm-bundle",
+      "expect_v1_0": "valid",
+      "pattern": "P11 multi-value array or profile",
+      "industry": "Data centres and critical facilities",
+      "verdict": "AWKWARD",
+      "meaning_outside_named_fields": [
+        "the shared provenance.lineage_id is the only thing tying the three readings into one map"
+      ],
+      "note": "A map or profile holds only by splitting it into one Observation per position. Nothing says the three belong to one snapshot except a shared lineage_id used by convention. A profile along an axis that is not an asset (a 96-point load curve, a temperature along a kiln) has no named structure at all."
+    },
+    {
+      "id": "P12-interval-energy-15-minutes-solar",
+      "file": "patterns/P12-interval-energy-15-minutes-solar.json",
+      "kind": "measurement",
+      "expect_v1_0": "valid",
+      "pattern": "P12 interval value",
+      "industry": "Power generation including wind and solar",
+      "verdict": "AWKWARD",
+      "meaning_outside_named_fields": [
+        "whether event_time 21:15:00 is the start or the end of the 15 minutes is not stated anywhere"
+      ],
+      "note": "sampling_interval PT15M and aggregation_method delta name the interval and that the value is a difference. SSOM v1.0 has one event_time and does not say which end of the interval it marks, so two implementers will be 15 minutes apart. kWh is also outside the validator's unit catalogue, so the value must be marked non-comparable."
+    },
+    {
+      "id": "P13-batch-context-bioreactor-ph-pharma",
+      "file": "patterns/P13-batch-context-bioreactor-ph-pharma.json",
+      "kind": "schema",
+      "schema": "observation.json",
+      "expect_v1_0": "valid",
+      "pattern": "P13 batch or lot context",
+      "industry": "Pharmaceuticals and batch production",
+      "verdict": "NOT",
+      "meaning_outside_named_fields": [
+        "extensions.batch_context.*",
+        "batch and phase squeezed into the free string signal_context.operating_mode_context"
+      ],
+      "note": "No SSOM v1.0 record describes a batch, a lot, a recipe or a phase, and an Observation has no field that points at one. The repository says so itself: 'No batch or recipe schema family is yet present' (docs/profile-applicability-matrix-v0.9.json). pH is also not a quantity kind."
+    },
+    {
+      "id": "P14a-position-haul-truck-mining",
+      "file": "patterns/P14a-position-haul-truck-mining.json",
+      "kind": "event-alarm-bundle",
+      "expect_v1_0": "valid",
+      "pattern": "P14 moving asset with position",
+      "industry": "Mining and heavy mobile equipment",
+      "verdict": "AWKWARD",
+      "meaning_outside_named_fields": [
+        "extensions.position_fix.crs",
+        "extensions.position_fix.fix_id",
+        "extensions.position_fix.horizontal_accuracy_m",
+        "metric names gnss_latitude / gnss_longitude (free strings)"
+      ],
+      "note": "A position holds only as two unrelated scalar Observations. That they are one fix, in which coordinate system, and how accurate, has no named field. The `position` quantity kind in the enum is undefined and the validator does not support it."
+    },
+    {
+      "id": "P14b-location-change-quay-crane-berth-port",
+      "file": "patterns/P14b-location-change-quay-crane-berth-port.json",
+      "kind": "relationship-bundle",
+      "expect_v1_0": "valid",
+      "pattern": "P14 moving asset with position",
+      "industry": "Ports and logistics",
+      "verdict": "HOLDS",
+      "note": "Where a mobile asset is, when the answer is a named place (a berth, a track, a bay), holds as a time-bounded relationship to a Functional Location. Coordinates do not (P14a)."
+    },
+    {
+      "id": "P15-manual-lab-reading-chlorine-residual-water",
+      "file": "patterns/P15-manual-lab-reading-chlorine-residual-water.json",
+      "kind": "schema",
+      "schema": "observation.json",
+      "expect_v1_0": "valid",
+      "pattern": "P15 laboratory or manual reading",
+      "industry": "Water and wastewater",
+      "verdict": "HOLDS",
+      "note": "delivery_classification manual_entry is a named value. Sample time, analysis time and entry time map to event_time, source_time and receive_time. Who entered it sits in provenance.source_authority_id, which is a string and not a governed person reference. mg/L is outside the validator's unit catalogue."
+    },
+    {
+      "id": "P16-derived-aging-acceleration-factor-transformer-td",
+      "file": "patterns/P16-derived-aging-acceleration-factor-transformer-td.json",
+      "kind": "schema",
+      "schema": "derived-assertion.json",
+      "expect_v1_0": "valid",
+      "pattern": "P16 derived value computed from others",
+      "industry": "Electric transmission and distribution",
+      "verdict": "AWKWARD",
+      "meaning_outside_named_fields": [
+        "no unit or quantity kind can be attached to asserted_value in a named field"
+      ],
+      "note": "Derived Assertion is the right record and it names the method and the inputs. For a derived number it has no unit, no quantity kind and no quality structure, and every point must list at least one input record id. A derived series (an aging factor each minute, an efficiency) is therefore weaker than the measured series it came from."
+    },
+    {
+      "id": "P17-timed-rule-and-condition-hot-spot-above-115c-for-10-min-td",
+      "file": "patterns/P17-timed-rule-and-condition-hot-spot-above-115c-for-10-min-td.json",
+      "kind": "event-alarm-bundle",
+      "expect_v1_0": "valid",
+      "pattern": "P17 rule over time and the Condition it produces",
+      "industry": "Electric transmission and distribution",
+      "verdict": "AWKWARD",
+      "meaning_outside_named_fields": [
+        "'for 10 min' exists only inside the free strings threshold.source_reference and rationalization_ref",
+        "a Condition has detected_at but no named end time"
+      ],
+      "note": "The Condition, the Alarm, the 115 degC level and the readings that prove it all hold and cross-reference (the repository checks the references). The duration part of the rule, 'for 10 min', has no field: thresholdReference has a value and a type only. A Condition can be marked resolved but has no field for when."
+    },
+    {
+      "id": "P18-completeness-96-of-96-transformer-td",
+      "file": "patterns/P18-completeness-96-of-96-transformer-td.json",
+      "kind": "schema",
+      "schema": "derived-assertion.json",
+      "expect_v1_0": "valid",
+      "pattern": "P18 data-completeness statement",
+      "industry": "Electric transmission and distribution",
+      "verdict": "AWKWARD",
+      "meaning_outside_named_fields": [
+        "asserted_value shape {expected_count, received_count, window_start, window_end, expected_interval}",
+        "assertion_type 'data_completeness' (free string)"
+      ],
+      "note": "A Derived Assertion can state '96 of 96'. The shape of the statement is not defined, and SSOM v1.0 holds no expected reporting interval for a point from which 96 could be derived, so the 'expected' number cannot be traced to an SSOM record."
+    },
+    {
+      "id": "P19a-nameplate-and-replacement-transformer-td",
+      "file": "patterns/P19a-nameplate-and-replacement-transformer-td.json",
+      "kind": "identity-bundle",
+      "expect_v1_0": "valid",
+      "pattern": "P19 nameplate fact and its change at a replacement",
+      "industry": "Electric transmission and distribution",
+      "verdict": "AWKWARD",
+      "meaning_outside_named_fields": [
+        "context.nameplate.* (asset.json `context` is a free object: rated power, voltage, vector group, cooling, firmware, install date have no named field)"
+      ],
+      "note": "The replacement itself holds strongly: two Assets, the tag T4 reused over non-overlapping periods, a `replaces` relationship and a replacement event, all checked by the repository's identity rules. Maker and model hold by reference to an Equipment Model; the serial holds as an identifier assignment. The remaining nameplate facts, each a value with a unit, have no named field on an Asset."
+    },
+    {
+      "id": "P19b-nameplate-rating-as-source-assertion-td",
+      "file": "patterns/P19b-nameplate-rating-as-source-assertion-td.json",
+      "kind": "schema",
+      "schema": "source-assertion.json",
+      "expect_v1_0": "valid",
+      "pattern": "P19 nameplate fact and its change at a replacement",
+      "industry": "Electric transmission and distribution",
+      "verdict": "AWKWARD",
+      "meaning_outside_named_fields": [
+        "asserted_property name and the {value, unit} shape are conventions"
+      ],
+      "note": "The alternative carrier for a nameplate value: a Source Assertion with validity. Valid, generic, and ungoverned in the parts that matter (which property, which unit)."
+    },
+    {
+      "id": "P20-relationship-change-sensor-moved-and-feeder-reswitched-td",
+      "file": "patterns/P20-relationship-change-sensor-moved-and-feeder-reswitched-td.json",
+      "kind": "relationship-bundle",
+      "expect_v1_0": "valid",
+      "pattern": "P20 relationship change",
+      "industry": "Electric transmission and distribution",
+      "verdict": "HOLDS",
+      "note": "A sensor moved and a feeder re-switched are each two time-bounded relationships with governed codes (`measures`, `feeds`). The repository checks the codes, the subject and object kinds and the validity periods."
+    },
+    {
+      "id": "P21a-unit-not-stated-modbus-holding-register-discrete-mfg",
+      "file": "patterns/P21a-unit-not-stated-modbus-holding-register-discrete-mfg.json",
+      "kind": "measurement",
+      "expect_v1_0": "valid",
+      "pattern": "P21 unit the source does not state",
+      "protocol": "Modbus",
+      "industry": "Discrete manufacturing and robotics",
+      "verdict": "AWKWARD",
+      "meaning_outside_named_fields": [
+        "unit_code 'UNIT_NOT_STATED' in vocabulary 'none' (a made-up placeholder to satisfy a required field)",
+        "extensions.measurement_comparability"
+      ],
+      "note": "SSOM's own answer for an unmapped reading: keep it as raw evidence, never normalise it, mark it non-comparable. It works, but unitReference is required, so 'no unit' must be written as a made-up unit code, and the non-comparable marker lives in `extensions` and is enforced only by the validator script. Modbus also reports no quality, yet quality.status is required and has no 'not reported' value, so one must be chosen."
+    },
+    {
+      "id": "P21b-NEG-unit-not-stated-without-placeholder-discrete-mfg",
+      "file": "patterns/P21b-NEG-unit-not-stated-without-placeholder-discrete-mfg.json",
+      "kind": "schema",
+      "schema": "observation.json",
+      "expect_v1_0": "invalid",
+      "pattern": "P21 unit the source does not state",
+      "industry": "Discrete manufacturing and robotics",
+      "verdict": "NOT",
+      "note": "Leaving the unit out, which is the truthful statement, is rejected."
+    },
+    {
+      "id": "PR1-sparkplug-b-ddata-metric-packaging-line-discrete-mfg",
+      "file": "patterns/PR1-sparkplug-b-ddata-metric-packaging-line-discrete-mfg.json",
+      "kind": "schema",
+      "schema": "observation.json",
+      "expect_v1_0": "valid",
+      "pattern": "Protocol context",
+      "protocol": "Sparkplug B",
+      "industry": "Discrete manufacturing and robotics",
+      "verdict": "AWKWARD",
+      "meaning_outside_named_fields": [
+        "subject_ref: Sparkplug names a group, node, device and metric, never an asset; the asset is a binding the receiving system must hold",
+        "quality.status 'uncertain' chosen because this message carries no quality property"
+      ],
+      "note": "What Sparkplug supplies (topic, metric name, per-metric time, datatype, sequence, historical flag, and one optional quality property) all has a home: provenance.source_reference, temporal_integrity, quality.source_quality, delivery_classification. What it does not supply (which asset, the unit) must come from a binding, and SSOM v1.0 has no record for that binding. When the optional quality property is absent, a quality status must still be chosen."
+    },
+    {
+      "id": "PR2-opcua-datavalue-compressor-discharge-pressure-oilgas",
+      "file": "patterns/PR2-opcua-datavalue-compressor-discharge-pressure-oilgas.json",
+      "kind": "measurement",
+      "expect_v1_0": "valid",
+      "pattern": "Protocol context",
+      "protocol": "OPC UA",
+      "industry": "Oil and gas",
+      "verdict": "HOLDS",
+      "note": "OPC UA supplies the most context and SSOM v1.0 has a named home for nearly all of it: NodeId and namespace (identifier roles opc_ua_node_id, opc_ua_namespace_uri), value, StatusCode (quality.source_quality), SourceTimestamp (source_time), EUInformation (unitReference), EURange (engineering_range). The ServerTimestamp has no named field and sits in a free string."
+    },
+    {
+      "id": "PR5-bacnet-analog-input-zone-temperature-building",
+      "file": "patterns/PR5-bacnet-analog-input-zone-temperature-building.json",
+      "kind": "measurement",
+      "expect_v1_0": "valid",
+      "pattern": "Protocol context",
+      "protocol": "BACnet",
+      "industry": "Commercial buildings",
+      "verdict": "AWKWARD",
+      "meaning_outside_named_fields": [
+        "extensions.reporting.cov_increment (BACnet change-of-value is report-by-exception, P09)"
+      ],
+      "note": "Object identifier (identifier role bms_object_id exists), present value, engineering units and status flags all have a home. BACnet carries no timestamp on a present value, so event_time is the reader's clock. The change-of-value increment has no field (same gap as P09)."
+    },
+    {
+      "id": "PR6-iec61850-mmxu-phase-current-substation-td",
+      "file": "patterns/PR6-iec61850-mmxu-phase-current-substation-td.json",
+      "kind": "schema",
+      "schema": "observation.json",
+      "expect_v1_0": "valid",
+      "pattern": "Protocol context",
+      "protocol": "IEC 61850",
+      "industry": "Electric transmission and distribution",
+      "verdict": "AWKWARD",
+      "meaning_outside_named_fields": [
+        "extensions.reporting (deadband db, trigger option)",
+        "the 61850 `test` bit and time-quality bits survive only inside the free object quality.source_quality"
+      ],
+      "note": "The object reference, value, validity and timestamp have a home. The unit comes from the data class, not the message, so it needs a binding. The deadband and report trigger have no field (P09). The `test` flag, which says a value must not be treated as real, has no named field. Sampled values (waveforms) fall under P10."
+    },
+    {
+      "id": "X00-tolerance-probe-invented-top-level-keys",
+      "file": "patterns/X00-tolerance-probe-invented-top-level-keys.json",
+      "kind": "schema",
+      "schema": "observation.json",
+      "expect_v1_0": "valid",
+      "pattern": "X00 validator tolerance probe",
+      "industry": "(none)",
+      "verdict": "n/a",
+      "meaning_outside_named_fields": [
+        "zz_not_in_ssom",
+        "batch_id"
+      ],
+      "note": "observation.json sets additionalProperties: true, as does every v1.0 core schema. Any invented key is accepted. So 'the validator accepts it' never proves that SSOM defines the meaning; the verdict column does."
+    }
+  ]
+}

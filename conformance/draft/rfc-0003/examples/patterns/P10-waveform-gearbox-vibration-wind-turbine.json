@@ -1,0 +1,56 @@
+{
+  "record_id": "urn:ssom:record:wtg17-gearbox-hss-accel-waveform-20281113t210000z",
+  "semantic_truth_state": "observation",
+  "ssom_version": "1.0.0",
+  "subject_ref": "urn:ssom:asset:wf-north-wtg-17-gearbox",
+  "metric": "hss_bearing_acceleration_waveform",
+  "value": [
+    0.012,
+    0.031,
+    -0.008,
+    -0.044,
+    0.019,
+    0.052,
+    -0.027,
+    -0.061,
+    0.033,
+    0.058,
+    -0.021,
+    -0.049,
+    0.015,
+    0.04,
+    -0.011,
+    -0.036
+  ],
+  "unit": "g",
+  "event_time": "2028-11-13T21:00:00Z",
+  "quality": {
+    "status": "good",
+    "validation_status": "valid"
+  },
+  "provenance": {
+    "source_platform": "cms",
+    "source_authority_id": "wtg17-cms",
+    "source_reference": "cms:WTG17:GBX:HSS:AX:wave",
+    "lineage_id": "lin-wtg17-hss-wave-0001",
+    "ingest_time": "2028-11-13T21:00:09Z",
+    "processing_time": "2028-11-13T21:00:10Z"
+  },
+  "temporal_integrity": {
+    "event_time": "2028-11-13T21:00:00Z",
+    "receive_time": "2028-11-13T21:00:09Z",
+    "processing_time": "2028-11-13T21:00:10Z",
+    "delivery_classification": "live"
+  },
+  "extensions": {
+    "waveform": {
+      "sample_rate_hz": 25600,
+      "sample_count": 16,
+      "full_sample_count": 65536,
+      "axis": "time",
+      "window": "none",
+      "full_payload_reference": "gs://example/wtg17/hss/20281113T210000Z.bin",
+      "rotor_speed_rpm": 1512
+    }
+  }
+}

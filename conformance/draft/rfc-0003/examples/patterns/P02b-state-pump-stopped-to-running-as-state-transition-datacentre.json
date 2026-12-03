@@ -1,0 +1,26 @@
+{
+  "transition_id": "urn:ssom:state-transition:chwp02-stopped-to-running-20281113t220241z",
+  "ssom_version": "1.0.0",
+  "subject_ref": "urn:ssom:asset:dc1-chw-pump-2",
+  "state_subject_type": "asset",
+  "from_state": "stopped",
+  "to_state": "running",
+  "transition_type": "state_change",
+  "event_time": "2028-11-13T22:02:41Z",
+  "valid_from": "2028-11-13T22:02:41Z",
+  "confidence": 0.99,
+  "provenance": {
+    "source_platform": "bms",
+    "source_authority_id": "bms-dc1-01",
+    "source_reference": "[BMS01]CHW/Loop2/P-02/Status",
+    "lineage_id": "lin-chwp02-status-0007",
+    "ingest_time": "2028-11-13T22:02:42Z",
+    "processing_time": "2028-11-13T22:02:43Z"
+  },
+  "temporal_integrity": {
+    "event_time": "2028-11-13T22:02:41Z",
+    "receive_time": "2028-11-13T22:02:42Z",
+    "processing_time": "2028-11-13T22:02:43Z",
+    "delivery_classification": "live"
+  }
+}

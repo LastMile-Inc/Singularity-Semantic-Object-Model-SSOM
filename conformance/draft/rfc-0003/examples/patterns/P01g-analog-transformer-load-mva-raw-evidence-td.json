@@ -1,0 +1,69 @@
+{
+  "record_id": "urn:ssom:record:t4-load-raw-evidence-20281113t211300z",
+  "semantic_truth_state": "observation",
+  "ssom_version": "1.0.0",
+  "subject_ref": "urn:ssom:asset:sub132-transformer-t4",
+  "metric": "load",
+  "value": 38.6,
+  "unit": "MVA",
+  "event_time": "2028-11-13T21:13:00Z",
+  "quality": {
+    "status": "uncertain",
+    "validation_status": "partial",
+    "reasons": [
+      "no_governed_quantity_kind_for_apparent_power"
+    ]
+  },
+  "original_measurement": {
+    "source_value": 38.6,
+    "source_unit": {
+      "unit_code": "MVA",
+      "vocabulary_id": "ucum-compatible",
+      "symbol": "MVA",
+      "dimension": "apparent_power"
+    },
+    "source_timestamp": "2028-11-13T21:13:00Z",
+    "source_representation": "numeric_scalar"
+  },
+  "measurement_quality": {
+    "quality_code": "good",
+    "communication_quality": "good",
+    "validity_status": "valid",
+    "missing_data_state": "present",
+    "stale_data_state": "fresh"
+  },
+  "signal_context": {
+    "measurement_target_ref": "urn:ssom:asset:sub132-transformer-t4",
+    "source_signal_ref": "modbus:GW-A2:hr:41211",
+    "sampling_interval": "PT5S",
+    "aggregation_method": "raw_sample"
+  },
+  "time_synchronization_context": {
+    "source_timestamp": "2028-11-13T21:13:00Z",
+    "ingestion_timestamp": "2028-11-13T21:13:01Z",
+    "clock_source_context": "gateway_ntp",
+    "ordering_state": "in_order"
+  },
+  "provenance": {
+    "source_platform": "modbus_gateway",
+    "source_authority_id": "gw-a2",
+    "source_reference": "modbus:GW-A2:hr:41211",
+    "lineage_id": "lin-t4-load-0001",
+    "ingest_time": "2028-11-13T21:13:01Z",
+    "processing_time": "2028-11-13T21:13:02Z"
+  },
+  "temporal_integrity": {
+    "event_time": "2028-11-13T21:13:00Z",
+    "source_time": "2028-11-13T21:13:00Z",
+    "receive_time": "2028-11-13T21:13:01Z",
+    "processing_time": "2028-11-13T21:13:02Z",
+    "delivery_classification": "live"
+  },
+  "extensions": {
+    "measurement_comparability": {
+      "comparable": false,
+      "comparable_view_eligible": false,
+      "reason": "no_governed_unit_mapping_in_ssom_v1_0"
+    }
+  }
+}

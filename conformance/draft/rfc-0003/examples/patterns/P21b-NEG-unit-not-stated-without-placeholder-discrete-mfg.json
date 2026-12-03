@@ -1,0 +1,65 @@
+{
+  "record_id": "urn:ssom:record:line-a-vfd3-hr40021-20281113t211003z-no-unit",
+  "semantic_truth_state": "observation",
+  "ssom_version": "1.0.0",
+  "subject_ref": "urn:ssom:asset:line-a-belt-drive-vfd-3",
+  "metric": "holding_register_40021",
+  "value": 1475,
+  "unit": "",
+  "event_time": "2028-11-13T21:10:03Z",
+  "quality": {
+    "status": "uncertain",
+    "validation_status": "partial",
+    "reasons": [
+      "unit_not_stated_by_source",
+      "quality_not_reported_by_protocol"
+    ]
+  },
+  "original_measurement": {
+    "source_value": 1475,
+    "source_timestamp": "2028-11-13T21:10:03Z",
+    "source_representation": "numeric_scalar"
+  },
+  "measurement_quality": {
+    "quality_code": "degraded",
+    "communication_quality": "good",
+    "validity_status": "suspect",
+    "missing_data_state": "present",
+    "stale_data_state": "fresh"
+  },
+  "signal_context": {
+    "measurement_target_ref": "urn:ssom:asset:line-a-belt-drive-vfd-3",
+    "source_device_ref": "urn:ssom:asset:line-a-belt-drive-vfd-3",
+    "source_signal_ref": "modbus:198.51.100.43:502:unit=3:hr:41221",
+    "sampling_interval": "PT1S",
+    "aggregation_method": "raw_sample"
+  },
+  "time_synchronization_context": {
+    "source_timestamp": "2028-11-13T21:10:03Z",
+    "ingestion_timestamp": "2028-11-13T21:10:03.050Z",
+    "clock_source_context": "connector_host_clock_at_poll",
+    "ordering_state": "in_order"
+  },
+  "provenance": {
+    "source_platform": "edge_connector",
+    "source_authority_id": "connector-line-a",
+    "source_reference": "modbus:198.51.100.43:502:unit=3:hr:41221",
+    "lineage_id": "lin-line-a-vfd3-hr40021-0001",
+    "ingest_time": "2028-11-13T21:10:03.050Z",
+    "processing_time": "2028-11-13T21:10:03.300Z"
+  },
+  "temporal_integrity": {
+    "event_time": "2028-11-13T21:10:03Z",
+    "receive_time": "2028-11-13T21:10:03.050Z",
+    "processing_time": "2028-11-13T21:10:03.300Z",
+    "delivery_classification": "live",
+    "time_confidence": 0.6
+  },
+  "extensions": {
+    "measurement_comparability": {
+      "comparable": false,
+      "comparable_view_eligible": false,
+      "reason": "no_governed_unit_mapping_in_ssom_v1_0"
+    }
+  }
+}
