@@ -138,6 +138,7 @@ The placeholder XSD files under `schemas/` are deprecated, non-normative compati
 - SSOM Core v1.0.0: stable release of the audited portable semantic core, conformance surface, and bounded profile family
 - RFC-0001: Draft / Experimental foundation
 - RFC-0002: Accepted / Standards Track for v1.0.0
+- RFC-0003: Draft, not part of the standard, open for comment
 
 ## Read next
 
@@ -193,6 +194,12 @@ The placeholder XSD files under `schemas/` are deprecated, non-normative compati
 - Previous standards mapping note: [docs/standards-mapping-v0.3.md](docs/standards-mapping-v0.3.md)
 - Previous migration guidance: [docs/migration-v0.3.md](docs/migration-v0.3.md)
 - Conformance: [conformance/checklist-v1.0.md](conformance/checklist-v1.0.md)
+
+## Drafts open for comment
+
+- [RFC-0003-SSOM-Telemetry-Coverage-and-Extensions.md](RFC-0003-SSOM-Telemetry-Coverage-and-Extensions.md) is a draft. It is not part of the standard and changes nothing in SSOM Core v1.0.0.
+- Review and evidence: [docs/reviews/SSOM_RFC_0003_Telemetry_Coverage_And_Standards_Alignment_Review.md](docs/reviews/SSOM_RFC_0003_Telemetry_Coverage_And_Standards_Alignment_Review.md)
+- Draft schemas: [schemas/draft/rfc-0003/](schemas/draft/rfc-0003/README.md). Draft fixtures, harness, and examples: [conformance/draft/rfc-0003/](conformance/draft/rfc-0003/README.md)
 
 ## Participation
 
