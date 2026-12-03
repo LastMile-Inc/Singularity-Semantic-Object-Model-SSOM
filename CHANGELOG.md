@@ -13,6 +13,7 @@ Nothing under this heading is part of a release. SSOM Core v1.0.0 is unchanged.
 - Added a draft standards crosswalk, `docs/standards-crosswalk-matrix-rfc-0003-draft.json`, in which every source and every mapping states its basis.
 - Added the review `docs/reviews/SSOM_RFC_0003_Telemetry_Coverage_And_Standards_Alignment_Review.md`.
 - Added the scripts `npm run validate:draft` and `npm run examples:rfc-0003`.
+- Added `docs/design-decision-register.md`, a living register that states what SSOM is intended to be, indexes ADR-0001 to ADR-0003, records the design decisions behind the RFC-0003 draft with their rationale, alternatives, cost, and compatibility impact, and lists what the design asks of an implementation for integrity, safety, security, and performance. The entries are the proposer's decisions and the editor's rulings while drafting; none is an accepted change to the standard.
 
 ### Unchanged
 

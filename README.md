@@ -200,6 +200,7 @@ The placeholder XSD files under `schemas/` are deprecated, non-normative compati
 - [RFC-0003-SSOM-Telemetry-Coverage-and-Extensions.md](RFC-0003-SSOM-Telemetry-Coverage-and-Extensions.md) is a draft. It is not part of the standard and changes nothing in SSOM Core v1.0.0.
 - Review and evidence: [docs/reviews/SSOM_RFC_0003_Telemetry_Coverage_And_Standards_Alignment_Review.md](docs/reviews/SSOM_RFC_0003_Telemetry_Coverage_And_Standards_Alignment_Review.md)
 - Draft schemas: [schemas/draft/rfc-0003/](schemas/draft/rfc-0003/README.md). Draft fixtures, harness, and examples: [conformance/draft/rfc-0003/](conformance/draft/rfc-0003/README.md)
+- Design decisions and their rationale: [docs/design-decision-register.md](docs/design-decision-register.md). It states what SSOM is intended to be, indexes the released ADRs, records the decisions behind the draft, which can change through comment, and lists what the design asks of an implementation for integrity, safety, security and performance.
 
 ## Participation
 
