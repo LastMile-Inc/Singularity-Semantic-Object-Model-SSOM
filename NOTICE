@@ -1,0 +1,14 @@
+Standardized Semantic Object Model (SSOM)
+Copyright 2026 Rodney Runolfson
+
+Licensed under the Apache License, Version 2.0 (the "License");
+you may not use this file except in compliance with the License.
+A copy of the License is in the file LICENSE and at
+
+    http://www.apache.org/licenses/LICENSE-2.0
+
+Third-party material
+
+The draft material of RFC-0003 refers to published vocabularies of other
+parties. Their notices, and the licence stated by each source, are in
+schemas/draft/rfc-0003/THIRD-PARTY-NOTICES.md.
