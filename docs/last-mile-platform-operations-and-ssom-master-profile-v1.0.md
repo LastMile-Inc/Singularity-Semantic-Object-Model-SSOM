@@ -1,5 +1,7 @@
 # Last Mile Platform Operations And SSOM Master Profile v1.0
 
+**One vendor's profile.** This is the profile of one vendor, Last Mile. It is optional and outside the portable SSOM Core, and it is kept in this repository as an example of a profile. `governance.md` states the rule for vendor profiles. Where this paper says "audited", it refers to the maintainer's own release audit, which is a self-assessment and not an independent audit.
+
 ## Purpose
 
 This profile defines a proprietary Last Mile operating layer that depends on SSOM Core semantics without redefining them.

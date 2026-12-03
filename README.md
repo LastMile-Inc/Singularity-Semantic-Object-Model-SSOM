@@ -127,7 +127,7 @@ The BigQuery artifacts in this repository define a provider-specific reference a
 
 The repository now includes a historical candidate-specification package, a historical release-readiness assessment, and a final v1.0 release acceptance audit. Each of the three is a self-assessment by the maintainer, prepared with automated assistance, and not an independent audit. Those artifacts preserve qualified-claims boundaries; they do not position SSOM as a definitive or certified OT standard.
 
-The repository also includes a proprietary Last Mile platform-operations profile surface. That profile is optional, product-specific, and explicitly outside portable SSOM Core semantics.
+The repository also includes a proprietary Last Mile platform-operations profile surface. It is one vendor's profile. That profile is optional, product-specific, and explicitly outside portable SSOM Core semantics, and it is kept in the repository as an example of a profile. `governance.md` states the rule for vendor profiles.
 
 Legacy note:
 
@@ -163,7 +163,7 @@ Each published schema is identified by `https://openssom.org/schema/<file>.json`
 - ServiceNow serving projection profile: [docs/servicenow-serving-projection-profile-v0.9.md](docs/servicenow-serving-projection-profile-v0.9.md)
 - Functional safety foundation profile: [docs/functional-safety-foundation-profile-v0.9.md](docs/functional-safety-foundation-profile-v0.9.md)
 - OT cybersecurity foundation profile: [docs/ot-cybersecurity-foundation-profile-v0.9.md](docs/ot-cybersecurity-foundation-profile-v0.9.md)
-- Last Mile platform-operations profile: [docs/last-mile-platform-operations-and-ssom-master-profile-v1.0.md](docs/last-mile-platform-operations-and-ssom-master-profile-v1.0.md)
+- Last Mile platform-operations profile, which is one vendor's profile, optional and outside the portable core, kept as an example of a profile: [docs/last-mile-platform-operations-and-ssom-master-profile-v1.0.md](docs/last-mile-platform-operations-and-ssom-master-profile-v1.0.md)
 - Schema reference: [docs/schema-reference-v0.9.md](docs/schema-reference-v0.9.md)
 - v1.0 promotion discovery surface: [docs/schema-reference-v1.0.md](docs/schema-reference-v1.0.md)
 - Previous schema reference: [docs/schema-reference-v0.8.md](docs/schema-reference-v0.8.md)
@@ -216,7 +216,7 @@ Each published schema is identified by `https://openssom.org/schema/<file>.json`
 
 ## Maintainer
 
-SSOM is currently maintained by Rodney Runolfson (rrunolfson) and developed in the open.
+SSOM is currently maintained by Rodney Runolfson (rrunolfson) and developed in the open. `governance.md` states the intent to move SSOM to a neutral body, what would start that, and how the maintainer's role is limited until then.
 
 ## License
 
