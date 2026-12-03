@@ -1,0 +1,203 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://openssom.org/schema/profile-origin-free-episode.json",
+  "title": "SSOM Origin-free Operating History Profile: Episode",
+  "description": "DRAFT (RFC-0004). An Episode as released with an origin-free release. Every reference is a token of the same release. It has no place for who assembled it, a rule private to one organisation, or any text. Unknown properties are rejected.",
+  "allOf": [
+    {
+      "$ref": "episode.json"
+    }
+  ],
+  "type": "object",
+  "required": [
+    "episode_id",
+    "ssom_version",
+    "subject_ref",
+    "episode_type",
+    "start_time",
+    "end_time",
+    "boundary",
+    "members",
+    "membership_state",
+    "outcome_state",
+    "assembly",
+    "provenance"
+  ],
+  "properties": {
+    "episode_id": {
+      "type": "string",
+      "pattern": "^urn:ssom:episode:tok:[0-9a-f]{32,64}$"
+    },
+    "ssom_version": {
+      "type": "string",
+      "pattern": "^[A-Za-z0-9][A-Za-z0-9._+-]*$"
+    },
+    "subject_ref": {
+      "type": "string",
+      "pattern": "^urn:ssom:asset:tok:[0-9a-f]{32,64}$"
+    },
+    "related_subject_refs": {
+      "type": "array",
+      "minItems": 1,
+      "uniqueItems": true,
+      "items": {
+        "type": "string",
+        "pattern": "^urn:ssom:asset:tok:[0-9a-f]{32,64}$"
+      }
+    },
+    "episode_type": {
+      "type": "string",
+      "pattern": "^[a-z][a-z0-9_]*$"
+    },
+    "start_time": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "end_time": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "boundary": {
+      "type": "object",
+      "required": [
+        "rule"
+      ],
+      "properties": {
+        "rule": {
+          "type": "string",
+          "pattern": "^[a-z][a-z0-9_]*$"
+        },
+        "start_ref": {
+          "type": "string",
+          "pattern": "^urn:ssom:(record|alarm|failure-event|action|outcome|episode|signal|asset|relationship):tok:[0-9a-f]{32,64}$"
+        },
+        "end_ref": {
+          "type": "string",
+          "pattern": "^urn:ssom:(record|alarm|failure-event|action|outcome|episode|signal|asset|relationship):tok:[0-9a-f]{32,64}$"
+        }
+      },
+      "additionalProperties": false
+    },
+    "members": {
+      "type": "object",
+      "minProperties": 1,
+      "properties": {
+        "signal_refs": {
+          "type": "array",
+          "minItems": 1,
+          "uniqueItems": true,
+          "items": {
+            "type": "string",
+            "pattern": "^urn:ssom:signal:tok:[0-9a-f]{32,64}$"
+          }
+        },
+        "observation_refs": {
+          "type": "array",
+          "minItems": 1,
+          "uniqueItems": true,
+          "items": {
+            "type": "string",
+            "pattern": "^urn:ssom:record:tok:[0-9a-f]{32,64}$"
+          }
+        },
+        "alarm_refs": {
+          "type": "array",
+          "minItems": 1,
+          "uniqueItems": true,
+          "items": {
+            "type": "string",
+            "pattern": "^urn:ssom:alarm:tok:[0-9a-f]{32,64}$"
+          }
+        },
+        "failure_event_refs": {
+          "type": "array",
+          "minItems": 1,
+          "uniqueItems": true,
+          "items": {
+            "type": "string",
+            "pattern": "^urn:ssom:failure-event:tok:[0-9a-f]{32,64}$"
+          }
+        },
+        "action_refs": {
+          "type": "array",
+          "minItems": 1,
+          "uniqueItems": true,
+          "items": {
+            "type": "string",
+            "pattern": "^urn:ssom:action:tok:[0-9a-f]{32,64}$"
+          }
+        }
+      },
+      "additionalProperties": false
+    },
+    "membership_state": {},
+    "outcome_state": {},
+    "outcome_ref": {
+      "type": "string",
+      "pattern": "^urn:ssom:outcome:tok:[0-9a-f]{32,64}$"
+    },
+    "assembly": {
+      "type": "object",
+      "required": [
+        "method",
+        "assembled_at"
+      ],
+      "properties": {
+        "method": {},
+        "assembled_at": {
+          "type": "string",
+          "format": "date-time"
+        }
+      },
+      "additionalProperties": false
+    },
+    "provenance": {
+      "type": "object",
+      "required": [
+        "source_platform",
+        "source_authority_id",
+        "source_reference",
+        "lineage_id",
+        "ingest_time",
+        "processing_time",
+        "mapping_package_id",
+        "mapping_version"
+      ],
+      "properties": {
+        "source_platform": {
+          "const": "origin_free_release"
+        },
+        "source_authority_id": {
+          "type": "string",
+          "pattern": "^urn:ssom:release:tok:[0-9a-f]{32,64}$"
+        },
+        "source_reference": {
+          "type": "string",
+          "pattern": "^urn:ssom:(record|alarm|failure-event|action|outcome|episode|signal|asset|relationship):tok:[0-9a-f]{32,64}$"
+        },
+        "lineage_id": {
+          "type": "string",
+          "pattern": "^urn:ssom:(record|alarm|failure-event|action|outcome|episode|signal|asset|relationship):tok:[0-9a-f]{32,64}$"
+        },
+        "ingest_time": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "processing_time": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "mapping_package_id": {
+          "type": "string",
+          "pattern": "^[a-z][a-z0-9-]*$"
+        },
+        "mapping_version": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9][A-Za-z0-9._+-]*$"
+        }
+      },
+      "additionalProperties": false
+    }
+  },
+  "additionalProperties": false
+}
