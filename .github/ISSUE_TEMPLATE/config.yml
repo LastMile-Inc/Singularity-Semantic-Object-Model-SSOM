@@ -1,0 +1,11 @@
+blank_issues_enabled: true
+contact_links:
+  - name: How to comment, and until when
+    url: https://github.com/LastMile-Inc/Standardized-Semantic-Object-Model-SSOM/blob/main/CONTRIBUTING.md
+    about: Read this first. It says what a useful comment contains and what happens to it.
+  - name: The ten open questions on RFC-0003
+    url: https://github.com/LastMile-Inc/Standardized-Semantic-Object-Model-SSOM/blob/main/docs/rfc-0003-open-questions-for-comment.md
+    about: Each question has its own issue. Reply there to answer one.
+  - name: Security concern
+    url: https://github.com/LastMile-Inc/Standardized-Semantic-Object-Model-SSOM/security/policy
+    about: Do not open a public issue. Follow the security policy.
