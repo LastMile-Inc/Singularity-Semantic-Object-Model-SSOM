@@ -1,7 +1,7 @@
 # SSOM Design Decision Register
 
 - **Status:** Living record. It is updated in batches as the design and the build of SSOM continue. No entry is ever erased; see "Changing this register" and "Revision history" at the end. It records decisions and their reasons. It changes nothing in the standard.
-- **Covers:** what SSOM is intended to be, the three released architecture decision records, the design decisions behind the draft RFC-0003, what the design asks of an implementation for integrity, safety, security and performance, and the decisions on the identifiers of the standard itself.
+- **Covers:** what SSOM is intended to be, the three released architecture decision records, the design decisions behind the draft RFC-0003, what the design asks of an implementation for integrity, safety, security and performance, the decisions on the identifiers of the standard itself, and the decisions on the standing, the review and the stewardship of the project.
 - **Last updated:** 2026-12-03
 - **License:** Apache-2.0
 
@@ -24,6 +24,8 @@ RFC-0003 is a draft. It is not part of the standard and it is open for comment. 
 
 DD-51 and DD-52, in part I, are of a different kind. They concern the identifiers of the standard itself and not the draft. DD-51 is a decision that is released as SSOM Core v1.0.1. DD-52 is an open point.
 
+DD-53 to DD-57, in part J, concern the project and not the model: how it is reviewed, how its standing is described, where it is meant to live, on what terms a contribution is accepted, and where a vendor's profile stands. They are editor's rulings. They are in force as the practice of the repository and are open to comment like any other entry.
+
 The limits stated in the RFC under "Limits of this draft" apply to every entry: the examples are hand-built, nothing has been run on data from a real plant, nothing has had outside review, and several standards were not read.
 
 ## How to read an entry
@@ -43,7 +45,7 @@ Status values:
 |---|---|
 | `released` | Part of a release of SSOM Core. Recorded in an ADR, or in the entry itself, which then names the release. |
 | `draft` | A design decision of the proposer, embodied in the RFC-0003 draft. Open for comment. |
-| `editor ruling` | A ruling by the editor on method or scope while drafting. Open for comment. |
+| `editor ruling` | A ruling by the editor on method or scope while drafting, or on the conduct of the project. Open for comment. |
 | `build ruling` | A ruling made by a first implementation of the draft where the draft is silent. Provisional, pending build evidence, and a candidate for clarification in the RFC. |
 | `open point` | A gap that has been found. No decision has been taken. |
 | `planned` | Follow-up work that has been decided on. Nothing is drafted. |
@@ -129,6 +131,12 @@ Conventions:
 - [I. Identifiers of the standard](#i-identifiers-of-the-standard)
   - [DD-51 Schema identifiers are under an address the project controls and each schema is served there](#dd-51-schema-identifiers-are-under-an-address-the-project-controls-and-each-schema-is-served-there)
   - [DD-52 The URN prefix of SSOM identifiers is not a registered namespace](#dd-52-the-urn-prefix-of-ssom-identifiers-is-not-a-registered-namespace)
+- [J. Standing, review and stewardship of the project](#j-standing-review-and-stewardship-of-the-project)
+  - [DD-53 The released core and the draft are open for public comment for a stated period](#dd-53-the-released-core-and-the-draft-are-open-for-public-comment-for-a-stated-period)
+  - [DD-54 The release is described as self-assessed until it has been reviewed from outside](#dd-54-the-release-is-described-as-self-assessed-until-it-has-been-reviewed-from-outside)
+  - [DD-55 SSOM is intended to move to a neutral body and the conditions that would start the move are stated](#dd-55-ssom-is-intended-to-move-to-a-neutral-body-and-the-conditions-that-would-start-the-move-are-stated)
+  - [DD-56 A contribution is accepted under the licence of the repository with a sign-off](#dd-56-a-contribution-is-accepted-under-the-licence-of-the-repository-with-a-sign-off)
+  - [DD-57 A vendor profile is optional and outside the core and is marked as such](#dd-57-a-vendor-profile-is-optional-and-outside-the-core-and-is-marked-as-such)
 - [Changing this register](#changing-this-register)
 - [Revision history](#revision-history)
 
@@ -806,6 +814,55 @@ These two entries concern the identifiers of the standard itself: the address th
 - **Cost.** Of leaving the point open: the exposure described in the rationale, and identifiers that have the syntax of a URN and no registered meaning. Of each option: stated with the option.
 - **Compatibility, specification, status.** None; nothing changes. RFC-0002 section 7.1; the `pattern` values of the published schemas; RFC-0003 P4 and P6. Status: `open point`.
 
+## J. Standing, review and stewardship of the project
+
+These five entries concern the project and not the model. Each is an editor's ruling, in force as the practice of the repository and open to comment.
+
+### DD-53 The released core and the draft are open for public comment for a stated period
+
+- **Context.** SSOM Core v1.0.0 was released without a period of public comment, and no outside party has reviewed it. `governance.md` asks for public discussion of a proposal and names issues and pull requests as the place. It states no period, and the repository did not say how to comment, what a comment should contain, or what happens to one.
+- **Decision.** The released core and the RFC-0003 draft are open for public comment for 90 days from the day this decision is merged. The dates are stated in one line of `CONTRIBUTING.md`, which also says how to comment and what happens to a comment. The ten open questions of RFC-0003 are written out in `docs/rfc-0003-open-questions-for-comment.md` and are opened as one issue each. When the period ends, the maintainer adds to this register a dated account of what was received and what was decided, and states then which stability commitments are made for the released core (DD-54).
+- **Rationale.** Review needs a place, a date, and a statement of what follows. Ninety days is meant to be long enough for a reader who must consult colleagues or a committee; that length is a judgment. Intention served: open and neutral.
+- **Alternatives set aside.** No stated period, with comment welcome at any time. Set aside: nothing would mark the point at which stock is taken. A shorter period. Set aside as too short for a reader who has to consult others; this is a judgment. Holding back the v1.0.1 correction until after review. Set aside: v1.0.0 is already published, and the cost of the correction in DD-51 grows with time.
+- **Cost.** The core was released before it was reviewed, so review may show the need for a change that RFC-0002 section 9 would make a major version. There is one maintainer, and no reply time is promised. A period that draws no comment would show nothing about the quality of the work.
+- **Compatibility, specification, status.** None on any schema or record. `CONTRIBUTING.md`; `docs/rfc-0003-open-questions-for-comment.md`; `site/build.mjs` reads the dates from `CONTRIBUTING.md` and fails if `README.md` states another closing date. Status: `editor ruling`.
+
+### DD-54 The release is described as self-assessed until it has been reviewed from outside
+
+- **Context.** The papers of the v1.0.0 release call it "audited", "approved" and "stable". Those assessments were made by the maintainer, with automated assistance. No party other than the maintainer has reviewed the release. RFC-0002 uses the same words in three sentences, and the checker of the release requires two of those sentences word for word.
+- **Decision.** The current pages of the repository describe the release as it is: SSOM Core v1.0 is the first public release line, self-assessed by the maintainer and open for public review, with compatibility rules as RFC-0002 section 9 states them. Stability commitments are to be confirmed after the comment period of DD-53. Each paper under `docs/reviews/` and `docs/releases/`, and the two assessment papers of v0.9 under `docs/`, carries a line at its top saying that it is a self-assessment and not an independent audit. The text of the records of v1.0.0 is otherwise kept as it was written. RFC-0002 is not changed.
+- **Rationale.** A reader takes "audited" to mean that someone other than the author has looked. Saying plainly who assessed the release is a condition for asking others to review it. Intention served: open and neutral.
+- **Alternatives set aside.** Leave the words as they are. Set aside: they would be read as a claim of outside review. Rewrite the records of v1.0.0. Set aside: a record of what was said at the time is kept and labelled, and is not replaced. Take the version number back and call the release a candidate. Set aside: v1.0.0 is published and referred to; its standing is stated in place of renumbering it.
+- **Cost.** RFC-0002 still says "audited" and "first stable portable core release", and a reader who opens it without the README meets those words unqualified. Until the comment period ends, an implementer has the compatibility rules of RFC-0002 section 9 and no further promise.
+- **Compatibility, specification, status.** None on any schema or record. `README.md`, "Current release version"; the first lines of the papers named above; `docs/releases/SSOM_v1_0_1_Release_Notes.md`, "Overview". Status: `editor ruling`.
+
+### DD-55 SSOM is intended to move to a neutral body and the conditions that would start the move are stated
+
+- **Context.** SSOM has one maintainer, who is its author, and the repository belongs to one company. `governance.md` lists vendor neutrality first among its principles. DD-28 already names the proposer as an interim holder of a shared role and says the arrangement sits uneasily with that principle.
+- **Decision.** `governance.md`, "Neutral home", states the intent that SSOM moves to a neutral body: an organisation that no single vendor controls and whose process gives contributors a part in its decisions. It names no body and sets no date. It states four candidate conditions, any one of which is a reason to start: a second implementation independent of the maintainer and the maintainer's company; sustained contribution from more than one outside organisation; a request to host SSOM from such a body or from a group of users; and a decision that one party should not take alone. Starting means publishing a proposal here for comment. Until then the maintainer's role is limited as that section says: decisions recorded with reasons, public comment, proposals declined in public with the reason, and no special standing for the maintainer's company in the core.
+- **Rationale.** A standard held by one vendor asks every other party to trust that vendor. Stating the intent and what would start the move lets a reader hold the maintainer to it. Naming a body before one has agreed, or a date before the conditions exist, would be a claim that cannot be supported. Intention served: open and neutral.
+- **Alternatives set aside.** Say nothing. Set aside: a reader would have to guess. Name a body or a date now. Set aside for the reason above. Start the move now. Set aside: with no second implementation and no outside contribution, a receiving body would have little to judge the work by; this is a judgment and is open to challenge.
+- **Cost.** An intent is not a commitment with a date. The conditions are candidates and carry no thresholds. Until the move, the final decision on any proposal rests with one person.
+- **Compatibility, specification, status.** None on any schema or record. `governance.md`, "Neutral home". Status: `editor ruling`.
+
+### DD-56 A contribution is accepted under the licence of the repository with a sign-off
+
+- **Context.** The repository stated no terms for a contribution. Its licence file also carried a header in front of the licence text, so that the file was not the standard text of the licence.
+- **Decision.** A contribution is accepted under the Apache License, Version 2.0, the licence of the repository, and is published under it. Each commit carries a sign-off by which the contributor certifies the Developer Certificate of Origin, version 1.1, which is incorporated by reference. No other agreement is asked for. `governance.md`, "Contributor terms", quotes sections 3 and 5 of the licence, the patent grant and the terms of a submission, and says that it is not legal advice. `LICENSE` is the standard text of the licence, and the copyright line is kept unchanged in `NOTICE`.
+- **Rationale.** These are the plainest terms under which a contributor knows what is given and every recipient gets the same rights. No party, the maintainer's company included, receives rights that others do not. In the editor's judgment such terms do not stand in the way of the move in DD-55. Intention served: open and neutral.
+- **Alternatives set aside.** A contributor agreement that assigns or separately licenses rights to the maintainer's company. Set aside: it would give one company rights the others lack. No stated terms. Set aside: a contributor and a user would both be left unsure of their rights.
+- **Cost.** The sign-off is checked by hand; no automated check is configured. A later home may ask for other terms. Nothing here is legal advice, and this register records no legal review of the terms.
+- **Compatibility, specification, status.** None on any schema or record. `governance.md`, "Contributor terms"; `CONTRIBUTING.md`; `LICENSE`; `NOTICE`. Status: `editor ruling`.
+
+### DD-57 A vendor profile is optional and outside the core and is marked as such
+
+- **Context.** The repository holds the platform profile of the maintainer's company, published with v1.0.0 as proprietary, optional and outside the portable core. A reader who meets a company's profile in a repository that calls itself vendor neutral may fairly ask where it stands.
+- **Decision.** `governance.md`, "Vendor profiles", states the rule: a vendor profile is optional and outside the portable core; no rule of the core and no claim of conformance to the core depends on one; it says at its top that it is one vendor's profile; it follows the profile approval rules; and any vendor may propose one on the same terms. The existing profile is marked at its top and where `README.md` lists it, and is kept as an example of a profile. Its file is not moved.
+- **Rationale.** The profile shows how a profile is written and checked, which is useful to a reader who wants to write one. Marking it makes plain that it is not part of the standard. Intention served: open and neutral.
+- **Alternatives set aside.** Remove the profile from the repository, or move it to a place for vendor profiles. Not done in this batch: the checker, the fixtures, the schema reference and the records of v1.0.0 refer to it by path, so either is a larger change that needs its own proposal. Leave it unmarked. Set aside: a reader could not tell its standing from the file.
+- **Cost.** A company's profile remains inside a repository that calls itself vendor neutral, and the repository's checker still runs its checks together with those of the core. Whether vendor profiles should be kept here at all once SSOM has a neutral home is left open.
+- **Compatibility, specification, status.** None on any schema or record. `governance.md`, "Vendor profiles"; the first lines of `docs/last-mile-platform-operations-and-ssom-master-profile-v1.0.md`; `README.md`. Status: `editor ruling`.
+
 ## Changing this register
 
 This register is a living record. It is updated in batches as the design and the build of SSOM continue, and each batch is one dated line in the revision history below.
@@ -822,3 +879,4 @@ A comment on a decision is made through the issue and pull-request process in `g
 
 - 2026-12-03. First issue. The statement of what SSOM is intended to be; the index of ADR-0001 to ADR-0003; entries DD-01 to DD-50; rows S-01 to S-90.
 - 2026-12-03. Second batch. Added part I with DD-51, the schema identifier base, released as SSOM Core v1.0.1, and DD-52, an open point on the `urn:ssom:` prefix. The meaning of the status `released` is widened from v1.0.0 to any release of SSOM Core. A convention is added that statements about v1.0.0 hold for v1.0.1. Two lines are added to "What the repository does not specify". No earlier entry is changed.
+- 2026-12-03. Third batch. Added part J with DD-53 to DD-57: the public comment period, the standing of the release, the intent to move to a neutral body and what would start the move, contributor terms, and the standing of vendor profiles. The meaning of the status `editor ruling` is widened to cover rulings on the conduct of the project. No earlier entry is changed.

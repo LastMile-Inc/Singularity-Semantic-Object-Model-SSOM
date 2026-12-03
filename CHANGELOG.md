@@ -28,6 +28,8 @@ Nothing under this heading is part of a release. It changes nothing in SSOM Core
 
 Patch release. It corrects the address under which the schemas are identified and carries one correction to standards-mapping claims that was made after v1.0.0. No field, rule, vocabulary, fixture, or checklist requirement changes. A record that is valid under `SSOM Core v1.0.0` is valid under `SSOM Core v1.0.1`.
 
+The release also opens SSOM for public review and states its standing plainly: it is self-assessed by the maintainer, and no outside party has reviewed it. The entries for that are at the end of this section. They change no schema, registry, fixture, or checklist.
+
 ### Changed: Schema Identifier Base Corrected
 
 - The `$id` of each of the 48 published schemas under `schemas/jsonschema/` moves from `https://ssom.dev/schema/<file>.json` to `https://openssom.org/schema/<file>.json`. The `$id` line is the only line that changes in each file.
@@ -51,6 +53,39 @@ Patch release. It corrects the address under which the schemas are identified an
 - `docs/standards-crosswalk-matrix-v0.9.json`: `iso14224-failure-work-outcome` moves from `maps_to`, low loss, fixture backed to `requires_profile`, medium loss, partial. `isa18-alarm-lifecycle-context` moves from `maps_to`, low loss, fixture backed to `supports_interoperability_with`, medium loss, partial. Each entry states what was not checked.
 - `docs/standards-mapping-v0.9.md`: the ISO 14224 highlight is qualified and an ISA-18.2 and IEC 62682 highlight is added.
 - No schema, fixture, checklist, or harness changes. `npm run validate` gives the same 102 results.
+
+### Added: Opened For Public Review
+
+- Added `docs/overview.md`, a ten-minute introduction with one worked example taken from the published fixtures, and `docs/why-ssom.md`, which says how SSOM relates to existing standards and states the basis of each statement.
+- Added `CONTRIBUTING.md`. It states the comment period in one line, says how to comment, what a useful comment contains, and what happens to a comment. Added `docs/rfc-0003-open-questions-for-comment.md`, the ten open questions of RFC-0003 written out as one thread each.
+- Added `CODE_OF_CONDUCT.md` (Contributor Covenant 3.0), three issue forms, an issue form configuration, and a pull request template. `SECURITY.md` now names the private report form.
+- `README.md` opens with what SSOM is, where it stands, the comment period, and where to start. Its earlier content is kept below that. The landing page of the site links the same pages.
+- `site/build.mjs` reads the comment period from `CONTRIBUTING.md` for the landing page and fails if `README.md` states another closing date. The site also serves `NOTICE`.
+- The decision is recorded in `docs/design-decision-register.md`, entry DD-53.
+
+### Changed: Standing Of The Release Stated Plainly
+
+- `README.md` no longer calls v1.0.0 a "stable release of the audited" core. It says that v1.0 is the first public release line, self-assessed by the maintainer and open for public review, with compatibility rules as RFC-0002 section 9 states them, and that stability commitments are to be confirmed after the comment period.
+- Each paper under `docs/reviews/` and `docs/releases/`, and the two v0.9 assessment papers under `docs/`, carries a first line saying that it is a self-assessment by the maintainer, prepared with automated assistance, and not an independent audit. The text of the v1.0.0 records is otherwise kept. RFC-0002 is unchanged.
+- Removed process leftovers that mean nothing to a reader: references to numbered "Prompt" work steps in seven files, including two entries further down this changelog, and one description of the repository as private.
+- The decision is recorded in `docs/design-decision-register.md`, entry DD-54.
+
+### Added: Neutral Home, Contributor Terms, And The Rule For Vendor Profiles
+
+- `governance.md` gains "Neutral home" (the intent to move SSOM to a neutral body, the candidate conditions that would start the move, and the limits on the maintainer's role until then), "Contributor terms" (contributions under the licence of the repository, a sign-off under the Developer Certificate of Origin 1.1, and the patent grant of the licence quoted), and "Vendor profiles".
+- `docs/last-mile-platform-operations-and-ssom-master-profile-v1.0.md` is marked at its top, and where `README.md` lists it, as one vendor's profile, optional and outside the portable core, kept as an example of a profile. The file is not moved and its rules are unchanged.
+- The decisions are recorded in `docs/design-decision-register.md`, entries DD-55 to DD-57.
+
+### Added: Check Of A Single Record
+
+- Added `npm run check:record -- <schema> <file>`, in `conformance/check-record.mjs`. It checks one record against a published schema and, for an Observation, applies the measurement checks of `conformance/validate-schemas.mjs`, taken from that file unchanged. It adds no rule. It does not apply any check that needs more than one record, and a pass is not a conformance claim.
+- Added `npm run test:check-record`, which requires the command to give the same verdict as the harness on every record the harness checks singly. `.github/workflows/validate.yml` runs it.
+
+### Changed: Repository Housekeeping
+
+- `LICENSE` is now the standard text of the Apache License, Version 2.0, with nothing before it. The copyright line that stood before the text is kept unchanged in `NOTICE`, which also points to the notices for third-party material.
+- `package-lock.json`: `fast-uri` moves from 3.1.3 to 3.1.9. It is a dependency of the validator library used by the checkers. Both checkers give the same results with the same text.
+- The actions used by `.github/workflows/validate.yml` are pinned to commit ids.
 
 ## v1.0.0 - 2026-06-30
 
