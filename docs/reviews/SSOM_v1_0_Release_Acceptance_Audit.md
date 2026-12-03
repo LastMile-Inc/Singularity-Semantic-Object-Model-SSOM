@@ -1,5 +1,7 @@
 # SSOM v1.0 Release Acceptance Audit
 
+**Self-assessment.** This paper is a self-assessment by the maintainer, prepared with automated assistance. It is not an independent audit.
+
 - Date: 2026-06-30
 - Repository: `LastMile-Inc/Standardized-Semantic-Object-Model-SSOM`
 - Branch audited: `feature/ssom-equipment-device-roles`

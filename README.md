@@ -125,7 +125,7 @@ The BigQuery artifacts in this repository define a provider-specific reference a
 
 > SSOM is the canonical industrial semantic and evidence layer. ServiceNow remains a system of action and workflow consumer. Safety and cybersecurity profiles extend operational context without converting SSOM into a complete safety or cybersecurity management product.
 
-The repository now includes a historical candidate-specification package, a historical release-readiness assessment, and a final v1.0 release acceptance audit. Those artifacts preserve qualified-claims boundaries; they do not position SSOM as a definitive or certified OT standard.
+The repository now includes a historical candidate-specification package, a historical release-readiness assessment, and a final v1.0 release acceptance audit. Each of the three is a self-assessment by the maintainer, prepared with automated assistance, and not an independent audit. Those artifacts preserve qualified-claims boundaries; they do not position SSOM as a definitive or certified OT standard.
 
 The repository also includes a proprietary Last Mile platform-operations profile surface. That profile is optional, product-specific, and explicitly outside portable SSOM Core semantics.
 
@@ -136,7 +136,7 @@ The placeholder XSD files under `schemas/` are deprecated, non-normative compati
 ## Current release version
 
 - SSOM Core v1.0.1: the current release. It is a patch release of SSOM Core v1.0.0 that corrects the schema identifier base and changes no meaning: a record valid under v1.0.0 is valid under v1.0.1
-- SSOM Core v1.0.0: stable release of the audited portable semantic core, conformance surface, and bounded profile family
+- SSOM Core v1.0.0: the first public release of the portable semantic core, conformance surface, and bounded profile family. It is self-assessed by the maintainer and open for public review. Compatibility rules are as RFC-0002 section 9 states them, and stability commitments are to be confirmed after the comment period
 - RFC-0001: Draft / Experimental foundation
 - RFC-0002: Accepted / Standards Track for v1.0.0, and unchanged as the specification of v1.0.1
 - RFC-0003: Draft, not part of the standard, open for comment
@@ -151,7 +151,7 @@ Each published schema is identified by `https://openssom.org/schema/<file>.json`
 - BigQuery reference architecture: [docs/bigquery-reference-architecture-v0.9.md](docs/bigquery-reference-architecture-v0.9.md)
 - Candidate specification package: [docs/candidate-specification-package-v0.9.md](docs/candidate-specification-package-v0.9.md)
 - Release readiness assessment: [docs/release-readiness-assessment-v0.9.md](docs/release-readiness-assessment-v0.9.md)
-- Final v1.0 release acceptance audit: [docs/reviews/SSOM_v1_0_Release_Acceptance_Audit.md](docs/reviews/SSOM_v1_0_Release_Acceptance_Audit.md)
+- Final v1.0 release acceptance audit (a self-assessment by the maintainer, not an independent audit): [docs/reviews/SSOM_v1_0_Release_Acceptance_Audit.md](docs/reviews/SSOM_v1_0_Release_Acceptance_Audit.md)
 - v1.0.1 release notes: [docs/releases/SSOM_v1_0_1_Release_Notes.md](docs/releases/SSOM_v1_0_1_Release_Notes.md)
 - v1.0.1 migration note: [docs/migration-v1.0.1.md](docs/migration-v1.0.1.md)
 - v1.0 migration guide: [docs/migration-v1.0.md](docs/migration-v1.0.md)

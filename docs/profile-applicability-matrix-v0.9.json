@@ -104,7 +104,7 @@
               "evidence_type": "documentation"
             }
           ],
-          "known_limitation": "No field-code crosswalk is shipped beyond this Prompt 8 artifact set."
+          "known_limitation": "No field-code crosswalk is shipped beyond this artifact set."
         }
       ]
     },

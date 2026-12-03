@@ -1,5 +1,7 @@
 # SSOM v1.0 Release Execution Guide
 
+**Self-assessment.** This paper is the maintainer's own record of the release, prepared with automated assistance. Where it says "approved", "audited" or "stable", it reports the maintainer's self-assessment and not an independent audit.
+
 ## Approved release scope
 
 - Portable release: `SSOM Core v1.0.0`
