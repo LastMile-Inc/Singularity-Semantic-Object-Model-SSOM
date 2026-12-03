@@ -1036,7 +1036,7 @@ Of the 75 mappings, 62 rest on a public file that was read, 6 on a public page o
 - The MIMOSA mappings can now cite the public CCOM and OSA-CBM schemas.
 - The README sentence that SSOM is "designed to align with and preserve relevant semantics" is a statement of intent and is accurate as such. It should not be read as a tested mapping for any standard marked as recalled here.
 
-Whether the two claims in the first two findings are lowered in the v0.9 artifacts is a separate decision for the maintainers and is not made by this RFC.
+A separate change that accompanies this draft lowers the two claims in the first two findings in `docs/standards-crosswalk-matrix-v0.9.json` and `docs/standards-mapping-v0.9.md`. That change is not part of this RFC and can be accepted or declined on its own.
 
 ### Compatibility
 

@@ -357,12 +357,12 @@
           "mapping_id": "iso14224-failure-work-outcome",
           "ssom_object_or_field": "failure_mode, failure_mechanism, failure_cause, failure_event, work_execution, work_verification, work_outcome",
           "external_standard_concept": "failure terminology, maintenance activity, and outcome tracking",
-          "mapping_relationship": "maps_to",
+          "mapping_relationship": "requires_profile",
           "mapping_direction": "bidirectional_semantic",
-          "transformation_requirement": "structural_transform",
-          "information_loss_risk": "low",
+          "transformation_requirement": "profile_constraint",
+          "information_loss_risk": "medium",
           "required_profile": "reliability-maintenance-profile",
-          "maturity": "fixture_backed",
+          "maturity": "partial",
           "repo_evidence": [
             {
               "artifact_ref": "conformance/fixtures/v0.7/valid/reliability-bundle-pump-seal-unresolved.json",
@@ -373,7 +373,7 @@
               "evidence_type": "documentation"
             }
           ],
-          "known_limitation": "SSOM does not ship an ISO 14224 field-code cross-reference table or reporting profile in the current repository.",
+          "known_limitation": "SSOM does not ship an ISO 14224 field-code cross-reference table or reporting profile in the current repository. No fixture in the repository carries an ISO 14224 code, and this entry has not been checked against the ISO 14224 text. The mapping is at the level of concept names. The loss risk has not been assessed against the standard's tables and is recorded as medium until it is.",
           "test_fixture_refs": [
             "conformance/fixtures/v0.7/valid/reliability-bundle-pump-seal-unresolved.json"
           ]
@@ -562,12 +562,12 @@
           "mapping_id": "isa18-alarm-lifecycle-context",
           "ssom_object_or_field": "Alarm, State Transition, suppression_context, provenance, temporal_integrity",
           "external_standard_concept": "alarm state, suppression, shelving, clearance, and lifecycle work processes",
-          "mapping_relationship": "maps_to",
+          "mapping_relationship": "supports_interoperability_with",
           "mapping_direction": "bidirectional_semantic",
           "transformation_requirement": "structural_transform",
-          "information_loss_risk": "low",
+          "information_loss_risk": "medium",
           "required_profile": "event-alarm-profile",
-          "maturity": "fixture_backed",
+          "maturity": "partial",
           "repo_evidence": [
             {
               "artifact_ref": "conformance/fixtures/v0.8/valid/event-alarm-bundle-maintenance-suppression.json",
@@ -578,7 +578,7 @@
               "evidence_type": "fixture"
             }
           ],
-          "known_limitation": "The repository preserves alarm semantics, but does not publish alarm philosophy, rationalization, or KPI governance artifacts.",
+          "known_limitation": "The repository preserves alarm semantics, but does not publish alarm philosophy, rationalization, or KPI governance artifacts. This entry has not been checked against the ISA-18.2 or IEC 62682 text. Suppression and shelving are supported through the public OPC UA alarm model (OPC UA Part 9, whose section 4.8 refers to the alarm model defined in ISA 18.2). The alarm state model of the standard itself is not shown by a fixture.",
           "test_fixture_refs": [
             "conformance/fixtures/v0.8/valid/event-alarm-bundle-maintenance-suppression.json",
             "conformance/fixtures/v0.8/valid/event-alarm-bundle-false-alarm-instrument-drift.json"

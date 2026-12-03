@@ -267,7 +267,7 @@ The full map, one row per mapping with its basis, is the annex at the end of thi
 
 The README statement that SSOM is "designed to align with and preserve relevant semantics" is a statement of intent and is accurate as such.
 
-Whether the first two claims are lowered in the v0.9 artifacts is a decision for the maintainers. RFC-0003 does not edit the v0.9 artifacts.
+A separate change that accompanies RFC-0003 lowers the first two claims in `docs/standards-crosswalk-matrix-v0.9.json` and `docs/standards-mapping-v0.9.md`. RFC-0003 itself does not edit the v0.9 artifacts, and that change can be accepted or declined on its own.
 
 ### What must be checked against texts that were not read
 
