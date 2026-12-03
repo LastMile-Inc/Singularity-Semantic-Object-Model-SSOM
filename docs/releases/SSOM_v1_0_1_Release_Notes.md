@@ -19,6 +19,7 @@ An implementation that stored, compared, or referred to a schema by its absolute
 - The 22 draft schemas of RFC-0003 under `schemas/draft/rfc-0003/jsonschema/` move with them, so that a draft schema that replaces a published schema keeps the same file name and the same `$id`. RFC-0003 remains a draft and is not part of this release.
 - The repository now builds a site that serves each published schema at the address its `$id` names. See "The address and what it serves".
 - A correction that lowered two standards-mapping claims was made on the main line after v1.0.0 and is first released here. It is described in `CHANGELOG.md`.
+- The release is opened for public review, and its standing is stated plainly. The repository gains an overview, a page on how SSOM relates to existing standards, a contributing guide with a comment period, a code of conduct, contributor terms, a statement of intent to move to a neutral body, and a command that checks one record. The papers of earlier releases are labelled as self-assessments. None of this changes a schema, registry, fixture, or checklist. It is described in `CHANGELOG.md` and recorded in `docs/design-decision-register.md`, entries DD-53 to DD-57.
 
 ## Why
 
