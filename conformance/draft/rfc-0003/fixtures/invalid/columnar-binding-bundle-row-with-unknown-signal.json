@@ -1,0 +1,485 @@
+{
+  "context": {
+    "signals": {
+      "urn:ssom:signal:orgc-node7-skid31-motor-temp": {
+        "signal_id": "urn:ssom:signal:orgc-node7-skid31-motor-temp",
+        "ssom_version": "1.1.0-draft",
+        "subject_ref": "urn:ssom:asset:orgc-node7-skid31",
+        "metric": "skid31/motor/temp",
+        "quantity_kind": "temperature",
+        "signal_context": {
+          "measurement_target_ref": "urn:ssom:asset:orgc-node7-skid31",
+          "source_signal_ref": "spBv1.0/orgc/DDATA/node-7/skid31#skid31/motor/temp",
+          "signal_role": "measured",
+          "reporting": {
+            "mode": "periodic",
+            "expected_interval": "PT1S"
+          },
+          "value_kind": "instantaneous",
+          "engineering_unit": {
+            "unit_code": "DEG_F",
+            "vocabulary_id": "ssom-core-quantity-kind-unit-vocabulary",
+            "symbol": "degF"
+          },
+          "sampling_interval": "PT1S",
+          "aggregation_method": "raw_sample"
+        },
+        "source_identifier_assignments": [
+          {
+            "assignment_id": "asg-orgc-node7-skid31-motor-temp",
+            "identifier_value": "orgc/node-7/skid31#skid31/motor/temp",
+            "identifier_role": "sparkplug_metric",
+            "semantic_usage": "external_identity",
+            "identifier_scope": {
+              "scope_type": "source_system",
+              "scope_value": "example-broker"
+            },
+            "identifier_authority": {
+              "authority_id": "example-broker",
+              "authority_type": "source_system"
+            },
+            "verification_status": "verified",
+            "valid_from": "2028-11-01T00:00:00Z",
+            "confidence": 0.98,
+            "provenance": {
+              "source_platform": "signal_binding_registry",
+              "source_authority_id": "site-data-platform",
+              "source_reference": "binding:orgc-node7-skid31-motor-temp",
+              "lineage_id": "lin-binding-orgc-node7-skid31-motor-temp",
+              "ingest_time": "2028-11-01T00:00:00Z",
+              "processing_time": "2028-11-01T00:00:00Z"
+            }
+          }
+        ],
+        "state_lineage": {
+          "valid_from": "2028-11-01T00:00:00Z"
+        },
+        "provenance": {
+          "source_platform": "signal_binding_registry",
+          "source_authority_id": "site-data-platform",
+          "source_reference": "signal:orgc-node7-skid31-motor-temp",
+          "lineage_id": "lin-signal-orgc-node7-skid31-motor-temp",
+          "ingest_time": "2028-11-01T00:00:00Z",
+          "processing_time": "2028-11-01T00:00:00Z"
+        }
+      },
+      "urn:ssom:signal:orgc-node7-skid51-run-status": {
+        "signal_id": "urn:ssom:signal:orgc-node7-skid51-run-status",
+        "ssom_version": "1.1.0-draft",
+        "subject_ref": "urn:ssom:asset:orgc-node7-skid51",
+        "metric": "skid51/run/status",
+        "signal_context": {
+          "measurement_target_ref": "urn:ssom:asset:orgc-node7-skid51",
+          "source_signal_ref": "spBv1.0/orgc/DDATA/node-7/skid51#skid51/run/status",
+          "signal_role": "measured",
+          "reporting": {
+            "mode": "periodic",
+            "expected_interval": "PT1S"
+          },
+          "value_kind": "state",
+          "state_set": [
+            {
+              "state": "stopped",
+              "source_value": 0
+            },
+            {
+              "state": "running",
+              "source_value": 1
+            },
+            {
+              "state": "faulted",
+              "source_value": 2
+            }
+          ]
+        },
+        "source_identifier_assignments": [
+          {
+            "assignment_id": "asg-orgc-node7-skid51-run-status",
+            "identifier_value": "orgc/node-7/skid51#skid51/run/status",
+            "identifier_role": "sparkplug_metric",
+            "semantic_usage": "external_identity",
+            "identifier_scope": {
+              "scope_type": "source_system",
+              "scope_value": "example-broker"
+            },
+            "identifier_authority": {
+              "authority_id": "example-broker",
+              "authority_type": "source_system"
+            },
+            "verification_status": "verified",
+            "valid_from": "2028-11-01T00:00:00Z",
+            "confidence": 0.98,
+            "provenance": {
+              "source_platform": "signal_binding_registry",
+              "source_authority_id": "site-data-platform",
+              "source_reference": "binding:orgc-node7-skid51-run-status",
+              "lineage_id": "lin-binding-orgc-node7-skid51-run-status",
+              "ingest_time": "2028-11-01T00:00:00Z",
+              "processing_time": "2028-11-01T00:00:00Z"
+            }
+          }
+        ],
+        "state_lineage": {
+          "valid_from": "2028-11-01T00:00:00Z"
+        },
+        "provenance": {
+          "source_platform": "signal_binding_registry",
+          "source_authority_id": "site-data-platform",
+          "source_reference": "signal:orgc-node7-skid51-run-status",
+          "lineage_id": "lin-signal-orgc-node7-skid51-run-status",
+          "ingest_time": "2028-11-01T00:00:00Z",
+          "processing_time": "2028-11-01T00:00:00Z"
+        }
+      },
+      "urn:ssom:signal:orgc-node7-skid27-register-41221": {
+        "signal_id": "urn:ssom:signal:orgc-node7-skid27-register-41221",
+        "ssom_version": "1.1.0-draft",
+        "subject_ref": "urn:ssom:asset:orgc-node7-skid27",
+        "metric": "skid27/register/41221",
+        "signal_context": {
+          "measurement_target_ref": "urn:ssom:asset:orgc-node7-skid27",
+          "source_signal_ref": "spBv1.0/orgc/DDATA/node-7/skid27#skid27/register/41221",
+          "signal_role": "measured",
+          "reporting": {
+            "mode": "periodic",
+            "expected_interval": "PT1S"
+          },
+          "value_kind": "instantaneous",
+          "sampling_interval": "PT1S",
+          "aggregation_method": "raw_sample"
+        },
+        "source_identifier_assignments": [
+          {
+            "assignment_id": "asg-orgc-node7-skid27-register-41221",
+            "identifier_value": "orgc/node-7/skid27#skid27/register/41221",
+            "identifier_role": "sparkplug_metric",
+            "semantic_usage": "external_identity",
+            "identifier_scope": {
+              "scope_type": "source_system",
+              "scope_value": "example-broker"
+            },
+            "identifier_authority": {
+              "authority_id": "example-broker",
+              "authority_type": "source_system"
+            },
+            "verification_status": "verified",
+            "valid_from": "2028-11-01T00:00:00Z",
+            "confidence": 0.98,
+            "provenance": {
+              "source_platform": "signal_binding_registry",
+              "source_authority_id": "site-data-platform",
+              "source_reference": "binding:orgc-node7-skid27-register-41221",
+              "lineage_id": "lin-binding-orgc-node7-skid27-register-41221",
+              "ingest_time": "2028-11-01T00:00:00Z",
+              "processing_time": "2028-11-01T00:00:00Z"
+            }
+          }
+        ],
+        "state_lineage": {
+          "valid_from": "2028-11-01T00:00:00Z"
+        },
+        "provenance": {
+          "source_platform": "signal_binding_registry",
+          "source_authority_id": "site-data-platform",
+          "source_reference": "signal:orgc-node7-skid27-register-41221",
+          "lineage_id": "lin-signal-orgc-node7-skid27-register-41221",
+          "ingest_time": "2028-11-01T00:00:00Z",
+          "processing_time": "2028-11-01T00:00:00Z"
+        }
+      },
+      "urn:ssom:signal:orgc-node7-skid38-line-pressure": {
+        "signal_id": "urn:ssom:signal:orgc-node7-skid38-line-pressure",
+        "ssom_version": "1.1.0-draft",
+        "subject_ref": "urn:ssom:asset:orgc-node7-skid38",
+        "metric": "skid38/line/pressure",
+        "quantity_kind": "pressure",
+        "signal_context": {
+          "measurement_target_ref": "urn:ssom:asset:orgc-node7-skid38",
+          "source_signal_ref": "spBv1.0/orgc/DDATA/node-7/skid38#skid38/line/pressure",
+          "signal_role": "measured",
+          "reporting": {
+            "mode": "periodic",
+            "expected_interval": "PT1S"
+          },
+          "value_kind": "instantaneous",
+          "engineering_unit": {
+            "unit_code": "PSI",
+            "vocabulary_id": "ssom-core-quantity-kind-unit-vocabulary",
+            "symbol": "psi"
+          },
+          "sampling_interval": "PT1S",
+          "aggregation_method": "raw_sample"
+        },
+        "source_identifier_assignments": [
+          {
+            "assignment_id": "asg-orgc-node7-skid38-line-pressure",
+            "identifier_value": "orgc/node-7/skid38#skid38/line/pressure",
+            "identifier_role": "sparkplug_metric",
+            "semantic_usage": "external_identity",
+            "identifier_scope": {
+              "scope_type": "source_system",
+              "scope_value": "example-broker"
+            },
+            "identifier_authority": {
+              "authority_id": "example-broker",
+              "authority_type": "source_system"
+            },
+            "verification_status": "verified",
+            "valid_from": "2028-11-01T00:00:00Z",
+            "confidence": 0.98,
+            "provenance": {
+              "source_platform": "signal_binding_registry",
+              "source_authority_id": "site-data-platform",
+              "source_reference": "binding:orgc-node7-skid38-line-pressure",
+              "lineage_id": "lin-binding-orgc-node7-skid38-line-pressure",
+              "ingest_time": "2028-11-01T00:00:00Z",
+              "processing_time": "2028-11-01T00:00:00Z"
+            }
+          }
+        ],
+        "state_lineage": {
+          "valid_from": "2028-11-01T00:00:00Z"
+        },
+        "provenance": {
+          "source_platform": "signal_binding_registry",
+          "source_authority_id": "site-data-platform",
+          "source_reference": "signal:orgc-node7-skid38-line-pressure",
+          "lineage_id": "lin-signal-orgc-node7-skid38-line-pressure",
+          "ingest_time": "2028-11-01T00:00:00Z",
+          "processing_time": "2028-11-01T00:00:00Z"
+        }
+      }
+    },
+    "processing_contexts": {
+      "pc-2026.11.1": {
+        "processing_context_id": "pc-2026.11.1",
+        "ssom_version": "1.1.0-draft",
+        "adapter_version": "example-adapter 1.6.0",
+        "mapping_version": "example-map 14",
+        "conversion_service": "ssom-unit-normalizer",
+        "conversion_version": "2026.11.1",
+        "canonical_units": {
+          "temperature": {
+            "unit_code": "DEG_C",
+            "vocabulary_id": "ssom-core-quantity-kind-unit-vocabulary",
+            "symbol": "degC"
+          },
+          "current": {
+            "unit_code": "A",
+            "vocabulary_id": "ssom-core-quantity-kind-unit-vocabulary",
+            "symbol": "A"
+          },
+          "rotational_speed": {
+            "unit_code": "RPM",
+            "vocabulary_id": "ssom-core-quantity-kind-unit-vocabulary",
+            "symbol": "rpm"
+          },
+          "pressure": {
+            "unit_code": "KPA",
+            "vocabulary_id": "ssom-core-quantity-kind-unit-vocabulary",
+            "symbol": "kPa"
+          },
+          "volumetric_flow_rate": {
+            "unit_code": "L_PER_S",
+            "vocabulary_id": "ssom-core-quantity-kind-unit-vocabulary",
+            "symbol": "L/s"
+          },
+          "voltage": {
+            "unit_code": "V",
+            "vocabulary_id": "ssom-core-quantity-kind-unit-vocabulary",
+            "symbol": "V"
+          },
+          "active_power": {
+            "unit_code": "KW",
+            "vocabulary_id": "ssom-core-quantity-kind-unit-vocabulary",
+            "symbol": "kW"
+          },
+          "energy": {
+            "unit_code": "KWH",
+            "vocabulary_id": "ssom-core-quantity-kind-unit-vocabulary",
+            "symbol": "kWh"
+          }
+        },
+        "conversions": {
+          "DEG_F>DEG_C": {
+            "conversion_method": "deterministic_unit_conversion",
+            "formula_reference": "degC = (degF - 32) * 5 / 9"
+          },
+          "A>A": {
+            "conversion_method": "identity"
+          },
+          "RPM>RPM": {
+            "conversion_method": "identity"
+          },
+          "PSI>KPA": {
+            "conversion_method": "deterministic_unit_conversion",
+            "formula_reference": "1 psi = 6.894757 kPa"
+          },
+          "GAL_US_PER_MIN>L_PER_S": {
+            "conversion_method": "deterministic_unit_conversion",
+            "formula_reference": "1 gal(US)/min = 0.0630902 L/s"
+          },
+          "V>V": {
+            "conversion_method": "identity"
+          },
+          "KW>KW": {
+            "conversion_method": "identity"
+          },
+          "KWH>KWH": {
+            "conversion_method": "identity"
+          }
+        }
+      }
+    },
+    "reason_sets": {
+      "0": [
+        "source_reported_null"
+      ],
+      "1": [
+        "late_arrival_after_wan_outage"
+      ]
+    }
+  },
+  "rows": [
+    {
+      "signal_ref": "urn:ssom:signal:orgc-node7-skid31-motor-temp",
+      "processing_context_ref": "pc-2026.11.1",
+      "event_time": "2028-11-13T21:49:05.032Z",
+      "source_time": null,
+      "receive_time": "2028-11-13T21:49:05.178Z",
+      "processing_time": "2028-11-13T21:49:05.187Z",
+      "value_num": 129.3,
+      "value_state_code": null,
+      "canonical_value": 54.0556,
+      "quality_status": "good",
+      "validation_status": "valid",
+      "quality_score": null,
+      "quality_reason_set": null,
+      "mq_quality_code": "good",
+      "mq_communication_quality": "good",
+      "mq_validity_status": "valid",
+      "mq_missing_data_state": "present",
+      "mq_stale_data_state": "fresh",
+      "delivery_classification": "live",
+      "ordering_state": "in_order",
+      "feed_partition": 0,
+      "feed_offset": 93817,
+      "record_version": 0,
+      "correction_of_version": null,
+      "interval_start": null,
+      "operational_context_refs": null
+    },
+    {
+      "signal_ref": "urn:ssom:signal:not-in-context",
+      "processing_context_ref": "pc-2026.11.1",
+      "event_time": "2028-11-13T21:41:07.024Z",
+      "source_time": null,
+      "receive_time": "2028-11-13T21:41:07.063Z",
+      "processing_time": "2028-11-13T21:41:07.073Z",
+      "value_num": null,
+      "value_state_code": 1,
+      "canonical_value": null,
+      "quality_status": "good",
+      "validation_status": "valid",
+      "quality_score": null,
+      "quality_reason_set": null,
+      "mq_quality_code": "good",
+      "mq_communication_quality": "good",
+      "mq_validity_status": "valid",
+      "mq_missing_data_state": "present",
+      "mq_stale_data_state": "fresh",
+      "delivery_classification": "live",
+      "ordering_state": "in_order",
+      "feed_partition": 0,
+      "feed_offset": 74713,
+      "record_version": 0,
+      "correction_of_version": null,
+      "interval_start": null,
+      "operational_context_refs": null
+    },
+    {
+      "signal_ref": "urn:ssom:signal:orgc-node7-skid27-register-41221",
+      "processing_context_ref": "pc-2026.11.1",
+      "event_time": "2028-11-13T21:13:06.018Z",
+      "source_time": null,
+      "receive_time": "2028-11-13T21:13:06.116Z",
+      "processing_time": "2028-11-13T21:13:06.139Z",
+      "value_num": 1561.0,
+      "value_state_code": null,
+      "canonical_value": null,
+      "quality_status": "good",
+      "validation_status": "valid",
+      "quality_score": null,
+      "quality_reason_set": null,
+      "mq_quality_code": "good",
+      "mq_communication_quality": "good",
+      "mq_validity_status": "valid",
+      "mq_missing_data_state": "present",
+      "mq_stale_data_state": "fresh",
+      "delivery_classification": "live",
+      "ordering_state": "in_order",
+      "feed_partition": 6,
+      "feed_offset": 7455,
+      "record_version": 0,
+      "correction_of_version": null,
+      "interval_start": null,
+      "operational_context_refs": null
+    },
+    {
+      "signal_ref": "urn:ssom:signal:orgc-node7-skid38-line-pressure",
+      "processing_context_ref": "pc-2026.11.1",
+      "event_time": "2028-11-13T21:19:32.001Z",
+      "source_time": null,
+      "receive_time": "2028-11-13T21:19:32.046Z",
+      "processing_time": "2028-11-13T21:19:32.079Z",
+      "value_num": null,
+      "value_state_code": null,
+      "canonical_value": null,
+      "quality_status": "bad",
+      "validation_status": "invalid",
+      "quality_score": null,
+      "quality_reason_set": "0",
+      "mq_quality_code": "bad",
+      "mq_communication_quality": "good",
+      "mq_validity_status": "invalid",
+      "mq_missing_data_state": "missing",
+      "mq_stale_data_state": "fresh",
+      "delivery_classification": "live",
+      "ordering_state": "in_order",
+      "feed_partition": 7,
+      "feed_offset": 22904,
+      "record_version": 0,
+      "correction_of_version": null,
+      "interval_start": null,
+      "operational_context_refs": null
+    },
+    {
+      "signal_ref": "urn:ssom:signal:orgc-node7-skid31-motor-temp",
+      "processing_context_ref": "pc-2026.11.1",
+      "event_time": "2028-11-13T21:49:05.032Z",
+      "source_time": null,
+      "receive_time": "2028-11-14T09:02:00.000Z",
+      "processing_time": "2028-11-14T09:02:00.020Z",
+      "value_num": 130.8,
+      "value_state_code": null,
+      "canonical_value": 54.8889,
+      "quality_status": "good",
+      "validation_status": "valid",
+      "quality_score": null,
+      "quality_reason_set": null,
+      "mq_quality_code": "good",
+      "mq_communication_quality": "good",
+      "mq_validity_status": "valid",
+      "mq_missing_data_state": "present",
+      "mq_stale_data_state": "fresh",
+      "delivery_classification": "backfill",
+      "ordering_state": "replayed",
+      "feed_partition": 0,
+      "feed_offset": 93817,
+      "record_version": 1,
+      "correction_of_version": 0,
+      "interval_start": null,
+      "operational_context_refs": null
+    }
+  ]
+}

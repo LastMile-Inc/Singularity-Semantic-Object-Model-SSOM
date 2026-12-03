@@ -1,0 +1,58 @@
+{
+  "artifact_id": "urn:ssom:standards-mapping:crosswalk-matrix:rfc-0003-draft-invalid",
+  "artifact_type": "crosswalk_matrix",
+  "artifact_version": "1.1.0-draft",
+  "ssom_version": "1.1.0-draft",
+  "primary_source_refs": [
+    {
+      "source_id": "iso14224-text",
+      "organization": "ISO",
+      "title": "ISO 14224:2016",
+      "url": "https://www.iso.org/standard/64076.html",
+      "note": "recalled_to_be_verified; sold text not read; page returned 403"
+    }
+  ],
+  "standards_areas": [
+    {
+      "standard_id": "iso14224",
+      "standard_label": "ISO 14224 (collection and exchange of reliability and maintenance data for equipment, petroleum and gas industries)",
+      "scope_summary": "As recalled, to be verified: an equipment taxonomy with class boundaries, and code lists for failure modes, failure mechanisms, failure causes, detection methods and maintenance activities.",
+      "primary_source_refs": [
+        {
+          "source_id": "iso14224-text",
+          "organization": "ISO",
+          "title": "ISO 14224:2016",
+          "url": "https://www.iso.org/standard/64076.html",
+          "note": "recalled_to_be_verified; sold text not read; page returned 403"
+        }
+      ],
+      "mappings": [
+        {
+          "mapping_id": "iso14224-failure-codes",
+          "ssom_object_or_field": "Failure Mode, Failure Mechanism, Failure Cause, Failure Event, Work Execution, Work Outcome",
+          "external_standard_concept": "Failure mode, mechanism and cause code lists; maintenance activity codes; equipment class boundaries",
+          "mapping_relationship": "maps_to",
+          "mapping_direction": "external_to_ssom",
+          "transformation_requirement": "normalization",
+          "information_loss_risk": "low",
+          "required_profile": null,
+          "maturity": "fixture_backed",
+          "repo_evidence": [
+            {
+              "artifact_ref": "conformance/fixtures/v0.7/valid/reliability-bundle-motor-bearing-degradation.json",
+              "evidence_type": "fixture"
+            },
+            {
+              "artifact_ref": "conformance/validate-schemas.mjs",
+              "evidence_type": "validator"
+            }
+          ],
+          "known_limitation": "Basis: recalled, to be verified. SSOM's v0.9 crosswalk, as published with v1.0.0, claims `maps_to`, low loss, fixture backed, and cites one ISO address. No fixture in the repository carries an ISO 14224 code. The claim is not shown.",
+          "test_fixture_refs": [
+            "conformance/fixtures/v0.7/valid/reliability-bundle-motor-bearing-degradation.json"
+          ]
+        }
+      ]
+    }
+  ]
+}

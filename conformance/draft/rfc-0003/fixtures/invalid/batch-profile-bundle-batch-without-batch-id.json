@@ -1,0 +1,104 @@
+{
+  "operational_contexts": [
+    {
+      "context_id": "urn:ssom:operational-context:batch-b-2028-1107",
+      "ssom_version": "1.1.0-draft",
+      "context_type": "batch",
+      "display_name": "Batch B-2028-1107",
+      "subject_refs": [
+        "urn:ssom:asset:suite2-bioreactor-3"
+      ],
+      "valid_from": "2028-11-07T06:00:00Z",
+      "valid_to": "2028-11-14T06:00:00Z",
+      "context_identifiers": [
+        {
+          "scheme": "product_code",
+          "value": "MAB-17"
+        },
+        {
+          "scheme": "master_recipe",
+          "value": "MR-MAB17-v6"
+        }
+      ],
+      "provenance": {
+        "source_platform": "batch_execution_system",
+        "source_authority_id": "suite2-mes",
+        "source_reference": "mes:batch:B-2028-1107",
+        "lineage_id": "lin-batch-b-2028-1107",
+        "ingest_time": "2028-11-07T06:00:02Z",
+        "processing_time": "2028-11-07T06:00:02Z"
+      }
+    },
+    {
+      "context_id": "urn:ssom:operational-context:batch-b-2028-1107-ferment-fed-batch",
+      "ssom_version": "1.1.0-draft",
+      "context_type": "procedural_element",
+      "display_name": "FERMENT / FED_BATCH",
+      "subject_refs": [
+        "urn:ssom:asset:suite2-bioreactor-3"
+      ],
+      "valid_from": "2028-11-09T14:00:00Z",
+      "valid_to": "2028-11-13T23:00:00Z",
+      "parent_context_ref": "urn:ssom:operational-context:batch-b-2028-1107",
+      "context_identifiers": [
+        {
+          "scheme": "unit_procedure",
+          "value": "FERMENT"
+        },
+        {
+          "scheme": "phase",
+          "value": "FED_BATCH"
+        }
+      ],
+      "provenance": {
+        "source_platform": "batch_execution_system",
+        "source_authority_id": "suite2-mes",
+        "source_reference": "mes:batch:B-2028-1107:FERMENT:FED_BATCH",
+        "lineage_id": "lin-batch-b-2028-1107-fed-batch",
+        "ingest_time": "2028-11-09T14:00:02Z",
+        "processing_time": "2028-11-09T14:00:02Z"
+      },
+      "extensions": {
+        "urn:ssom:ext:ssom:batch:procedural_level": "phase"
+      }
+    }
+  ],
+  "observations": [
+    {
+      "record_id": "urn:ssom:record:br3-ph-20281113t211000z",
+      "semantic_truth_state": "observation",
+      "ssom_version": "1.1.0-draft",
+      "subject_ref": "urn:ssom:asset:suite2-bioreactor-3",
+      "metric": "ph",
+      "value": 7.02,
+      "unit": "pH",
+      "event_time": "2028-11-13T21:10:00Z",
+      "quality": {
+        "status": "good",
+        "validation_status": "valid"
+      },
+      "signal_context": {
+        "measurement_target_ref": "urn:ssom:asset:suite2-bioreactor-3",
+        "source_signal_ref": "dcs:BR3/AIT-301/PV"
+      },
+      "provenance": {
+        "source_platform": "dcs",
+        "source_authority_id": "suite2-dcs",
+        "source_reference": "dcs:BR3/AIT-301/PV",
+        "lineage_id": "lin-br3-ph-0001",
+        "ingest_time": "2028-11-13T21:10:01Z",
+        "processing_time": "2028-11-13T21:10:02Z"
+      },
+      "temporal_integrity": {
+        "event_time": "2028-11-13T21:10:00Z",
+        "receive_time": "2028-11-13T21:10:01Z",
+        "processing_time": "2028-11-13T21:10:02Z",
+        "delivery_classification": "live"
+      },
+      "operational_context_refs": [
+        "urn:ssom:operational-context:batch-b-2028-1107",
+        "urn:ssom:operational-context:batch-b-2028-1107-ferment-fed-batch"
+      ]
+    }
+  ]
+}

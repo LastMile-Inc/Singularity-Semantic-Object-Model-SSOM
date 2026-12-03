@@ -1,0 +1,59 @@
+{
+  "record_id": "urn:ssom:record:bkr132-1-position-20281113t211300z-no-value-good",
+  "semantic_truth_state": "observation",
+  "ssom_version": "1.1.0-draft",
+  "subject_ref": "urn:ssom:asset:sub132-breaker-132-1",
+  "metric": "breaker_position",
+  "value": null,
+  "event_time": "2028-11-13T21:13:00Z",
+  "quality": {
+    "status": "good",
+    "validation_status": "valid"
+  },
+  "provenance": {
+    "source_platform": "scada",
+    "source_authority_id": "rtu-115",
+    "source_reference": "dnp3:RTU-115:bi:4",
+    "lineage_id": "lin-bkr132-1-pos-0001",
+    "ingest_time": "2028-11-13T21:13:00.200Z",
+    "processing_time": "2028-11-13T21:13:00.600Z"
+  },
+  "temporal_integrity": {
+    "event_time": "2028-11-13T21:13:00Z",
+    "receive_time": "2028-11-13T21:13:00.200Z",
+    "processing_time": "2028-11-13T21:13:00.600Z",
+    "delivery_classification": "live"
+  },
+  "signal_context": {
+    "measurement_target_ref": "urn:ssom:asset:sub132-breaker-132-1",
+    "source_signal_ref": "dnp3:RTU-115:bi:4",
+    "signal_role": "measured",
+    "value_kind": "state",
+    "state_set": [
+      {
+        "state": "intermediate",
+        "source_value": 0
+      },
+      {
+        "state": "open",
+        "source_value": 1
+      },
+      {
+        "state": "closed",
+        "source_value": 2
+      },
+      {
+        "state": "indeterminate",
+        "source_value": 3
+      }
+    ],
+    "reporting": {
+      "mode": "report_by_exception",
+      "deadband": {
+        "value": 0,
+        "basis": "absolute"
+      },
+      "heartbeat_interval": "PT15M"
+    }
+  }
+}

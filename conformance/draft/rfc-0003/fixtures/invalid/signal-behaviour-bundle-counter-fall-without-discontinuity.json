@@ -1,0 +1,90 @@
+{
+  "observations": [
+    {
+      "record_id": "urn:ssom:record:bldg7-main-kwh-register-20281113t210000z-a",
+      "semantic_truth_state": "observation",
+      "ssom_version": "1.1.0-draft",
+      "subject_ref": "urn:ssom:asset:bldg7-main-meter",
+      "metric": "active_energy_import_register",
+      "value": 99999871,
+      "unit": "kWh",
+      "event_time": "2028-11-13T21:00:00Z",
+      "quality": {
+        "status": "good",
+        "validation_status": "valid"
+      },
+      "signal_context": {
+        "measurement_target_ref": "urn:ssom:asset:bldg7-main-meter",
+        "source_signal_ref": "bacnet:device,7001:accumulator,3",
+        "sampling_interval": "PT15M",
+        "signal_role": "measured",
+        "value_kind": "accumulating_counter",
+        "counter": {
+          "rollover_modulus": 100000000,
+          "reset_behaviour": "on_rollover"
+        },
+        "reporting": {
+          "mode": "periodic",
+          "expected_interval": "PT15M"
+        }
+      },
+      "provenance": {
+        "source_platform": "bms",
+        "source_authority_id": "bldg7-bms",
+        "source_reference": "bacnet:device,7001:accumulator,3",
+        "lineage_id": "lin-bldg7-kwh-20281113t210000z-a",
+        "ingest_time": "2028-11-13T21:00:02Z",
+        "processing_time": "2028-11-13T21:00:02Z"
+      },
+      "temporal_integrity": {
+        "event_time": "2028-11-13T21:00:00Z",
+        "receive_time": "2028-11-13T21:00:02Z",
+        "processing_time": "2028-11-13T21:00:02Z",
+        "delivery_classification": "live"
+      }
+    },
+    {
+      "record_id": "urn:ssom:record:bldg7-main-kwh-register-20281113t211500z-b",
+      "semantic_truth_state": "observation",
+      "ssom_version": "1.1.0-draft",
+      "subject_ref": "urn:ssom:asset:bldg7-main-meter",
+      "metric": "active_energy_import_register",
+      "value": 43,
+      "unit": "kWh",
+      "event_time": "2028-11-13T21:15:00Z",
+      "quality": {
+        "status": "good",
+        "validation_status": "valid"
+      },
+      "signal_context": {
+        "measurement_target_ref": "urn:ssom:asset:bldg7-main-meter",
+        "source_signal_ref": "bacnet:device,7001:accumulator,3",
+        "sampling_interval": "PT15M",
+        "signal_role": "measured",
+        "value_kind": "accumulating_counter",
+        "counter": {
+          "rollover_modulus": 100000000,
+          "reset_behaviour": "on_rollover"
+        },
+        "reporting": {
+          "mode": "periodic",
+          "expected_interval": "PT15M"
+        }
+      },
+      "provenance": {
+        "source_platform": "bms",
+        "source_authority_id": "bldg7-bms",
+        "source_reference": "bacnet:device,7001:accumulator,3",
+        "lineage_id": "lin-bldg7-kwh-20281113t211500z-b",
+        "ingest_time": "2028-11-13T21:15:02Z",
+        "processing_time": "2028-11-13T21:15:02Z"
+      },
+      "temporal_integrity": {
+        "event_time": "2028-11-13T21:15:00Z",
+        "receive_time": "2028-11-13T21:15:02Z",
+        "processing_time": "2028-11-13T21:15:02Z",
+        "delivery_classification": "live"
+      }
+    }
+  ]
+}

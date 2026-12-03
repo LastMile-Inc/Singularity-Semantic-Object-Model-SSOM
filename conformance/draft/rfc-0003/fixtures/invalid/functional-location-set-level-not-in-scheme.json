@@ -1,0 +1,58 @@
+{
+  "functional_locations": [
+    {
+      "location_id": "urn:ssom:functional-location:example-site",
+      "display_name": "Example site",
+      "location_type": "site",
+      "ssom_version": "1.1.0-draft",
+      "hierarchy_level": {
+        "scheme": "iec62264_role_based_equipment",
+        "level": "site"
+      }
+    },
+    {
+      "location_id": "urn:ssom:functional-location:example-site-utilities",
+      "display_name": "Utilities area",
+      "location_type": "area",
+      "ssom_version": "1.1.0-draft",
+      "hierarchy_level": {
+        "scheme": "iec62264_role_based_equipment",
+        "level": "area"
+      },
+      "parent_location_ref": "urn:ssom:functional-location:example-site"
+    },
+    {
+      "location_id": "urn:ssom:functional-location:example-site-utilities-cooling",
+      "display_name": "Cooling water cell",
+      "location_type": "process_cell",
+      "ssom_version": "1.1.0-draft",
+      "hierarchy_level": {
+        "scheme": "iec62264_role_based_equipment",
+        "level": "department"
+      },
+      "parent_location_ref": "urn:ssom:functional-location:example-site-utilities"
+    },
+    {
+      "location_id": "urn:ssom:functional-location:example-site-utilities-cooling-p201",
+      "display_name": "Pump unit P-201",
+      "location_type": "unit",
+      "ssom_version": "1.1.0-draft",
+      "hierarchy_level": {
+        "scheme": "iec62264_role_based_equipment",
+        "level": "unit"
+      },
+      "parent_location_ref": "urn:ssom:functional-location:example-site-utilities-cooling"
+    },
+    {
+      "location_id": "urn:ssom:functional-location:example-site-utilities-cooling-p201-seal",
+      "display_name": "Seal flush module",
+      "location_type": "equipment_module",
+      "ssom_version": "1.1.0-draft",
+      "hierarchy_level": {
+        "scheme": "iec62264_role_based_equipment",
+        "level": "equipment_module"
+      },
+      "parent_location_ref": "urn:ssom:functional-location:example-site-utilities-cooling-p201"
+    }
+  ]
+}

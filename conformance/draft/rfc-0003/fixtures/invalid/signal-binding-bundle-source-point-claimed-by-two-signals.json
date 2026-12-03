@@ -1,0 +1,341 @@
+{
+  "assets": [
+    {
+      "asset_id": "urn:ssom:asset:sub132-transformer-t4",
+      "asset_type": "power_transformer",
+      "display_name": "Transformer T4",
+      "lifecycle_state": "in_service",
+      "asset_form": "machine",
+      "equipment_roles": [
+        "utility_equipment"
+      ],
+      "ssom_version": "1.1.0-draft",
+      "identity": {
+        "source_references": [
+          {
+            "source_platform": "eam",
+            "source_reference": "eam:equipment:T4:2020"
+          }
+        ],
+        "confidence": 0.99
+      }
+    }
+  ],
+  "signals": [
+    {
+      "signal_id": "urn:ssom:signal:t4-top-oil-temperature-v1",
+      "ssom_version": "1.1.0-draft",
+      "subject_ref": "urn:ssom:asset:sub132-transformer-t4",
+      "metric": "top_oil_temperature",
+      "display_name": "Transformer T4 top-oil temperature",
+      "quantity_kind": "temperature",
+      "signal_context": {
+        "measurement_target_ref": "urn:ssom:asset:sub132-transformer-t4",
+        "source_device_ref": "urn:ssom:asset:t4-top-oil-rtd-original",
+        "source_signal_ref": "modbus:GW-A2:unit=1:hr:41213",
+        "engineering_unit": {
+          "unit_code": "DEG_C",
+          "vocabulary_id": "ssom-core-quantity-kind-unit-vocabulary",
+          "symbol": "degC"
+        },
+        "engineering_range": {
+          "low": -40,
+          "high": 200,
+          "unit": {
+            "unit_code": "DEG_C",
+            "vocabulary_id": "ssom-core-quantity-kind-unit-vocabulary",
+            "symbol": "degC"
+          }
+        },
+        "sampling_interval": "PT5S",
+        "aggregation_method": "raw_sample",
+        "signal_role": "measured",
+        "value_kind": "instantaneous",
+        "reporting": {
+          "mode": "periodic",
+          "expected_interval": "PT5S"
+        }
+      },
+      "calibration_context": {
+        "calibration_status": "calibrated",
+        "sensor_ref": "urn:ssom:asset:t4-top-oil-rtd-original"
+      },
+      "source_identifier_assignments": [
+        {
+          "assignment_id": "asg-t4-top-oil-hr40013-v1",
+          "identifier_value": "unit=1:hr:41213",
+          "identifier_role": "modbus_register",
+          "semantic_usage": "external_identity",
+          "identifier_scope": {
+            "scope_type": "source_system",
+            "scope_value": "gw-a2"
+          },
+          "identifier_authority": {
+            "authority_id": "substation-engineering",
+            "authority_type": "organization"
+          },
+          "verification_status": "verified",
+          "valid_from": "2020-10-06T00:00:00Z",
+          "confidence": 0.99,
+          "provenance": {
+            "source_platform": "signal_binding_registry",
+            "source_authority_id": "substation-engineering",
+            "source_reference": "binding:gw-a2:hr:41213",
+            "lineage_id": "lin-asg-t4-top-oil-hr40013-v1",
+            "ingest_time": "2028-11-16T05:00:00Z",
+            "processing_time": "2028-11-16T05:00:00Z"
+          }
+        }
+      ],
+      "state_lineage": {
+        "valid_from": "2020-10-06T00:00:00Z",
+        "valid_to": "2024-04-22T23:59:59Z",
+        "superseded_by_ref": "urn:ssom:signal:t4-top-oil-temperature-v2"
+      },
+      "confidence": 0.99,
+      "provenance": {
+        "source_platform": "signal_binding_registry",
+        "source_authority_id": "substation-engineering",
+        "source_reference": "signal:t4-top-oil-temperature-v1",
+        "lineage_id": "lin-t4-top-oil-temperature-v1",
+        "ingest_time": "2028-11-16T05:00:00Z",
+        "processing_time": "2028-11-16T05:00:00Z"
+      }
+    },
+    {
+      "signal_id": "urn:ssom:signal:t4-top-oil-temperature-v2",
+      "ssom_version": "1.1.0-draft",
+      "subject_ref": "urn:ssom:asset:sub132-transformer-t4",
+      "metric": "top_oil_temperature",
+      "display_name": "Transformer T4 top-oil temperature",
+      "quantity_kind": "temperature",
+      "signal_context": {
+        "measurement_target_ref": "urn:ssom:asset:sub132-transformer-t4",
+        "source_device_ref": "urn:ssom:asset:example-monitor-m5-sn-0042",
+        "source_signal_ref": "modbus:GW-A2:unit=1:hr:41213",
+        "engineering_unit": {
+          "unit_code": "DEG_C",
+          "vocabulary_id": "ssom-core-quantity-kind-unit-vocabulary",
+          "symbol": "degC"
+        },
+        "engineering_range": {
+          "low": -40,
+          "high": 200,
+          "unit": {
+            "unit_code": "DEG_C",
+            "vocabulary_id": "ssom-core-quantity-kind-unit-vocabulary",
+            "symbol": "degC"
+          }
+        },
+        "sampling_interval": "PT5S",
+        "aggregation_method": "raw_sample",
+        "signal_role": "measured",
+        "value_kind": "instantaneous",
+        "reporting": {
+          "mode": "periodic",
+          "expected_interval": "PT5S"
+        }
+      },
+      "calibration_context": {
+        "calibration_status": "calibrated",
+        "sensor_ref": "urn:ssom:asset:example-monitor-m5-sn-0042"
+      },
+      "source_identifier_assignments": [
+        {
+          "assignment_id": "asg-t4-top-oil-hr40013-v2",
+          "identifier_value": "unit=1:hr:41213",
+          "identifier_role": "modbus_register",
+          "semantic_usage": "external_identity",
+          "identifier_scope": {
+            "scope_type": "source_system",
+            "scope_value": "gw-a2"
+          },
+          "identifier_authority": {
+            "authority_id": "substation-engineering",
+            "authority_type": "organization"
+          },
+          "verification_status": "verified",
+          "valid_from": "2024-04-23T00:00:00Z",
+          "confidence": 0.99,
+          "provenance": {
+            "source_platform": "signal_binding_registry",
+            "source_authority_id": "substation-engineering",
+            "source_reference": "binding:gw-a2:hr:41213",
+            "lineage_id": "lin-asg-t4-top-oil-hr40013-v2",
+            "ingest_time": "2028-11-16T05:00:00Z",
+            "processing_time": "2028-11-16T05:00:00Z"
+          }
+        }
+      ],
+      "state_lineage": {
+        "valid_from": "2024-04-23T00:00:00Z",
+        "supersedes_refs": [
+          "urn:ssom:signal:t4-top-oil-temperature-v1"
+        ]
+      },
+      "confidence": 0.99,
+      "provenance": {
+        "source_platform": "signal_binding_registry",
+        "source_authority_id": "substation-engineering",
+        "source_reference": "signal:t4-top-oil-temperature-v2",
+        "lineage_id": "lin-t4-top-oil-temperature-v2",
+        "ingest_time": "2028-11-16T05:00:00Z",
+        "processing_time": "2028-11-16T05:00:00Z"
+      }
+    }
+  ],
+  "observations": [
+    {
+      "record_id": "urn:ssom:record:t4-top-oil-20230601t120000z",
+      "semantic_truth_state": "observation",
+      "ssom_version": "1.1.0-draft",
+      "subject_ref": "urn:ssom:asset:sub132-transformer-t4",
+      "metric": "top_oil_temperature",
+      "value": 71.2,
+      "unit": "degC",
+      "event_time": "2023-06-01T12:00:00Z",
+      "quality": {
+        "status": "good",
+        "validation_status": "valid"
+      },
+      "original_measurement": {
+        "source_value": 71.2,
+        "source_unit": {
+          "unit_code": "DEG_C",
+          "vocabulary_id": "ssom-core-quantity-kind-unit-vocabulary",
+          "symbol": "degC"
+        },
+        "source_timestamp": "2023-06-01T12:00:00Z",
+        "source_representation": "numeric_scalar"
+      },
+      "canonical_measurement": {
+        "quantity_kind": "temperature",
+        "canonical_value": 71.2,
+        "canonical_unit": {
+          "unit_code": "DEG_C",
+          "vocabulary_id": "ssom-core-quantity-kind-unit-vocabulary",
+          "symbol": "degC"
+        }
+      },
+      "conversion_lineage": {
+        "source_unit": {
+          "unit_code": "DEG_C",
+          "vocabulary_id": "ssom-core-quantity-kind-unit-vocabulary",
+          "symbol": "degC"
+        },
+        "canonical_unit": {
+          "unit_code": "DEG_C",
+          "vocabulary_id": "ssom-core-quantity-kind-unit-vocabulary",
+          "symbol": "degC"
+        },
+        "conversion_method": "identity",
+        "conversion_service": "ssom-unit-normalizer",
+        "conversion_version": "2026.11.1",
+        "conversion_timestamp": "2023-06-01T12:00:00Z"
+      },
+      "measurement_quality": {
+        "quality_code": "good",
+        "communication_quality": "good",
+        "validity_status": "valid",
+        "missing_data_state": "present",
+        "stale_data_state": "fresh"
+      },
+      "signal_ref": "urn:ssom:signal:t4-top-oil-temperature-v1",
+      "time_synchronization_context": {
+        "source_timestamp": "2023-06-01T12:00:00Z",
+        "ingestion_timestamp": "2023-06-01T12:00:00Z",
+        "ordering_state": "in_order"
+      },
+      "provenance": {
+        "source_platform": "modbus_gateway",
+        "source_authority_id": "gw-a2",
+        "source_reference": "modbus:GW-A2:unit=1:hr:41213",
+        "lineage_id": "lin-t4-top-oil-20230601t120000z",
+        "ingest_time": "2023-06-01T12:00:00Z",
+        "processing_time": "2023-06-01T12:00:00Z"
+      },
+      "temporal_integrity": {
+        "event_time": "2023-06-01T12:00:00Z",
+        "receive_time": "2023-06-01T12:00:00Z",
+        "processing_time": "2023-06-01T12:00:00Z",
+        "delivery_classification": "live"
+      }
+    },
+    {
+      "record_id": "urn:ssom:record:t4-top-oil-20281113t211200z",
+      "semantic_truth_state": "observation",
+      "ssom_version": "1.1.0-draft",
+      "subject_ref": "urn:ssom:asset:sub132-transformer-t4",
+      "metric": "top_oil_temperature",
+      "value": 92.4,
+      "unit": "degC",
+      "event_time": "2028-11-13T21:12:00Z",
+      "quality": {
+        "status": "good",
+        "validation_status": "valid"
+      },
+      "original_measurement": {
+        "source_value": 92.4,
+        "source_unit": {
+          "unit_code": "DEG_C",
+          "vocabulary_id": "ssom-core-quantity-kind-unit-vocabulary",
+          "symbol": "degC"
+        },
+        "source_timestamp": "2028-11-13T21:12:00Z",
+        "source_representation": "numeric_scalar"
+      },
+      "canonical_measurement": {
+        "quantity_kind": "temperature",
+        "canonical_value": 92.4,
+        "canonical_unit": {
+          "unit_code": "DEG_C",
+          "vocabulary_id": "ssom-core-quantity-kind-unit-vocabulary",
+          "symbol": "degC"
+        }
+      },
+      "conversion_lineage": {
+        "source_unit": {
+          "unit_code": "DEG_C",
+          "vocabulary_id": "ssom-core-quantity-kind-unit-vocabulary",
+          "symbol": "degC"
+        },
+        "canonical_unit": {
+          "unit_code": "DEG_C",
+          "vocabulary_id": "ssom-core-quantity-kind-unit-vocabulary",
+          "symbol": "degC"
+        },
+        "conversion_method": "identity",
+        "conversion_service": "ssom-unit-normalizer",
+        "conversion_version": "2026.11.1",
+        "conversion_timestamp": "2028-11-13T21:12:00Z"
+      },
+      "measurement_quality": {
+        "quality_code": "good",
+        "communication_quality": "good",
+        "validity_status": "valid",
+        "missing_data_state": "present",
+        "stale_data_state": "fresh"
+      },
+      "signal_ref": "urn:ssom:signal:t4-top-oil-temperature-v2",
+      "time_synchronization_context": {
+        "source_timestamp": "2028-11-13T21:12:00Z",
+        "ingestion_timestamp": "2028-11-13T21:12:00Z",
+        "ordering_state": "in_order"
+      },
+      "provenance": {
+        "source_platform": "modbus_gateway",
+        "source_authority_id": "gw-a2",
+        "source_reference": "modbus:GW-A2:unit=1:hr:41213",
+        "lineage_id": "lin-t4-top-oil-20281113t211200z",
+        "ingest_time": "2028-11-13T21:12:00Z",
+        "processing_time": "2028-11-13T21:12:00Z"
+      },
+      "temporal_integrity": {
+        "event_time": "2028-11-13T21:12:00Z",
+        "receive_time": "2028-11-13T21:12:00Z",
+        "processing_time": "2028-11-13T21:12:00Z",
+        "delivery_classification": "live"
+      }
+    }
+  ]
+}

@@ -1,0 +1,325 @@
+{
+  "artifact_id": "urn:ssom:standards-mapping:crosswalk-matrix:rfc-0003-draft-invalid",
+  "artifact_type": "crosswalk_matrix",
+  "artifact_version": "1.1.0-draft",
+  "ssom_version": "1.1.0-draft",
+  "primary_source_refs": [
+    {
+      "source_id": "opcua-nodeset",
+      "organization": "OPC Foundation",
+      "title": "Opc.Ua.NodeSet2.xml (core)",
+      "url": "https://github.com/OPCFoundation/UA-Nodeset",
+      "note": "landing page"
+    },
+    {
+      "source_id": "opcua-part8",
+      "organization": "OPC Foundation",
+      "title": "OPC UA Part 8: Data Access, online reference v1.05",
+      "url": "https://reference.opcfoundation.org/Core/Part8/v105/docs/",
+      "note": "public_page_read; retrieved: 2026-12-03"
+    },
+    {
+      "source_id": "opcua-part9",
+      "organization": "OPC Foundation",
+      "title": "OPC UA Part 9: Alarms and Conditions, online reference v1.05 (sections 4.8 to 4.11, 5.8.2, 5.8.3)",
+      "url": "https://reference.opcfoundation.org/Core/Part9/v105/docs/",
+      "note": "public_page_read; retrieved: 2026-12-03"
+    },
+    {
+      "source_id": "opcua-companions",
+      "organization": "OPC Foundation",
+      "title": "Node sets DI, PADIM, Machinery, PackML, Robotics, IA",
+      "url": "https://github.com/OPCFoundation/UA-Nodeset",
+      "note": "public_file_read; commit: ed0b821; retrieved: 2026-12-03"
+    }
+  ],
+  "standards_areas": [
+    {
+      "standard_id": "opc-ua",
+      "standard_label": "OPC UA (IEC 62541): data access, alarms and conditions, historical access, aggregates, and companion specifications for devices, process devices, machinery and packaging",
+      "scope_summary": "An information model and protocol for industrial data. The parts read define analogue and discrete items with ranges and units, limit alarms with shelving and suppression, history settings, and aggregates. Companion specifications define device nameplates, device health, process-device signals and machine states.",
+      "primary_source_refs": [
+        {
+          "source_id": "opcua-nodeset",
+          "organization": "OPC Foundation",
+          "title": "Opc.Ua.NodeSet2.xml (core)",
+          "url": "https://github.com/OPCFoundation/UA-Nodeset",
+          "note": "landing page"
+        },
+        {
+          "source_id": "opcua-part8",
+          "organization": "OPC Foundation",
+          "title": "OPC UA Part 8: Data Access, online reference v1.05",
+          "url": "https://reference.opcfoundation.org/Core/Part8/v105/docs/",
+          "note": "public_page_read; retrieved: 2026-12-03"
+        },
+        {
+          "source_id": "opcua-part9",
+          "organization": "OPC Foundation",
+          "title": "OPC UA Part 9: Alarms and Conditions, online reference v1.05 (sections 4.8 to 4.11, 5.8.2, 5.8.3)",
+          "url": "https://reference.opcfoundation.org/Core/Part9/v105/docs/",
+          "note": "public_page_read; retrieved: 2026-12-03"
+        },
+        {
+          "source_id": "opcua-companions",
+          "organization": "OPC Foundation",
+          "title": "Node sets DI, PADIM, Machinery, PackML, Robotics, IA",
+          "url": "https://github.com/OPCFoundation/UA-Nodeset",
+          "note": "public_file_read; commit: ed0b821; retrieved: 2026-12-03"
+        }
+      ],
+      "mappings": [
+        {
+          "mapping_id": "opcua-analog-ranges",
+          "ssom_object_or_field": "signal_context.engineering_range, signal_context.instrument_range, engineering_unit",
+          "external_standard_concept": "AnalogItemType: EURange, InstrumentRange, EngineeringUnits",
+          "mapping_relationship": "maps_to",
+          "mapping_direction": "bidirectional_semantic",
+          "transformation_requirement": "none",
+          "information_loss_risk": "low",
+          "required_profile": null,
+          "maturity": "fixture_backed",
+          "repo_evidence": [
+            {
+              "artifact_ref": "conformance/draft/rfc-0003/fixtures/valid/signal-limits-with-hysteresis-and-clear-delay.json",
+              "evidence_type": "fixture"
+            },
+            {
+              "artifact_ref": "conformance/draft/rfc-0003/fixtures/valid/observation-recloser-current-deadband-percent-of-range.json",
+              "evidence_type": "fixture"
+            },
+            {
+              "artifact_ref": "conformance/validate-schemas.mjs",
+              "evidence_type": "validator"
+            }
+          ],
+          "known_limitation": "Basis: public file read. The OPC UA unit identifier scheme was not read in the pages saved; its link to UNECE codes is recalled and to be verified.",
+          "test_fixture_refs": [
+            "conformance/draft/rfc-0003/fixtures/valid/signal-limits-with-hysteresis-and-clear-delay.json",
+            "conformance/draft/rfc-0003/fixtures/valid/observation-recloser-current-deadband-percent-of-range.json"
+          ]
+        },
+        {
+          "mapping_id": "opcua-discrete-state-sets",
+          "ssom_object_or_field": "signal value_kind and state_set (C2)",
+          "external_standard_concept": "TwoStateDiscreteType, MultiStateDiscreteType, MultiStateValueDiscreteType",
+          "mapping_relationship": "maps_to",
+          "mapping_direction": "bidirectional_semantic",
+          "transformation_requirement": "normalization",
+          "information_loss_risk": "low",
+          "required_profile": null,
+          "maturity": "fixture_backed",
+          "repo_evidence": [
+            {
+              "artifact_ref": "conformance/draft/rfc-0003/fixtures/valid/observation-breaker-position-enumerated-state.json",
+              "evidence_type": "fixture"
+            },
+            {
+              "artifact_ref": "conformance/validate-schemas.mjs",
+              "evidence_type": "validator"
+            }
+          ],
+          "known_limitation": "Basis: public file read. OPC UA carries display strings for states. SSOM requires a governed code and keeps the string in the source binding.",
+          "test_fixture_refs": [
+            "conformance/draft/rfc-0003/fixtures/valid/observation-breaker-position-enumerated-state.json"
+          ]
+        },
+        {
+          "mapping_id": "opcua-exception-reporting",
+          "ssom_object_or_field": "signal reporting and deadband with basis absolute, percent_of_range, percent_of_value (C2)",
+          "external_standard_concept": "HistoricalDataConfigurationType: Stepped, ExceptionDeviation, ExceptionDeviationFormat, MinTimeInterval, MaxTimeInterval",
+          "mapping_relationship": "maps_to",
+          "mapping_direction": "external_to_ssom",
+          "transformation_requirement": "normalization",
+          "information_loss_risk": "low",
+          "required_profile": null,
+          "maturity": "fixture_backed",
+          "repo_evidence": [
+            {
+              "artifact_ref": "conformance/draft/rfc-0003/fixtures/valid/observation-recloser-current-report-by-exception-deadband.json",
+              "evidence_type": "fixture"
+            },
+            {
+              "artifact_ref": "conformance/draft/rfc-0003/fixtures/valid/observation-recloser-current-deadband-percent-of-range.json",
+              "evidence_type": "fixture"
+            },
+            {
+              "artifact_ref": "conformance/validate-schemas.mjs",
+              "evidence_type": "validator"
+            }
+          ],
+          "known_limitation": "Basis: public file read. The deadband of a live subscription is defined in another part that was not read.",
+          "test_fixture_refs": [
+            "conformance/draft/rfc-0003/fixtures/valid/observation-recloser-current-report-by-exception-deadband.json",
+            "conformance/draft/rfc-0003/fixtures/valid/observation-recloser-current-deadband-percent-of-range.json"
+          ]
+        },
+        {
+          "mapping_id": "opcua-limit-alarm",
+          "ssom_object_or_field": "signal limits, threshold_reference, clear_delay_duration (C5)",
+          "external_standard_concept": "LimitAlarmType: HighHighLimit, HighLimit, LowLimit, LowLowLimit; AlarmConditionType: OnDelay, OffDelay",
+          "mapping_relationship": "maps_to",
+          "mapping_direction": "bidirectional_semantic",
+          "transformation_requirement": "normalization",
+          "information_loss_risk": "low",
+          "required_profile": null,
+          "maturity": "fixture_backed",
+          "repo_evidence": [
+            {
+              "artifact_ref": "conformance/draft/rfc-0003/fixtures/valid/signal-limits-warning-and-breach-with-succession.json",
+              "evidence_type": "fixture"
+            },
+            {
+              "artifact_ref": "conformance/draft/rfc-0003/fixtures/valid/signal-limits-with-hysteresis-and-clear-delay.json",
+              "evidence_type": "fixture"
+            },
+            {
+              "artifact_ref": "conformance/validate-schemas.mjs",
+              "evidence_type": "validator"
+            }
+          ],
+          "known_limitation": "Basis: public file read. SSOM names a limit by role and severity, not by four fixed slots. Latched state, re-alarm time and silence state have no SSOM field.",
+          "test_fixture_refs": [
+            "conformance/draft/rfc-0003/fixtures/valid/signal-limits-warning-and-breach-with-succession.json",
+            "conformance/draft/rfc-0003/fixtures/valid/signal-limits-with-hysteresis-and-clear-delay.json"
+          ]
+        },
+        {
+          "mapping_id": "opcua-shelving-suppression",
+          "ssom_object_or_field": "alarm suppression_context.suppression_kind: shelved_timed, shelved_one_shot, suppressed_by_design, out_of_service; max_time_shelved (C5)",
+          "external_standard_concept": "AlarmConditionType: ShelvingState (TimedShelved, OneShotShelved), SuppressedState, OutOfServiceState, MaxTimeShelved",
+          "mapping_relationship": "maps_to",
+          "mapping_direction": "bidirectional_semantic",
+          "transformation_requirement": "none",
+          "information_loss_risk": "low",
+          "required_profile": null,
+          "maturity": "fixture_backed",
+          "repo_evidence": [
+            {
+              "artifact_ref": "conformance/draft/rfc-0003/fixtures/valid/alarm-shelved-timed-within-longest-time.json",
+              "evidence_type": "fixture"
+            },
+            {
+              "artifact_ref": "conformance/draft/rfc-0003/fixtures/valid/alarm-suppressed-by-design-while-pump-stopped.json",
+              "evidence_type": "fixture"
+            },
+            {
+              "artifact_ref": "conformance/validate-schemas.mjs",
+              "evidence_type": "validator"
+            }
+          ],
+          "known_limitation": "Basis: public page read. SSOM v1.0 requires an end time on a shelved alarm. A one-shot shelving that is still open cannot be stored faithfully. Recorded as a known gap.",
+          "test_fixture_refs": [
+            "conformance/draft/rfc-0003/fixtures/valid/alarm-shelved-timed-within-longest-time.json",
+            "conformance/draft/rfc-0003/fixtures/valid/alarm-suppressed-by-design-while-pump-stopped.json"
+          ]
+        },
+        {
+          "mapping_id": "opcua-aggregates",
+          "ssom_object_or_field": "derived measurement method and window (C9); observation_interval (C4)",
+          "external_standard_concept": "Aggregate functions: Average, TimeAverage, Minimum, Maximum, Range, Total, Count, Delta, Start, End, Interpolative, StandardDeviationSample, DurationGood, PercentGood, WorstQuality",
+          "mapping_relationship": "preserves_semantics_from",
+          "mapping_direction": "external_to_ssom",
+          "transformation_requirement": "normalization",
+          "information_loss_risk": "medium",
+          "required_profile": null,
+          "maturity": "partial",
+          "repo_evidence": [
+            {
+              "artifact_ref": "conformance/draft/rfc-0003/fixtures/valid/derived-assertion-peak-temperature-over-window.json",
+              "evidence_type": "fixture"
+            },
+            {
+              "artifact_ref": "conformance/draft/rfc-0003/fixtures/valid/observation-energy-interval-15-minutes.json",
+              "evidence_type": "fixture"
+            },
+            {
+              "artifact_ref": "conformance/validate-schemas.mjs",
+              "evidence_type": "validator"
+            }
+          ],
+          "known_limitation": "Basis: public file read. The names are present in the node set. Their exact definitions are in a part that was not read, so SSOM method codes are not claimed to be equal to them.",
+          "test_fixture_refs": [
+            "conformance/draft/rfc-0003/fixtures/valid/derived-assertion-peak-temperature-over-window.json",
+            "conformance/draft/rfc-0003/fixtures/valid/observation-energy-interval-15-minutes.json"
+          ]
+        },
+        {
+          "mapping_id": "opcua-device-nameplate",
+          "ssom_object_or_field": "attribute_assertions on Asset and Equipment Model (C6); identifier_assignments",
+          "external_standard_concept": "DI: Manufacturer, Model, SerialNumber, HardwareRevision, SoftwareRevision, DeviceRevision, ProductCode, ProductInstanceUri, AssetId, DeviceClass",
+          "mapping_relationship": "maps_to",
+          "mapping_direction": "external_to_ssom",
+          "transformation_requirement": "structural_transform",
+          "information_loss_risk": "low",
+          "required_profile": null,
+          "maturity": "fixture_backed",
+          "repo_evidence": [
+            {
+              "artifact_ref": "conformance/draft/rfc-0003/fixtures/valid/equipment-model-nameplate-attributes-with-dictionary-references.json",
+              "evidence_type": "fixture"
+            },
+            {
+              "artifact_ref": "conformance/validate-schemas.mjs",
+              "evidence_type": "validator"
+            }
+          ],
+          "known_limitation": "Basis: public file read. SSOM attribute codes are its own; the DI name is carried as a dictionary reference with scheme opc_ua_companion.",
+          "test_fixture_refs": [
+            "conformance/draft/rfc-0003/fixtures/valid/equipment-model-nameplate-attributes-with-dictionary-references.json"
+          ]
+        },
+        {
+          "mapping_id": "opcua-device-health",
+          "ssom_object_or_field": "Condition or state Observation with a governed state set",
+          "external_standard_concept": "DI DeviceHealthEnumeration: NORMAL, FAILURE, CHECK_FUNCTION, OFF_SPEC, MAINTENANCE_REQUIRED",
+          "mapping_relationship": "maps_to",
+          "mapping_direction": "external_to_ssom",
+          "transformation_requirement": "normalization",
+          "information_loss_risk": "low",
+          "required_profile": null,
+          "maturity": "documented_mapping",
+          "repo_evidence": [
+            {
+              "artifact_ref": "conformance/draft/rfc-0003/fixtures/valid/observation-breaker-position-enumerated-state.json",
+              "evidence_type": "fixture"
+            },
+            {
+              "artifact_ref": "conformance/validate-schemas.mjs",
+              "evidence_type": "validator"
+            }
+          ],
+          "known_limitation": "Basis: public file read. No SSOM fixture uses this state set yet. That the five values come from NAMUR NE 107 is recalled and to be verified.",
+          "test_fixture_refs": [
+            "conformance/draft/rfc-0003/fixtures/valid/observation-breaker-position-enumerated-state.json"
+          ]
+        },
+        {
+          "mapping_id": "opcua-machine-states",
+          "ssom_object_or_field": "Operational Context (C7) and batch profile (P1)",
+          "external_standard_concept": "PackML node set states: Idle, Starting, Execute, Completing, Complete, Holding, Held, Unholding, Suspending, Suspended, Unsuspending, Stopping, Stopped, Aborting, Aborted, Clearing, Resetting",
+          "mapping_relationship": "requires_profile",
+          "mapping_direction": "external_to_ssom",
+          "transformation_requirement": "profile_constraint",
+          "information_loss_risk": "medium",
+          "required_profile": "batch-production-context-profile",
+          "maturity": "profile_required",
+          "repo_evidence": [
+            {
+              "artifact_ref": "conformance/draft/rfc-0003/fixtures/valid/operational-context-bundle-bioreactor-batch-and-phase.json",
+              "evidence_type": "fixture"
+            },
+            {
+              "artifact_ref": "conformance/validate-schemas.mjs",
+              "evidence_type": "validator"
+            }
+          ],
+          "known_limitation": "Basis: public file read. No SSOM state set for machine states is registered. A packaging-machine profile would add it.",
+          "test_fixture_refs": [
+            "conformance/draft/rfc-0003/fixtures/valid/operational-context-bundle-bioreactor-batch-and-phase.json"
+          ]
+        }
+      ]
+    }
+  ]
+}

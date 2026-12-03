@@ -1,0 +1,473 @@
+{
+  "equipment_models": [
+    {
+      "model_id": "urn:ssom:equipment-model:orga-example-make-cp-200",
+      "display_name": "Example Make CP-200",
+      "manufacturer_name": "Example Make",
+      "model_code": "CP-200",
+      "ssom_version": "1.1.0-draft",
+      "provenance": {
+        "source_platform": "orga-asset-register",
+        "source_authority_id": "orga-asset-register",
+        "source_reference": "model:orga-example-make-cp-200",
+        "lineage_id": "lin-model-orga-example-make-cp-200",
+        "ingest_time": "2028-12-01T00:00:00Z",
+        "processing_time": "2028-12-01T00:00:00Z"
+      }
+    },
+    {
+      "model_id": "urn:ssom:equipment-model:orgb-exm-cp200-a-rev2",
+      "display_name": "EXM CP200-A rev 2",
+      "manufacturer_name": "EXM",
+      "model_code": "CP200-A rev 2",
+      "ssom_version": "1.1.0-draft",
+      "provenance": {
+        "source_platform": "orgb-maintenance-system",
+        "source_authority_id": "orgb-maintenance-system",
+        "source_reference": "model:orgb-exm-cp200-a-rev2",
+        "lineage_id": "lin-model-orgb-exm-cp200-a-rev2",
+        "ingest_time": "2028-12-01T00:00:00Z",
+        "processing_time": "2028-12-01T00:00:00Z"
+      }
+    }
+  ],
+  "source_assertions": [
+    {
+      "assertion_id": "urn:ssom:assertion:orga-cp200-nameplate",
+      "semantic_truth_state": "source_assertion",
+      "ssom_version": "1.1.0-draft",
+      "assertion_type": "vocabulary_statement",
+      "subject_ref": "urn:ssom:equipment-model:orga-example-make-cp-200",
+      "asserted_property": "nameplate",
+      "asserted_value": {
+        "manufacturer": "Example Make",
+        "type": "CP-200"
+      },
+      "asserted_by": "urn:orga:user:reliability-engineer-1",
+      "asserted_at": "2028-12-02T09:00:00Z",
+      "assertion_state": "reported",
+      "confidence": 0.9,
+      "evidence_refs": [
+        "urn:ssom:equipment-model:orga-example-make-cp-200"
+      ],
+      "provenance": {
+        "source_platform": "vocabulary_review",
+        "source_authority_id": "vocabulary-review",
+        "source_reference": "assert:orga-cp200-nameplate",
+        "lineage_id": "lin-assert-orga-cp200-nameplate",
+        "ingest_time": "2028-12-02T09:00:00Z",
+        "processing_time": "2028-12-02T09:00:00Z"
+      },
+      "temporal_integrity": {
+        "event_time": "2028-12-02T09:00:00Z",
+        "source_time": "2028-12-02T09:00:00Z",
+        "receive_time": "2028-12-02T09:00:00Z",
+        "processing_time": "2028-12-02T09:00:00Z",
+        "delivery_classification": "manual_entry"
+      },
+      "state_lineage": {
+        "valid_from": "2028-12-02T09:00:00Z"
+      }
+    },
+    {
+      "assertion_id": "urn:ssom:assertion:orgb-cp200a-nameplate",
+      "semantic_truth_state": "source_assertion",
+      "ssom_version": "1.1.0-draft",
+      "assertion_type": "vocabulary_statement",
+      "subject_ref": "urn:ssom:equipment-model:orgb-exm-cp200-a-rev2",
+      "asserted_property": "nameplate",
+      "asserted_value": {
+        "manufacturer": "Example Make",
+        "type": "CP-200",
+        "revision": "2",
+        "local_label": "CP200-A"
+      },
+      "asserted_by": "urn:orgb:user:maintenance-planner-3",
+      "asserted_at": "2028-12-20T09:00:00Z",
+      "assertion_state": "reported",
+      "confidence": 0.9,
+      "evidence_refs": [
+        "urn:ssom:equipment-model:orgb-exm-cp200-a-rev2"
+      ],
+      "provenance": {
+        "source_platform": "vocabulary_review",
+        "source_authority_id": "vocabulary-review",
+        "source_reference": "assert:orgb-cp200a-nameplate",
+        "lineage_id": "lin-assert-orgb-cp200a-nameplate",
+        "ingest_time": "2028-12-20T09:00:00Z",
+        "processing_time": "2028-12-20T09:00:00Z"
+      },
+      "temporal_integrity": {
+        "event_time": "2028-12-20T09:00:00Z",
+        "source_time": "2028-12-20T09:00:00Z",
+        "receive_time": "2028-12-20T09:00:00Z",
+        "processing_time": "2028-12-20T09:00:00Z",
+        "delivery_classification": "manual_entry"
+      },
+      "state_lineage": {
+        "valid_from": "2028-12-20T09:00:00Z"
+      }
+    }
+  ],
+  "inferences": [
+    {
+      "inference_id": "urn:ssom:inference:orgb-cp200a-suggestion",
+      "semantic_truth_state": "inference",
+      "ssom_version": "1.1.0-draft",
+      "inference_type": "vocabulary_mapping_suggestion",
+      "subject_ref": "urn:ssom:equipment-model:orgb-exm-cp200-a-rev2",
+      "conclusion": {
+        "suggested_code": "example-make/cp-220",
+        "reason": "name_similarity"
+      },
+      "evidence_refs": [
+        "urn:ssom:equipment-model:orgb-exm-cp200-a-rev2"
+      ],
+      "derivation_method": "name_and_unit_similarity_against_shared_vocabulary",
+      "confidence": 0.55,
+      "responsible_party": {
+        "model_id": "vocabulary-suggester",
+        "model_version": "0.1.0"
+      },
+      "inferred_at": "2028-12-02T10:00:00Z",
+      "provenance": {
+        "source_platform": "vocabulary_suggester",
+        "source_authority_id": "vocabulary-suggester",
+        "source_reference": "inf:orgb-cp200a-suggestion",
+        "lineage_id": "lin-inf-orgb-cp200a-suggestion",
+        "ingest_time": "2028-12-02T10:00:00Z",
+        "processing_time": "2028-12-02T10:00:00Z"
+      },
+      "temporal_integrity": {
+        "event_time": "2028-12-02T10:00:00Z",
+        "source_time": "2028-12-02T10:00:00Z",
+        "receive_time": "2028-12-02T10:00:00Z",
+        "processing_time": "2028-12-02T10:00:00Z",
+        "delivery_classification": "reconstructed"
+      },
+      "state_lineage": {
+        "valid_from": "2028-12-02T10:00:00Z"
+      }
+    }
+  ],
+  "decisions": [
+    {
+      "decision_id": "urn:ssom:decision:shared-accept-orga-cp-200",
+      "semantic_truth_state": "decision",
+      "ssom_version": "1.1.0-draft",
+      "decision_type": "vocabulary_mapping_decision",
+      "decision_status": "approved",
+      "subject_ref": "urn:ssom:equipment-model:orga-example-make-cp-200",
+      "context_refs": [
+        "urn:ssom:vocabulary-mapping:orga-cp-200"
+      ],
+      "evidence_refs": [
+        "urn:ssom:vocabulary-mapping:orga-cp-200",
+        "urn:ssom:assertion:orga-cp200-nameplate"
+      ],
+      "decision_actor": "urn:ssom-shared-vocabulary:steward:model-register-1",
+      "decision_authority": {
+        "authority_id": "urn:ssom-shared-vocabulary:steward:model-register-1",
+        "authority_type": "human",
+        "authority_scope": "shared_vocabulary"
+      },
+      "rationale": "nameplate_matches_register_entry",
+      "decision_time": "2028-12-03T12:00:00Z",
+      "provenance": {
+        "source_platform": "vocabulary_review",
+        "source_authority_id": "vocabulary-review",
+        "source_reference": "dec:shared-accept-orga-cp-200",
+        "lineage_id": "lin-decision-shared-accept-orga-cp-200",
+        "ingest_time": "2028-12-03T12:00:00Z",
+        "processing_time": "2028-12-03T12:00:00Z"
+      },
+      "temporal_integrity": {
+        "event_time": "2028-12-03T12:00:00Z",
+        "source_time": "2028-12-03T12:00:00Z",
+        "receive_time": "2028-12-03T12:00:00Z",
+        "processing_time": "2028-12-03T12:00:00Z",
+        "delivery_classification": "manual_entry"
+      },
+      "state_lineage": {
+        "valid_from": "2028-12-03T12:00:00Z"
+      }
+    },
+    {
+      "decision_id": "urn:ssom:decision:shared-accept-orgb-cp200-a-v1",
+      "semantic_truth_state": "decision",
+      "ssom_version": "1.1.0-draft",
+      "decision_type": "vocabulary_mapping_decision",
+      "decision_status": "approved",
+      "subject_ref": "urn:ssom:equipment-model:orgb-exm-cp200-a-rev2",
+      "context_refs": [
+        "urn:ssom:vocabulary-mapping:orgb-cp200-a-v1"
+      ],
+      "evidence_refs": [
+        "urn:ssom:vocabulary-mapping:orgb-cp200-a-v1",
+        "urn:ssom:inference:orgb-cp200a-suggestion"
+      ],
+      "decision_actor": "urn:ssom-shared-vocabulary:steward:model-register-1",
+      "decision_authority": {
+        "authority_id": "urn:ssom-shared-vocabulary:steward:model-register-1",
+        "authority_type": "human",
+        "authority_scope": "shared_vocabulary"
+      },
+      "rationale": "accepted_on_name_similarity",
+      "decision_time": "2028-12-03T12:30:00Z",
+      "provenance": {
+        "source_platform": "vocabulary_review",
+        "source_authority_id": "vocabulary-review",
+        "source_reference": "dec:shared-accept-orgb-cp200-a-v1",
+        "lineage_id": "lin-decision-shared-accept-orgb-cp200-a-v1",
+        "ingest_time": "2028-12-03T12:30:00Z",
+        "processing_time": "2028-12-03T12:30:00Z"
+      },
+      "temporal_integrity": {
+        "event_time": "2028-12-03T12:30:00Z",
+        "source_time": "2028-12-03T12:30:00Z",
+        "receive_time": "2028-12-03T12:30:00Z",
+        "processing_time": "2028-12-03T12:30:00Z",
+        "delivery_classification": "manual_entry"
+      },
+      "state_lineage": {
+        "valid_from": "2028-12-03T12:30:00Z"
+      }
+    },
+    {
+      "decision_id": "urn:ssom:decision:shared-accept-orgb-cp200-a-v2",
+      "semantic_truth_state": "decision",
+      "ssom_version": "1.1.0-draft",
+      "decision_type": "vocabulary_mapping_decision",
+      "decision_status": "approved",
+      "subject_ref": "urn:ssom:equipment-model:orgb-exm-cp200-a-rev2",
+      "context_refs": [
+        "urn:ssom:vocabulary-mapping:orgb-cp200-a-v2"
+      ],
+      "evidence_refs": [
+        "urn:ssom:vocabulary-mapping:orgb-cp200-a-v2",
+        "urn:ssom:assertion:orgb-cp200a-nameplate"
+      ],
+      "decision_actor": "urn:ssom-shared-vocabulary:steward:model-register-1",
+      "decision_authority": {
+        "authority_id": "urn:ssom-shared-vocabulary:steward:model-register-1",
+        "authority_type": "human",
+        "authority_scope": "shared_vocabulary"
+      },
+      "rationale": "nameplate_shows_cp_200_revision_2_earlier_mapping_was_wrong",
+      "decision_time": "2028-12-21T12:00:00Z",
+      "provenance": {
+        "source_platform": "vocabulary_review",
+        "source_authority_id": "vocabulary-review",
+        "source_reference": "dec:shared-accept-orgb-cp200-a-v2",
+        "lineage_id": "lin-decision-shared-accept-orgb-cp200-a-v2",
+        "ingest_time": "2028-12-21T12:00:00Z",
+        "processing_time": "2028-12-21T12:00:00Z"
+      },
+      "temporal_integrity": {
+        "event_time": "2028-12-21T12:00:00Z",
+        "source_time": "2028-12-21T12:00:00Z",
+        "receive_time": "2028-12-21T12:00:00Z",
+        "processing_time": "2028-12-21T12:00:00Z",
+        "delivery_classification": "manual_entry"
+      },
+      "state_lineage": {
+        "valid_from": "2028-12-21T12:00:00Z"
+      }
+    }
+  ],
+  "observations": [
+    {
+      "record_id": "urn:ssom:record:orgb-pump17-discharge-pressure-20281215t120000z",
+      "semantic_truth_state": "observation",
+      "ssom_version": "1.1.0-draft",
+      "subject_ref": "urn:ssom:asset:orgb-pump-17",
+      "metric": "discharge_pressure_raw",
+      "value": 6.2,
+      "event_time": "2028-12-15T12:00:00Z",
+      "quality": {
+        "status": "uncertain",
+        "validation_status": "partial",
+        "reasons": [
+          "unit_not_stated_by_source",
+          "quality_not_reported_by_protocol"
+        ]
+      },
+      "original_measurement": {
+        "source_value": 6.2,
+        "source_unit_state": "not_stated",
+        "source_timestamp": "2028-12-15T12:00:00Z",
+        "source_representation": "numeric_scalar"
+      },
+      "measurement_quality": {
+        "quality_code": "degraded",
+        "communication_quality": "good",
+        "validity_status": "suspect",
+        "missing_data_state": "present",
+        "stale_data_state": "fresh"
+      },
+      "comparability": {
+        "comparable": false,
+        "comparable_view_eligible": false,
+        "reason": "unit_not_stated_by_source"
+      },
+      "signal_context": {
+        "measurement_target_ref": "urn:ssom:asset:orgb-pump-17",
+        "source_device_ref": "urn:ssom:asset:orgb-pump-17",
+        "source_signal_ref": "src:orgb-pump17-discharge-pressure-20281215t120000z",
+        "sampling_interval": "PT1S",
+        "aggregation_method": "raw_sample"
+      },
+      "time_synchronization_context": {
+        "source_timestamp": "2028-12-15T12:00:00Z",
+        "ingestion_timestamp": "2028-12-15T12:00:00Z",
+        "clock_source_context": "connector_host_clock_at_poll",
+        "ordering_state": "in_order"
+      },
+      "provenance": {
+        "source_platform": "edge_connector",
+        "source_authority_id": "connector-line-a",
+        "source_reference": "src:orgb-pump17-discharge-pressure-20281215t120000z",
+        "lineage_id": "lin-orgb-pump17-discharge-pressure-20281215t120000z",
+        "ingest_time": "2028-12-15T12:00:00Z",
+        "processing_time": "2028-12-15T12:00:00Z",
+        "mapping_package_id": "orgb-equipment-models",
+        "mapping_version": "1"
+      },
+      "temporal_integrity": {
+        "event_time": "2028-12-15T12:00:00Z",
+        "receive_time": "2028-12-15T12:00:00Z",
+        "processing_time": "2028-12-15T12:00:00Z",
+        "delivery_classification": "live",
+        "time_confidence": 0.6
+      }
+    }
+  ],
+  "vocabulary_mappings": [
+    {
+      "mapping_id": "urn:ssom:vocabulary-mapping:orga-cp-200",
+      "ssom_version": "1.1.0-draft",
+      "term_kind": "equipment_model",
+      "local_term": {
+        "scope": {
+          "scope_type": "company",
+          "scope_value": "orga"
+        },
+        "value": "Example Make / CP-200",
+        "record_refs": [
+          "urn:ssom:equipment-model:orga-example-make-cp-200"
+        ]
+      },
+      "target": {
+        "target_state": "registered_term",
+        "registry_id": "ssom-shared-equipment-model-register",
+        "registry_version": "2026.12",
+        "code": "example-make/cp-200"
+      },
+      "method": "person",
+      "evidence_refs": [
+        "urn:ssom:assertion:orga-cp200-nameplate"
+      ],
+      "confidence": 0.97,
+      "mapping_status": "accepted",
+      "comparability_scope": "across_companies",
+      "mapping_package_id": "orga-equipment-models",
+      "mapping_version": "1",
+      "valid_from": "2026-01-01T00:00:00Z",
+      "provenance": {
+        "source_platform": "vocabulary_review",
+        "source_authority_id": "vocabulary-review",
+        "source_reference": "map:orga-cp-200",
+        "lineage_id": "lin-map-orga-cp-200",
+        "ingest_time": "2028-12-03T12:00:00Z",
+        "processing_time": "2028-12-03T12:00:00Z"
+      },
+      "mapping_relation": "exact",
+      "decision_ref": "urn:ssom:decision:shared-accept-orga-cp-200"
+    },
+    {
+      "mapping_id": "urn:ssom:vocabulary-mapping:orgb-cp200-a-v1",
+      "ssom_version": "1.1.0-draft",
+      "term_kind": "equipment_model",
+      "local_term": {
+        "scope": {
+          "scope_type": "company",
+          "scope_value": "orgb"
+        },
+        "value": "EXM / CP200-A rev 2",
+        "record_refs": [
+          "urn:ssom:equipment-model:orgb-exm-cp200-a-rev2"
+        ]
+      },
+      "target": {
+        "target_state": "registered_term",
+        "registry_id": "ssom-shared-equipment-model-register",
+        "registry_version": "2026.12",
+        "code": "example-make/cp-220"
+      },
+      "method": "machine_suggestion",
+      "evidence_refs": [
+        "urn:ssom:inference:orgb-cp200a-suggestion"
+      ],
+      "confidence": 0.55,
+      "mapping_status": "superseded",
+      "comparability_scope": "across_companies",
+      "mapping_package_id": "orgb-equipment-models",
+      "mapping_version": "1",
+      "valid_from": "2026-01-01T00:00:00Z",
+      "provenance": {
+        "source_platform": "vocabulary_review",
+        "source_authority_id": "vocabulary-review",
+        "source_reference": "map:orgb-cp200-a-v1",
+        "lineage_id": "lin-map-orgb-cp200-a-v1",
+        "ingest_time": "2028-12-03T12:30:00Z",
+        "processing_time": "2028-12-03T12:30:00Z"
+      },
+      "mapping_relation": "exact",
+      "decision_ref": "urn:ssom:decision:shared-accept-orgb-cp200-a-v1",
+      "valid_to": "2026-01-01T00:00:00Z",
+      "superseded_by_ref": "urn:ssom:vocabulary-mapping:orgb-cp200-a-v2"
+    },
+    {
+      "mapping_id": "urn:ssom:vocabulary-mapping:orgb-cp200-a-v2",
+      "ssom_version": "1.1.0-draft",
+      "term_kind": "equipment_model",
+      "local_term": {
+        "scope": {
+          "scope_type": "company",
+          "scope_value": "orgb"
+        },
+        "value": "EXM / CP200-A rev 2",
+        "record_refs": [
+          "urn:ssom:equipment-model:orgb-exm-cp200-a-rev2"
+        ]
+      },
+      "target": {
+        "target_state": "registered_term",
+        "registry_id": "ssom-shared-equipment-model-register",
+        "registry_version": "2026.12",
+        "code": "example-make/cp-200"
+      },
+      "method": "person",
+      "evidence_refs": [
+        "urn:ssom:assertion:orgb-cp200a-nameplate"
+      ],
+      "confidence": 0.97,
+      "mapping_status": "accepted",
+      "comparability_scope": "across_companies",
+      "mapping_package_id": "orgb-equipment-models",
+      "mapping_version": "2",
+      "valid_from": "2026-01-01T00:00:00Z",
+      "provenance": {
+        "source_platform": "vocabulary_review",
+        "source_authority_id": "vocabulary-review",
+        "source_reference": "map:orgb-cp200-a-v2",
+        "lineage_id": "lin-map-orgb-cp200-a-v2",
+        "ingest_time": "2028-12-21T12:00:00Z",
+        "processing_time": "2028-12-21T12:00:00Z"
+      },
+      "mapping_relation": "narrower",
+      "decision_ref": "urn:ssom:decision:shared-accept-orgb-cp200-a-v2",
+      "supersedes_ref": "urn:ssom:vocabulary-mapping:orgb-cp200-a-v1"
+    }
+  ]
+}

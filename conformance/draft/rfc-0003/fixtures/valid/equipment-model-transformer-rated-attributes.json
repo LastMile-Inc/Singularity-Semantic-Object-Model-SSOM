@@ -1,0 +1,63 @@
+{
+  "model_id": "urn:ssom:equipment-model:example-make-tx-50000-132-onaf",
+  "display_name": "Example Make TX 50000/132 ONAF",
+  "manufacturer_name": "Example Make",
+  "model_code": "TX 50000/132 ONAF",
+  "ssom_version": "1.1.0-draft",
+  "provenance": {
+    "source_platform": "eam",
+    "source_authority_id": "substation-engineering",
+    "source_reference": "eam:model:TX-50000-132",
+    "lineage_id": "lin-model-tx-50000-132",
+    "ingest_time": "2028-11-16T05:00:00Z",
+    "processing_time": "2028-11-16T05:00:01Z"
+  },
+  "attribute_assertions": [
+    {
+      "attribute_code": "rated_apparent_power",
+      "value": 50,
+      "unit": {
+        "unit_code": "MVA",
+        "vocabulary_id": "ssom-core-quantity-kind-unit-vocabulary",
+        "symbol": "MVA"
+      },
+      "quantity_kind": "apparent_power",
+      "asserted_by": "manufacturer_nameplate",
+      "valid_from": "2020-01-01T00:00:00Z",
+      "confidence": 0.99
+    },
+    {
+      "attribute_code": "rated_primary_voltage",
+      "value": 132,
+      "unit": {
+        "unit_code": "KV",
+        "vocabulary_id": "ssom-core-quantity-kind-unit-vocabulary",
+        "symbol": "kV"
+      },
+      "quantity_kind": "voltage",
+      "asserted_by": "manufacturer_nameplate",
+      "valid_from": "2020-01-01T00:00:00Z",
+      "confidence": 0.99
+    },
+    {
+      "attribute_code": "rated_secondary_voltage",
+      "value": 33,
+      "unit": {
+        "unit_code": "KV",
+        "vocabulary_id": "ssom-core-quantity-kind-unit-vocabulary",
+        "symbol": "kV"
+      },
+      "quantity_kind": "voltage",
+      "asserted_by": "manufacturer_nameplate",
+      "valid_from": "2020-01-01T00:00:00Z",
+      "confidence": 0.99
+    },
+    {
+      "attribute_code": "connection_symbol",
+      "value": "YNd1",
+      "asserted_by": "manufacturer_nameplate",
+      "valid_from": "2020-01-01T00:00:00Z",
+      "confidence": 0.99
+    }
+  ]
+}

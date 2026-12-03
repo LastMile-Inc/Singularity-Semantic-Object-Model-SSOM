@@ -1,0 +1,45 @@
+{
+  "alarm_id": "urn:ssom:alarm:p201-seal-leak-shelved-timed",
+  "semantic_truth_state": "alarm",
+  "ssom_version": "1.1.0-draft",
+  "subject_ref": "urn:ssom:asset:pump-p201",
+  "alarm_type": "seal_leak_alarm",
+  "alarm_state": "shelved",
+  "raised_at": "2026-06-30T11:58:00Z",
+  "severity": "medium",
+  "priority": "medium",
+  "derivation_type": "source_alarm_projection",
+  "event_ref": "urn:ssom:event:p201-maintenance-window-opened",
+  "suppression_context": {
+    "suppression_reason": "nuisance_during_seal_flush",
+    "policy_reference": "alarm-rationalization:P201-SEAL",
+    "valid_from": "2026-06-30T12:35:00Z",
+    "valid_to": "2026-06-30T14:00:00Z",
+    "work_context_ref": "urn:ssom:action:p201-seal-replacement-execution",
+    "provenance": {
+      "source_platform": "alarm-management",
+      "source_authority_id": "maintenance-supervisor",
+      "source_reference": "supp-p201-001",
+      "lineage_id": "lin-supp-p201-001",
+      "ingest_time": "2026-06-30T12:35:01Z",
+      "processing_time": "2026-06-30T12:35:02Z"
+    },
+    "suppression_kind": "shelved_timed",
+    "max_time_shelved": "PT8H",
+    "shelving_reason": "operator_shelved_during_seal_flush"
+  },
+  "provenance": {
+    "source_platform": "alarm-management",
+    "source_authority_id": "maintenance-supervisor",
+    "source_reference": "alm-p201-leak-001",
+    "lineage_id": "lin-alm-p201-leak-001",
+    "ingest_time": "2026-06-30T12:35:01Z",
+    "processing_time": "2026-06-30T12:35:02Z"
+  },
+  "temporal_integrity": {
+    "event_time": "2026-06-30T12:35:00Z",
+    "receive_time": "2026-06-30T12:35:01Z",
+    "processing_time": "2026-06-30T12:35:02Z",
+    "delivery_classification": "manual_entry"
+  }
+}

@@ -1,0 +1,197 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://ssom.dev/schema/columnar-observation-row.json",
+  "title": "SSOM Columnar Binding: Observation Row",
+  "description": "One stored row of the columnar binding. It holds only what varies from reading to reading. Everything else is read from the referenced Signal and processing context. Unknown columns are rejected.",
+  "type": "object",
+  "required": [
+    "signal_ref",
+    "processing_context_ref",
+    "event_time",
+    "receive_time",
+    "processing_time",
+    "quality_status",
+    "validation_status",
+    "mq_quality_code",
+    "mq_communication_quality",
+    "mq_validity_status",
+    "mq_missing_data_state",
+    "mq_stale_data_state",
+    "delivery_classification",
+    "ordering_state",
+    "feed_partition",
+    "feed_offset",
+    "record_version"
+  ],
+  "properties": {
+    "signal_ref": {
+      "type": "string",
+      "pattern": "^urn:ssom:signal:"
+    },
+    "processing_context_ref": {
+      "type": "string"
+    },
+    "event_time": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "source_time": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "format": "date-time"
+    },
+    "receive_time": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "processing_time": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "interval_start": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "format": "date-time"
+    },
+    "value_num": {
+      "type": [
+        "number",
+        "null"
+      ]
+    },
+    "value_state_code": {
+      "type": [
+        "integer",
+        "null"
+      ]
+    },
+    "canonical_value": {
+      "type": [
+        "number",
+        "null"
+      ]
+    },
+    "quality_status": {
+      "enum": [
+        "good",
+        "uncertain",
+        "bad",
+        "estimated",
+        "missing"
+      ]
+    },
+    "validation_status": {
+      "enum": [
+        "valid",
+        "invalid",
+        "partial",
+        "quarantined"
+      ]
+    },
+    "quality_score": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "minimum": 0,
+      "maximum": 1
+    },
+    "quality_reason_set": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "mq_quality_code": {
+      "enum": [
+        "good",
+        "degraded",
+        "bad",
+        "estimated",
+        "missing"
+      ]
+    },
+    "mq_communication_quality": {
+      "enum": [
+        "good",
+        "degraded",
+        "lost",
+        "unknown"
+      ]
+    },
+    "mq_validity_status": {
+      "enum": [
+        "valid",
+        "invalid",
+        "suspect",
+        "interpolated",
+        "substituted"
+      ]
+    },
+    "mq_missing_data_state": {
+      "enum": [
+        "present",
+        "partially_missing",
+        "missing"
+      ]
+    },
+    "mq_stale_data_state": {
+      "enum": [
+        "fresh",
+        "stale",
+        "unknown"
+      ]
+    },
+    "delivery_classification": {
+      "enum": [
+        "live",
+        "retained_snapshot",
+        "replay",
+        "backfill",
+        "late_arrival",
+        "reconstructed",
+        "manual_entry"
+      ]
+    },
+    "ordering_state": {
+      "enum": [
+        "in_order",
+        "out_of_order",
+        "late_arrival",
+        "replayed"
+      ]
+    },
+    "feed_partition": {
+      "type": "integer"
+    },
+    "feed_offset": {
+      "type": "integer"
+    },
+    "record_version": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "correction_of_version": {
+      "type": [
+        "integer",
+        "null"
+      ],
+      "minimum": 0
+    },
+    "operational_context_refs": {
+      "type": [
+        "array",
+        "null"
+      ],
+      "items": {
+        "type": "string",
+        "pattern": "^urn:ssom:operational-context:"
+      }
+    }
+  },
+  "additionalProperties": false
+}

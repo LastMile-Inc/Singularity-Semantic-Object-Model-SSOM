@@ -1,0 +1,177 @@
+{
+  "assets": [
+    {
+      "asset_id": "urn:ssom:asset:tok:704d24de31fde88f0e9cf0a3ad73e1544c834868",
+      "asset_type": "power_transformer",
+      "display_name": "urn:ssom:asset:tok:704d24de31fde88f0e9cf0a3ad73e1544c834868",
+      "lifecycle_state": "in_service",
+      "asset_form": "machine",
+      "equipment_roles": [
+        "utility_equipment"
+      ],
+      "equipment_model_ref": "urn:ssom:equipment-model:example-make-tx-50000-132-onaf",
+      "ssom_version": "1.1.0-draft",
+      "identity": {
+        "source_references": [
+          {
+            "source_platform": "site_data_platform",
+            "source_reference": "urn:ssom:source:tok:206242d5a747501320a88381556650cc9131e4fc"
+          }
+        ],
+        "confidence": 0.99
+      },
+      "attribute_assertions": [
+        {
+          "attribute_code": "rated_apparent_power",
+          "value": 50,
+          "unit": {
+            "unit_code": "MVA",
+            "vocabulary_id": "ssom-core-quantity-kind-unit-vocabulary"
+          },
+          "quantity_kind": "apparent_power",
+          "confidence": 0.99
+        },
+        {
+          "attribute_code": "in_service_age_years",
+          "value": 7,
+          "confidence": 0.99
+        }
+      ],
+      "contribution": {
+        "cohort_ref": "urn:ssom:cohort:tok:b02182ae3daa3de8ba7952bab9595467b85ef8f4",
+        "policy_decision_ref": "urn:ssom:decision:tok:07fbc0e55a768aee6c549f9d10f6eae234b7d617",
+        "tokenization_version": "tok-1"
+      }
+    }
+  ],
+  "observations": [
+    {
+      "record_id": "urn:ssom:record:tok:cd0709e49ffa6cbaaf16f28c1d6595ac6a8ca062",
+      "semantic_truth_state": "observation",
+      "ssom_version": "1.1.0-draft",
+      "subject_ref": "urn:ssom:asset:tok:704d24de31fde88f0e9cf0a3ad73e1544c834868",
+      "signal_ref": "urn:ssom:signal:tok:f3464bf6fc54e2576768c9f789201c3882a0ce13",
+      "metric": "top_oil_temperature",
+      "value": 92.4,
+      "event_time": "2028-11-13T21:12:00Z",
+      "quality": {
+        "status": "good",
+        "validation_status": "valid",
+        "score": 0.98
+      },
+      "original_measurement": {
+        "source_value": 92.4,
+        "source_unit": {
+          "unit_code": "DEG_C",
+          "vocabulary_id": "ssom-core-quantity-kind-unit-vocabulary"
+        },
+        "source_timestamp": "2028-11-13T21:12:00Z",
+        "source_representation": "numeric_scalar"
+      },
+      "canonical_measurement": {
+        "quantity_kind": "temperature",
+        "canonical_value": 92.4,
+        "canonical_unit": {
+          "unit_code": "DEG_C",
+          "vocabulary_id": "ssom-core-quantity-kind-unit-vocabulary"
+        }
+      },
+      "conversion_lineage": {
+        "source_unit": {
+          "unit_code": "DEG_C",
+          "vocabulary_id": "ssom-core-quantity-kind-unit-vocabulary"
+        },
+        "canonical_unit": {
+          "unit_code": "DEG_C",
+          "vocabulary_id": "ssom-core-quantity-kind-unit-vocabulary"
+        },
+        "conversion_method": "identity",
+        "conversion_service": "ssom-unit-normalizer",
+        "conversion_version": "2026.11.1",
+        "conversion_timestamp": "2028-11-13T21:12:01Z"
+      },
+      "measurement_quality": {
+        "quality_code": "good",
+        "communication_quality": "good",
+        "validity_status": "valid",
+        "missing_data_state": "present",
+        "stale_data_state": "fresh"
+      },
+      "time_synchronization_context": {
+        "source_timestamp": "2028-11-13T21:12:00Z",
+        "ingestion_timestamp": "2028-11-13T21:12:01Z",
+        "ordering_state": "in_order"
+      },
+      "provenance": {
+        "source_platform": "modbus_register",
+        "source_authority_id": "urn:ssom:source:tok:206242d5a747501320a88381556650cc9131e4fc",
+        "source_reference": "urn:ssom:point:tok:bb1a0fc1aa3d58e47829da3093783a84ce590ca0",
+        "lineage_id": "urn:ssom:frame:tok:4dd957dfc7cc2e4b0944bf6f44d0d3969d4d165c",
+        "ingest_time": "2028-11-13T21:12:01Z",
+        "processing_time": "2028-11-13T21:12:01Z",
+        "adapter_version": "adapter-1.6.0"
+      },
+      "temporal_integrity": {
+        "event_time": "2028-11-13T21:12:00Z",
+        "receive_time": "2028-11-13T21:12:01Z",
+        "processing_time": "2028-11-13T21:12:01Z",
+        "delivery_classification": "live"
+      },
+      "contribution": {
+        "cohort_ref": "urn:ssom:cohort:tok:b02182ae3daa3de8ba7952bab9595467b85ef8f4",
+        "policy_decision_ref": "urn:ssom:decision:tok:07fbc0e55a768aee6c549f9d10f6eae234b7d617",
+        "tokenization_version": "tok-1"
+      },
+      "extensions": {
+        "site_name": "Example 132/33 kV Substation"
+      }
+    },
+    {
+      "record_id": "urn:ssom:record:tok:f183a470ac5d26d93d163c8c2f1799168e20e8bc",
+      "semantic_truth_state": "observation",
+      "ssom_version": "1.1.0-draft",
+      "subject_ref": "urn:ssom:asset:tok:704d24de31fde88f0e9cf0a3ad73e1544c834868",
+      "signal_ref": "urn:ssom:signal:tok:9fbf9a3f35ce1b5843d3cc94d09ea194789d4486",
+      "metric": "cooling_stage",
+      "value": "onaf_stage_2",
+      "event_time": "2028-11-13T21:12:00Z",
+      "quality": {
+        "status": "good",
+        "validation_status": "valid",
+        "score": 0.98
+      },
+      "measurement_quality": {
+        "quality_code": "good",
+        "communication_quality": "good",
+        "validity_status": "valid",
+        "missing_data_state": "present",
+        "stale_data_state": "fresh"
+      },
+      "time_synchronization_context": {
+        "source_timestamp": "2028-11-13T21:12:00Z",
+        "ingestion_timestamp": "2028-11-13T21:12:01Z",
+        "ordering_state": "in_order"
+      },
+      "provenance": {
+        "source_platform": "modbus_register",
+        "source_authority_id": "urn:ssom:source:tok:206242d5a747501320a88381556650cc9131e4fc",
+        "source_reference": "urn:ssom:point:tok:bb1a0fc1aa3d58e47829da3093783a84ce590ca0",
+        "lineage_id": "urn:ssom:frame:tok:4dd957dfc7cc2e4b0944bf6f44d0d3969d4d165c",
+        "ingest_time": "2028-11-13T21:12:01Z",
+        "processing_time": "2028-11-13T21:12:01Z",
+        "adapter_version": "adapter-1.6.0"
+      },
+      "temporal_integrity": {
+        "event_time": "2028-11-13T21:12:00Z",
+        "receive_time": "2028-11-13T21:12:01Z",
+        "processing_time": "2028-11-13T21:12:01Z",
+        "delivery_classification": "live"
+      },
+      "contribution": {
+        "cohort_ref": "urn:ssom:cohort:tok:b02182ae3daa3de8ba7952bab9595467b85ef8f4",
+        "policy_decision_ref": "urn:ssom:decision:tok:07fbc0e55a768aee6c549f9d10f6eae234b7d617",
+        "tokenization_version": "tok-1"
+      }
+    }
+  ]
+}

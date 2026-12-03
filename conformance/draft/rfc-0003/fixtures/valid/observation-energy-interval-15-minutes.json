@@ -1,0 +1,98 @@
+{
+  "record_id": "urn:ssom:record:pv-east-inv04-energy-interval-20281113t211500z",
+  "semantic_truth_state": "observation",
+  "ssom_version": "1.1.0-draft",
+  "subject_ref": "urn:ssom:asset:pv-east-inverter-04",
+  "metric": "ac_energy_exported",
+  "value": 12.4,
+  "unit": "kWh",
+  "event_time": "2028-11-13T21:15:00Z",
+  "observation_interval": {
+    "start": "2028-11-13T21:00:00Z",
+    "end": "2028-11-13T21:15:00Z"
+  },
+  "quality": {
+    "status": "good",
+    "validation_status": "valid"
+  },
+  "original_measurement": {
+    "source_value": 12.4,
+    "source_unit": {
+      "unit_code": "KWH",
+      "vocabulary_id": "ssom-core-quantity-kind-unit-vocabulary",
+      "symbol": "kWh"
+    },
+    "source_timestamp": "2028-11-13T21:15:00Z",
+    "source_representation": "numeric_scalar"
+  },
+  "canonical_measurement": {
+    "quantity_kind": "energy",
+    "canonical_value": 12.4,
+    "canonical_unit": {
+      "unit_code": "KWH",
+      "vocabulary_id": "ssom-core-quantity-kind-unit-vocabulary",
+      "symbol": "kWh"
+    }
+  },
+  "conversion_lineage": {
+    "source_unit": {
+      "unit_code": "KWH",
+      "vocabulary_id": "ssom-core-quantity-kind-unit-vocabulary",
+      "symbol": "kWh"
+    },
+    "canonical_unit": {
+      "unit_code": "KWH",
+      "vocabulary_id": "ssom-core-quantity-kind-unit-vocabulary",
+      "symbol": "kWh"
+    },
+    "conversion_method": "identity",
+    "conversion_service": "ssom-unit-normalizer",
+    "conversion_version": "2026.11.1",
+    "conversion_timestamp": "2028-11-13T21:15:04Z"
+  },
+  "measurement_quality": {
+    "quality_code": "good",
+    "communication_quality": "good",
+    "validity_status": "valid",
+    "missing_data_state": "present",
+    "stale_data_state": "fresh"
+  },
+  "signal_context": {
+    "measurement_target_ref": "urn:ssom:asset:pv-east-inverter-04",
+    "source_signal_ref": "sunspec:inv04:WH:interval",
+    "engineering_unit": {
+      "unit_code": "KWH",
+      "vocabulary_id": "ssom-core-quantity-kind-unit-vocabulary",
+      "symbol": "kWh"
+    },
+    "sampling_interval": "PT15M",
+    "aggregation_method": "delta",
+    "signal_role": "measured",
+    "value_kind": "interval",
+    "reporting": {
+      "mode": "periodic",
+      "expected_interval": "PT15M"
+    }
+  },
+  "time_synchronization_context": {
+    "source_timestamp": "2028-11-13T21:15:00Z",
+    "ingestion_timestamp": "2028-11-13T21:15:03Z",
+    "clock_source_context": "inverter_ntp",
+    "ordering_state": "in_order"
+  },
+  "provenance": {
+    "source_platform": "plant_controller",
+    "source_authority_id": "pv-east-ppc",
+    "source_reference": "sunspec:inv04:WH:interval",
+    "lineage_id": "lin-pv-inv04-wh-0001",
+    "ingest_time": "2028-11-13T21:15:03Z",
+    "processing_time": "2028-11-13T21:15:04Z"
+  },
+  "temporal_integrity": {
+    "event_time": "2028-11-13T21:15:00Z",
+    "source_time": "2028-11-13T21:15:00Z",
+    "receive_time": "2028-11-13T21:15:03Z",
+    "processing_time": "2028-11-13T21:15:04Z",
+    "delivery_classification": "live"
+  }
+}

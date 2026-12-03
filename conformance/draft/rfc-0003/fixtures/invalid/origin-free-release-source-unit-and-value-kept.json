@@ -1,0 +1,493 @@
+{
+  "release_manifest": {
+    "release_ref": "urn:ssom:release:tok:d1e3a2fc46bef7140125782868fb5f482c442a53",
+    "profile": "ssom-origin-free-release",
+    "profile_version": "0.2.0-draft",
+    "ssom_version": "1.1.0-draft",
+    "released_at": "2027-02-01T00:00:00Z",
+    "conformance_level": "reserve",
+    "vocabulary": {
+      "registry_id": "ssom-core-quantity-kind-unit-vocabulary",
+      "registry_version": "1.1.0-draft"
+    },
+    "holding": {
+      "holding_window_days": 30,
+      "withdrawn_contributions_excluded": true
+    },
+    "tokens": {
+      "tokenization_version": "tok-2",
+      "reversible_by_receiver": false,
+      "shared_with_other_uses": false
+    },
+    "groups": [
+      {
+        "asset_class": "centrifugal_pump",
+        "equipment_model_ref": "urn:ssom:equipment-model:example-make-cp-200",
+        "version_detail": "major",
+        "attributes": [
+          {
+            "attribute_code": "model_version",
+            "value": 2
+          }
+        ],
+        "contributing_parties": 7,
+        "contributing_parties_to_date": 8,
+        "largest_party_share": 0.31,
+        "asset_count": 58
+      },
+      {
+        "asset_class": "induction_motor",
+        "version_detail": "withheld",
+        "attributes": [
+          {
+            "attribute_code": "rated_power_band_lower",
+            "value": 50,
+            "unit": {
+              "unit_code": "KW",
+              "vocabulary_id": "ssom-core-quantity-kind-unit-vocabulary"
+            }
+          }
+        ],
+        "contributing_parties": 11,
+        "contributing_parties_to_date": 14,
+        "largest_party_share": 0.22,
+        "asset_count": 143
+      }
+    ],
+    "metric_rules": [
+      {
+        "metric": "discharge_pressure",
+        "origin_coupling": "none",
+        "quantity_kind": "pressure",
+        "unit": {
+          "unit_code": "KPA",
+          "vocabulary_id": "ssom-core-quantity-kind-unit-vocabulary"
+        },
+        "resolution": 1
+      },
+      {
+        "metric": "bearing_vibration_velocity",
+        "origin_coupling": "none",
+        "quantity_kind": "vibration_velocity",
+        "unit": {
+          "unit_code": "MM_PER_S",
+          "vocabulary_id": "ssom-core-quantity-kind-unit-vocabulary"
+        },
+        "resolution": 0.1
+      },
+      {
+        "metric": "run_state",
+        "origin_coupling": "none"
+      },
+      {
+        "metric": "ambient_temperature",
+        "origin_coupling": "environment",
+        "quantity_kind": "temperature",
+        "unit": {
+          "unit_code": "DEG_C",
+          "vocabulary_id": "ssom-core-quantity-kind-unit-vocabulary"
+        },
+        "resolution": 1
+      },
+      {
+        "metric": "supply_frequency",
+        "origin_coupling": "shared_network",
+        "quantity_kind": "frequency",
+        "unit": {
+          "unit_code": "HZ",
+          "vocabulary_id": "ssom-core-quantity-kind-unit-vocabulary"
+        },
+        "resolution": 0.1
+      },
+      {
+        "metric": "vendor_point_17",
+        "origin_coupling": "not_assessed"
+      }
+    ],
+    "reserve_options": {
+      "group_threshold": {
+        "applied": true,
+        "minimum_contributing_parties": 5,
+        "maximum_party_share": 0.4,
+        "minimum_assets_per_group": 20
+      },
+      "time_grid_and_shift": {
+        "applied": true,
+        "time_grid_seconds": 60,
+        "shift_scope": "per_structure",
+        "shift_direction": "backward",
+        "minimum_shift_days": 7,
+        "maximum_shift_days": 180
+      },
+      "label_renewal": {
+        "applied": true,
+        "token_scope": "per_release"
+      },
+      "coupled_series_withheld": {
+        "applied": true
+      },
+      "rounding_and_source_measurement_removal": {
+        "applied": true
+      },
+      "structure_size_cap": {
+        "applied": true,
+        "maximum_assets_per_structure": 6
+      },
+      "reidentification_test": {
+        "applied": true,
+        "test_ref": "urn:ssom:test:tok:b7fddca1ec308e47bdb3e0e8b11b81a2ad3550d5",
+        "performed_by": "independent_party",
+        "controls_version": "3",
+        "attack_classes": [
+          "rare_group",
+          "public_event_time",
+          "environment_series",
+          "structure_shape",
+          "cross_release_linkage",
+          "value_lattice"
+        ],
+        "planted_cases": 4,
+        "planted_cases_found": 4,
+        "records_attributed": 0,
+        "result": "pass"
+      }
+    },
+    "policy_decision_ref": "urn:ssom:decision:tok:3f53da9c96d023193391746a1d073ddd072c3a3e"
+  },
+  "assets": [
+    {
+      "asset_id": "urn:ssom:asset:tok:faaa23b69341591e476763c9947e49218c5b142d",
+      "asset_type": "centrifugal_pump",
+      "display_name": "urn:ssom:asset:tok:faaa23b69341591e476763c9947e49218c5b142d",
+      "lifecycle_state": "in_service",
+      "ssom_version": "1.1.0-draft",
+      "identity": {
+        "source_references": [
+          {
+            "source_platform": "origin_free_release",
+            "source_reference": "urn:ssom:release:tok:d1e3a2fc46bef7140125782868fb5f482c442a53"
+          }
+        ],
+        "confidence": 1
+      },
+      "attribute_assertions": [
+        {
+          "attribute_code": "model_version",
+          "value": 2,
+          "confidence": 1
+        }
+      ],
+      "equipment_model_ref": "urn:ssom:equipment-model:example-make-cp-200"
+    },
+    {
+      "asset_id": "urn:ssom:asset:tok:d286b84295559af46815274737d77349b64982b2",
+      "asset_type": "induction_motor",
+      "display_name": "urn:ssom:asset:tok:d286b84295559af46815274737d77349b64982b2",
+      "lifecycle_state": "in_service",
+      "ssom_version": "1.1.0-draft",
+      "identity": {
+        "source_references": [
+          {
+            "source_platform": "origin_free_release",
+            "source_reference": "urn:ssom:release:tok:d1e3a2fc46bef7140125782868fb5f482c442a53"
+          }
+        ],
+        "confidence": 1
+      },
+      "attribute_assertions": [
+        {
+          "attribute_code": "rated_power_band_lower",
+          "value": 50,
+          "unit": {
+            "unit_code": "KW",
+            "vocabulary_id": "ssom-core-quantity-kind-unit-vocabulary"
+          },
+          "confidence": 1
+        }
+      ]
+    }
+  ],
+  "relationships": [
+    {
+      "relationship_id": "urn:ssom:relationship:tok:b977bada0722d3911b77f27339bb26e4f358d8a6",
+      "relationship_type": "drives",
+      "from_ref": "urn:ssom:asset:tok:d286b84295559af46815274737d77349b64982b2",
+      "to_ref": "urn:ssom:asset:tok:faaa23b69341591e476763c9947e49218c5b142d",
+      "confidence": 1,
+      "provenance": {
+        "source_platform": "origin_free_release",
+        "source_authority_id": "urn:ssom:release:tok:d1e3a2fc46bef7140125782868fb5f482c442a53",
+        "source_reference": "urn:ssom:relationship:tok:b977bada0722d3911b77f27339bb26e4f358d8a6",
+        "lineage_id": "urn:ssom:relationship:tok:b977bada0722d3911b77f27339bb26e4f358d8a6",
+        "ingest_time": "2027-02-01T00:00:00Z",
+        "processing_time": "2027-02-01T00:00:00Z",
+        "mapping_package_id": "ssom-core-quantity-kind-unit-vocabulary",
+        "mapping_version": "1.1.0-draft"
+      }
+    }
+  ],
+  "observations": [
+    {
+      "record_id": "urn:ssom:record:tok:ce2042187007377de17142813eb8de7f15fb9f8b",
+      "semantic_truth_state": "observation",
+      "ssom_version": "1.1.0-draft",
+      "subject_ref": "urn:ssom:asset:tok:faaa23b69341591e476763c9947e49218c5b142d",
+      "signal_ref": "urn:ssom:signal:tok:9e9433fade311191e6025e0ea515cc8b8c8d59d2",
+      "metric": "discharge_pressure",
+      "value": 431,
+      "event_time": "2026-09-14T08:14:00Z",
+      "quality": {
+        "status": "good",
+        "validation_status": "valid"
+      },
+      "temporal_integrity": {
+        "event_time": "2026-09-14T08:14:00Z",
+        "receive_time": "2027-02-01T00:00:00Z",
+        "processing_time": "2027-02-01T00:00:00Z",
+        "delivery_classification": "replay"
+      },
+      "provenance": {
+        "source_platform": "origin_free_release",
+        "source_authority_id": "urn:ssom:release:tok:d1e3a2fc46bef7140125782868fb5f482c442a53",
+        "source_reference": "urn:ssom:signal:tok:9e9433fade311191e6025e0ea515cc8b8c8d59d2",
+        "lineage_id": "urn:ssom:record:tok:ce2042187007377de17142813eb8de7f15fb9f8b",
+        "ingest_time": "2027-02-01T00:00:00Z",
+        "processing_time": "2027-02-01T00:00:00Z",
+        "mapping_package_id": "ssom-core-quantity-kind-unit-vocabulary",
+        "mapping_version": "1.1.0-draft"
+      },
+      "canonical_measurement": {
+        "quantity_kind": "pressure",
+        "canonical_value": 431,
+        "canonical_unit": {
+          "unit_code": "KPA",
+          "vocabulary_id": "ssom-core-quantity-kind-unit-vocabulary"
+        }
+      },
+      "original_measurement": {
+        "source_value": 62.5,
+        "source_unit": {
+          "unit_code": "PSI",
+          "vocabulary_id": "ssom-core-quantity-kind-unit-vocabulary"
+        },
+        "source_timestamp": "2026-09-14T08:14:00Z",
+        "source_representation": "numeric_scalar"
+      },
+      "conversion_lineage": {
+        "source_unit": {
+          "unit_code": "PSI",
+          "vocabulary_id": "ssom-core-quantity-kind-unit-vocabulary"
+        },
+        "canonical_unit": {
+          "unit_code": "KPA",
+          "vocabulary_id": "ssom-core-quantity-kind-unit-vocabulary"
+        },
+        "conversion_method": "identity",
+        "conversion_service": "origin_free_release",
+        "conversion_version": "0.2.0-draft",
+        "conversion_timestamp": "2027-02-01T00:00:00Z"
+      },
+      "measurement_quality": {
+        "quality_code": "good",
+        "communication_quality": "good",
+        "validity_status": "valid",
+        "missing_data_state": "present",
+        "stale_data_state": "fresh"
+      },
+      "time_synchronization_context": {
+        "source_timestamp": "2026-09-14T08:14:00Z",
+        "ingestion_timestamp": "2027-02-01T00:00:00Z"
+      },
+      "comparability": {
+        "comparable": true,
+        "comparable_view_eligible": true
+      }
+    },
+    {
+      "record_id": "urn:ssom:record:tok:0fa65dc8ece7525a340e7d9a09e74e18be1bbe75",
+      "semantic_truth_state": "observation",
+      "ssom_version": "1.1.0-draft",
+      "subject_ref": "urn:ssom:asset:tok:faaa23b69341591e476763c9947e49218c5b142d",
+      "signal_ref": "urn:ssom:signal:tok:9e9433fade311191e6025e0ea515cc8b8c8d59d2",
+      "metric": "discharge_pressure",
+      "value": 428,
+      "event_time": "2026-09-14T08:15:00Z",
+      "quality": {
+        "status": "good",
+        "validation_status": "valid"
+      },
+      "temporal_integrity": {
+        "event_time": "2026-09-14T08:15:00Z",
+        "receive_time": "2027-02-01T00:00:00Z",
+        "processing_time": "2027-02-01T00:00:00Z",
+        "delivery_classification": "replay"
+      },
+      "provenance": {
+        "source_platform": "origin_free_release",
+        "source_authority_id": "urn:ssom:release:tok:d1e3a2fc46bef7140125782868fb5f482c442a53",
+        "source_reference": "urn:ssom:signal:tok:9e9433fade311191e6025e0ea515cc8b8c8d59d2",
+        "lineage_id": "urn:ssom:record:tok:0fa65dc8ece7525a340e7d9a09e74e18be1bbe75",
+        "ingest_time": "2027-02-01T00:00:00Z",
+        "processing_time": "2027-02-01T00:00:00Z",
+        "mapping_package_id": "ssom-core-quantity-kind-unit-vocabulary",
+        "mapping_version": "1.1.0-draft"
+      },
+      "canonical_measurement": {
+        "quantity_kind": "pressure",
+        "canonical_value": 428,
+        "canonical_unit": {
+          "unit_code": "KPA",
+          "vocabulary_id": "ssom-core-quantity-kind-unit-vocabulary"
+        }
+      },
+      "original_measurement": {
+        "source_value": 428,
+        "source_unit": {
+          "unit_code": "KPA",
+          "vocabulary_id": "ssom-core-quantity-kind-unit-vocabulary"
+        },
+        "source_timestamp": "2026-09-14T08:15:00Z",
+        "source_representation": "numeric_scalar"
+      },
+      "conversion_lineage": {
+        "source_unit": {
+          "unit_code": "KPA",
+          "vocabulary_id": "ssom-core-quantity-kind-unit-vocabulary"
+        },
+        "canonical_unit": {
+          "unit_code": "KPA",
+          "vocabulary_id": "ssom-core-quantity-kind-unit-vocabulary"
+        },
+        "conversion_method": "identity",
+        "conversion_service": "origin_free_release",
+        "conversion_version": "0.2.0-draft",
+        "conversion_timestamp": "2027-02-01T00:00:00Z"
+      },
+      "measurement_quality": {
+        "quality_code": "good",
+        "communication_quality": "good",
+        "validity_status": "valid",
+        "missing_data_state": "present",
+        "stale_data_state": "fresh"
+      },
+      "time_synchronization_context": {
+        "source_timestamp": "2026-09-14T08:15:00Z",
+        "ingestion_timestamp": "2027-02-01T00:00:00Z"
+      },
+      "comparability": {
+        "comparable": true,
+        "comparable_view_eligible": true
+      }
+    },
+    {
+      "record_id": "urn:ssom:record:tok:b2d07bed04af5f72145f858d1f8b4e2f5993c3e7",
+      "semantic_truth_state": "observation",
+      "ssom_version": "1.1.0-draft",
+      "subject_ref": "urn:ssom:asset:tok:d286b84295559af46815274737d77349b64982b2",
+      "signal_ref": "urn:ssom:signal:tok:c3d58321dc73d5ddc36aebb69c493ccfb988b00d",
+      "metric": "bearing_vibration_velocity",
+      "value": 2.3,
+      "event_time": "2026-09-14T08:14:00Z",
+      "quality": {
+        "status": "good",
+        "validation_status": "valid"
+      },
+      "temporal_integrity": {
+        "event_time": "2026-09-14T08:14:00Z",
+        "receive_time": "2027-02-01T00:00:00Z",
+        "processing_time": "2027-02-01T00:00:00Z",
+        "delivery_classification": "replay"
+      },
+      "provenance": {
+        "source_platform": "origin_free_release",
+        "source_authority_id": "urn:ssom:release:tok:d1e3a2fc46bef7140125782868fb5f482c442a53",
+        "source_reference": "urn:ssom:signal:tok:c3d58321dc73d5ddc36aebb69c493ccfb988b00d",
+        "lineage_id": "urn:ssom:record:tok:b2d07bed04af5f72145f858d1f8b4e2f5993c3e7",
+        "ingest_time": "2027-02-01T00:00:00Z",
+        "processing_time": "2027-02-01T00:00:00Z",
+        "mapping_package_id": "ssom-core-quantity-kind-unit-vocabulary",
+        "mapping_version": "1.1.0-draft"
+      },
+      "canonical_measurement": {
+        "quantity_kind": "vibration_velocity",
+        "canonical_value": 2.3,
+        "canonical_unit": {
+          "unit_code": "MM_PER_S",
+          "vocabulary_id": "ssom-core-quantity-kind-unit-vocabulary"
+        }
+      },
+      "original_measurement": {
+        "source_value": 2.3,
+        "source_unit": {
+          "unit_code": "MM_PER_S",
+          "vocabulary_id": "ssom-core-quantity-kind-unit-vocabulary"
+        },
+        "source_timestamp": "2026-09-14T08:14:00Z",
+        "source_representation": "numeric_scalar"
+      },
+      "conversion_lineage": {
+        "source_unit": {
+          "unit_code": "MM_PER_S",
+          "vocabulary_id": "ssom-core-quantity-kind-unit-vocabulary"
+        },
+        "canonical_unit": {
+          "unit_code": "MM_PER_S",
+          "vocabulary_id": "ssom-core-quantity-kind-unit-vocabulary"
+        },
+        "conversion_method": "identity",
+        "conversion_service": "origin_free_release",
+        "conversion_version": "0.2.0-draft",
+        "conversion_timestamp": "2027-02-01T00:00:00Z"
+      },
+      "measurement_quality": {
+        "quality_code": "good",
+        "communication_quality": "good",
+        "validity_status": "valid",
+        "missing_data_state": "present",
+        "stale_data_state": "fresh"
+      },
+      "time_synchronization_context": {
+        "source_timestamp": "2026-09-14T08:14:00Z",
+        "ingestion_timestamp": "2027-02-01T00:00:00Z"
+      },
+      "comparability": {
+        "comparable": true,
+        "comparable_view_eligible": true
+      }
+    },
+    {
+      "record_id": "urn:ssom:record:tok:0cfe266d806422af6579254c9eadc63ba659308c",
+      "semantic_truth_state": "observation",
+      "ssom_version": "1.1.0-draft",
+      "subject_ref": "urn:ssom:asset:tok:faaa23b69341591e476763c9947e49218c5b142d",
+      "signal_ref": "urn:ssom:signal:tok:358f0f742f6d8b9726382dec9d9fb87624f14a1b",
+      "metric": "run_state",
+      "value": "running",
+      "event_time": "2026-09-14T08:14:00Z",
+      "quality": {
+        "status": "good",
+        "validation_status": "valid"
+      },
+      "temporal_integrity": {
+        "event_time": "2026-09-14T08:14:00Z",
+        "receive_time": "2027-02-01T00:00:00Z",
+        "processing_time": "2027-02-01T00:00:00Z",
+        "delivery_classification": "replay"
+      },
+      "provenance": {
+        "source_platform": "origin_free_release",
+        "source_authority_id": "urn:ssom:release:tok:d1e3a2fc46bef7140125782868fb5f482c442a53",
+        "source_reference": "urn:ssom:signal:tok:358f0f742f6d8b9726382dec9d9fb87624f14a1b",
+        "lineage_id": "urn:ssom:record:tok:0cfe266d806422af6579254c9eadc63ba659308c",
+        "ingest_time": "2027-02-01T00:00:00Z",
+        "processing_time": "2027-02-01T00:00:00Z",
+        "mapping_package_id": "ssom-core-quantity-kind-unit-vocabulary",
+        "mapping_version": "1.1.0-draft"
+      }
+    }
+  ],
+  "tokens_of_earlier_releases": [
+    "urn:ssom:asset:tok:3200082478c7a4113385bc550214b91167c6b6c0",
+    "urn:ssom:signal:tok:749b3f4abf924ce38f065470e1ff12929ebf9175"
+  ]
+}

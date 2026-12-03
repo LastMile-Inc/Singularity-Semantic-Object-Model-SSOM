@@ -1,0 +1,57 @@
+{
+  "record_id": "urn:ssom:record:rc12-phase-a-current-20281113t215807z",
+  "semantic_truth_state": "observation",
+  "ssom_version": "1.1.0-draft",
+  "subject_ref": "urn:ssom:asset:feeder-recloser-rc12",
+  "metric": "phase_a_current",
+  "value": 412.0,
+  "unit": "A",
+  "event_time": "2028-11-13T21:58:07.412Z",
+  "quality": {
+    "status": "good",
+    "validation_status": "valid",
+    "source_quality": {
+      "dnp3_object": "g32v3",
+      "dnp3_flags": [
+        "ONLINE"
+      ],
+      "event_class": 2
+    }
+  },
+  "signal_context": {
+    "measurement_target_ref": "urn:ssom:asset:feeder-recloser-rc12",
+    "source_device_ref": "urn:ssom:asset:rtu-17",
+    "source_signal_ref": "dnp3:RTU-17:ai:7",
+    "aggregation_method": "raw_sample",
+    "signal_role": "measured",
+    "value_kind": "instantaneous",
+    "reporting": {
+      "mode": "report_by_exception",
+      "deadband": {
+        "value": 5,
+        "basis": "absolute",
+        "unit": {
+          "unit_code": "A",
+          "vocabulary_id": "ssom-core-quantity-kind-unit-vocabulary",
+          "symbol": "A"
+        }
+      },
+      "heartbeat_interval": "PT15M"
+    }
+  },
+  "provenance": {
+    "source_platform": "scada",
+    "source_authority_id": "rtu-17",
+    "source_reference": "dnp3:RTU-17:ai:7",
+    "lineage_id": "lin-rc12-ia-0001",
+    "ingest_time": "2028-11-13T21:58:07.900Z",
+    "processing_time": "2028-11-13T21:58:08.100Z"
+  },
+  "temporal_integrity": {
+    "event_time": "2028-11-13T21:58:07.412Z",
+    "source_time": "2028-11-13T21:58:07.412Z",
+    "receive_time": "2028-11-13T21:58:07.900Z",
+    "processing_time": "2028-11-13T21:58:08.100Z",
+    "delivery_classification": "live"
+  }
+}

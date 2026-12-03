@@ -1,0 +1,3120 @@
+{
+  "artifact_id": "urn:ssom:standards-mapping:crosswalk-matrix:rfc-0003-draft",
+  "artifact_type": "crosswalk_matrix",
+  "artifact_version": "1.1.0-draft",
+  "ssom_version": "1.1.0-draft",
+  "primary_source_refs": [
+    {
+      "source_id": "ucum-essence",
+      "organization": "Regenstrief Institute / UCUM Organization",
+      "title": "ucum-essence.xml, revision date 2024-06-17",
+      "url": "https://github.com/ucum-org/ucum/blob/main/ucum-essence.xml",
+      "note": "public_file_read; sha256: dfccea1b5dc284245ebae97edd1dc03c45864da4e87df55bc9851797b4fd0b61; commit: e6660c5745d460c2f5e98675594f7ae9c8efc2a3; retrieved: 2026-12-03"
+    },
+    {
+      "source_id": "ucum-spec",
+      "organization": "UCUM Organization",
+      "title": "The Unified Code for Units of Measure",
+      "url": "https://ucum.org/ucum",
+      "note": "public_page_read; retrieved: 2026-12-03"
+    },
+    {
+      "source_id": "qudt-units",
+      "organization": "QUDT.org",
+      "title": "VOCAB_QUDT-UNITS-ALL.ttl",
+      "url": "https://github.com/qudt/qudt-public-repo",
+      "note": "public_file_read; sha256: 5f653c8a871253ef712ddea6d6212d6553304bc4465ddebd71d8c35e4676f245; commit: 930f0476ca7dbf5703bb7586d0426f640582ab77; retrieved: 2026-12-03"
+    },
+    {
+      "source_id": "qudt-kinds",
+      "organization": "QUDT.org",
+      "title": "VOCAB_QUDT-QUANTITY-KINDS-ALL.ttl",
+      "url": "https://github.com/qudt/qudt-public-repo",
+      "note": "public_file_read; sha256: 1e668e84f3ccc455277ad34f6793bedaf2cecd3db025dc309bba9dbfed8b9843; commit: 930f0476ca7dbf5703bb7586d0426f640582ab77; retrieved: 2026-12-03"
+    },
+    {
+      "source_id": "unece-via-qudt",
+      "organization": "QUDT.org",
+      "title": "qudt:uneceCommonCode values in VOCAB_QUDT-UNITS-ALL.ttl",
+      "url": "https://github.com/qudt/qudt-public-repo",
+      "note": "public_file_read; sha256: 5f653c8a871253ef712ddea6d6212d6553304bc4465ddebd71d8c35e4676f245; commit: 930f0476ca7dbf5703bb7586d0426f640582ab77; retrieved: 2026-12-03"
+    },
+    {
+      "source_id": "unece-rec20-list",
+      "organization": "UNECE",
+      "title": "Recommendation 20 code list",
+      "url": "https://unece.org/trade/uncefact/cl-recommendations",
+      "note": "recalled_to_be_verified; page returned 403; list not read"
+    },
+    {
+      "source_id": "opcua-nodeset",
+      "organization": "OPC Foundation",
+      "title": "Opc.Ua.NodeSet2.xml (core)",
+      "url": "https://github.com/OPCFoundation/UA-Nodeset",
+      "note": "public_file_read; sha256: d29ad5eb20884935a6b7ef8f9b70a6ad72417411a3fd3e4e704dac5762d394c8; commit: ed0b821; retrieved: 2026-12-03"
+    },
+    {
+      "source_id": "opcua-part8",
+      "organization": "OPC Foundation",
+      "title": "OPC UA Part 8: Data Access, online reference v1.05",
+      "url": "https://reference.opcfoundation.org/Core/Part8/v105/docs/",
+      "note": "public_page_read; retrieved: 2026-12-03"
+    },
+    {
+      "source_id": "opcua-part9",
+      "organization": "OPC Foundation",
+      "title": "OPC UA Part 9: Alarms and Conditions, online reference v1.05 (sections 4.8 to 4.11, 5.8.2, 5.8.3)",
+      "url": "https://reference.opcfoundation.org/Core/Part9/v105/docs/",
+      "note": "public_page_read; retrieved: 2026-12-03"
+    },
+    {
+      "source_id": "opcua-companions",
+      "organization": "OPC Foundation",
+      "title": "Node sets DI, PADIM, Machinery, PackML, Robotics, IA",
+      "url": "https://github.com/OPCFoundation/UA-Nodeset",
+      "note": "public_file_read; commit: ed0b821; retrieved: 2026-12-03"
+    },
+    {
+      "source_id": "b2mml",
+      "organization": "MESA International",
+      "title": "B2MML-BatchML schemas (B2MML-Common.xsd, B2MML-Equipment.xsd, B2MML-PhysicalAsset.xsd)",
+      "url": "https://github.com/MESAInternational/B2MML-BatchML",
+      "note": "public_file_read; commit: 65cc665. The Business To Manufacturing Markup Language (B2MML) is used courtesy of MESA International.; retrieved: 2026-12-03"
+    },
+    {
+      "source_id": "isa95-page",
+      "organization": "ISA",
+      "title": "ISA-95 standard, overview page",
+      "url": "https://www.isa.org/standards-and-publications/isa-standards/isa-95-standard",
+      "note": "public_page_read; retrieved: 2026-12-03"
+    },
+    {
+      "source_id": "iec62264-text",
+      "organization": "IEC",
+      "title": "IEC 62264-1 and -2",
+      "url": "https://webstore.iec.ch/en/publication/6675",
+      "note": "recalled_to_be_verified; sold text not read"
+    },
+    {
+      "source_id": "batchml",
+      "organization": "MESA International",
+      "title": "BatchML schemas",
+      "url": "https://github.com/MESAInternational/B2MML-BatchML",
+      "note": "public_file_read; commit: 65cc665; retrieved: 2026-12-03"
+    },
+    {
+      "source_id": "isa88-page",
+      "organization": "ISA",
+      "title": "ISA-88 series, overview page",
+      "url": "https://www.isa.org/standards-and-publications/isa-standards/isa-88-standards",
+      "note": "public_page_read; retrieved: 2026-12-03"
+    },
+    {
+      "source_id": "isa88-text",
+      "organization": "ISA / IEC",
+      "title": "ISA-88.00.01 to .04, IEC 61512",
+      "url": "https://www.isa.org/standards-and-publications/isa-standards/isa-88-standards",
+      "note": "recalled_to_be_verified; sold text not read"
+    },
+    {
+      "source_id": "isa18-page",
+      "organization": "ISA",
+      "title": "ISA-18 series, overview page",
+      "url": "https://www.isa.org/standards-and-publications/isa-standards/isa-18-series-of-standards",
+      "note": "public_page_read; retrieved: 2026-12-03"
+    },
+    {
+      "source_id": "isa18-text",
+      "organization": "ISA / IEC",
+      "title": "ANSI/ISA-18.2, IEC 62682",
+      "url": "https://webstore.iec.ch/en/publication/65543",
+      "note": "recalled_to_be_verified; sold text not read"
+    },
+    {
+      "source_id": "ccom-xsd",
+      "organization": "MIMOSA",
+      "title": "CCOM 4.0.0 schema and reference data",
+      "url": "https://www.mimosa.org/mimosa-ccom/",
+      "note": "public_file_read; sha256 over 2 files: 6ecbe0d6107ac6dcb9c585704b3c340fb5cc0a2abbb5016fcf23e3537838c455; available after accepting the MIMOSA licence agreement; retrieved: 2026-12-03"
+    },
+    {
+      "source_id": "ccom-page",
+      "organization": "MIMOSA",
+      "title": "MIMOSA CCOM page",
+      "url": "https://www.mimosa.org/mimosa-ccom/",
+      "note": "public_page_read; retrieved: 2026-12-03"
+    },
+    {
+      "source_id": "osacbm-xsd",
+      "organization": "MIMOSA",
+      "title": "OSA-CBM 3.3.1 schemas",
+      "url": "https://www.mimosa.org/mimosa-osa-cbm/",
+      "note": "public_file_read; sha256 over 1 files: 490bc2d4e6339658f759655a7a66b9b23b71eb701fcfdc16a4eb9767523d90df; retrieved: 2026-12-03"
+    },
+    {
+      "source_id": "osacbm-page",
+      "organization": "MIMOSA",
+      "title": "MIMOSA OSA-CBM page",
+      "url": "https://www.mimosa.org/mimosa-osa-cbm/",
+      "note": "public_page_read; retrieved: 2026-12-03"
+    },
+    {
+      "source_id": "iso13374-text",
+      "organization": "ISO",
+      "title": "ISO 13374-1 to -4",
+      "url": "https://www.iso.org/standard/21832.html",
+      "note": "recalled_to_be_verified; sold text not read; page returned 403"
+    },
+    {
+      "source_id": "opas-page",
+      "organization": "The Open Group",
+      "title": "Open Process Automation Forum page",
+      "url": "https://www.opengroup.org/forum/open-process-automation-forum",
+      "note": "public_page_read; retrieved: 2026-12-03"
+    },
+    {
+      "source_id": "opas-text",
+      "organization": "The Open Group",
+      "title": "O-PAS Standard, parts 1 to 9",
+      "url": "https://www.opengroup.org/forum/open-process-automation-forum",
+      "note": "recalled_to_be_verified; standard text not read"
+    },
+    {
+      "source_id": "osdu-listing",
+      "organization": "The Open Group OSDU Forum",
+      "title": "OSDU data definitions repository, directory listing of Generated (abstract, master-data, reference-data, work-product-component and others)",
+      "url": "https://community.opengroup.org/api/v4/projects/osdu%2Fdata%2Fdata-definitions/repository/tree?path=Generated",
+      "note": "public_file_read; sha256: c441ba970c7f30f7853ca5883f2c58a231897cafcceaa2baa47b22090521980c; listing only, no schema read; retrieved: 2026-12-03"
+    },
+    {
+      "source_id": "osdu-text",
+      "organization": "The Open Group OSDU Forum",
+      "title": "OSDU well-known schemas",
+      "url": "https://osduforum.org/",
+      "note": "recalled_to_be_verified; schema content not read"
+    },
+    {
+      "source_id": "iec61850-text",
+      "organization": "IEC",
+      "title": "IEC 61850-7-2, -7-3, -7-4",
+      "url": "https://iec61850.dvl.iec.ch/",
+      "note": "recalled_to_be_verified; sold text not read"
+    },
+    {
+      "source_id": "cim-quality61850",
+      "organization": "sogno-platform (open-source rendering of CGMES 2.4.15)",
+      "title": "cimpy class Quality61850",
+      "url": "https://github.com/sogno-platform/cimpy",
+      "note": "public_file_read; commit: ac400d4; a third-party class library, not the IEC text; retrieved: 2026-12-03"
+    },
+    {
+      "source_id": "cimpy",
+      "organization": "sogno-platform (open-source rendering of CGMES 2.4.15)",
+      "title": "cimpy cgmes_v2_4_15 classes",
+      "url": "https://github.com/sogno-platform/cimpy",
+      "note": "public_file_read; commit: ac400d4; a third-party class library, not the IEC text; retrieved: 2026-12-03"
+    },
+    {
+      "source_id": "iec61970-text",
+      "organization": "IEC",
+      "title": "IEC 61970-301, IEC 61968-11",
+      "url": "https://webstore.iec.ch/en/publication/62698",
+      "note": "recalled_to_be_verified; sold text not read"
+    },
+    {
+      "source_id": "cfihos-page",
+      "organization": "IOGP JIP36 CFIHOS",
+      "title": "CFIHOS page",
+      "url": "https://www.jip36-cfihos.org/",
+      "note": "public_page_read; retrieved: 2026-12-03"
+    },
+    {
+      "source_id": "pca-page",
+      "organization": "POSC Caesar Association",
+      "title": "POSC Caesar page",
+      "url": "https://www.posccaesar.org/",
+      "note": "public_page_read; retrieved: 2026-12-03"
+    },
+    {
+      "source_id": "iso15926-text",
+      "organization": "ISO",
+      "title": "ISO 15926-2, -4",
+      "url": "https://www.iso.org/standard/29557.html",
+      "note": "recalled_to_be_verified; sold text not read; page returned 403"
+    },
+    {
+      "source_id": "iso14224-text",
+      "organization": "ISO",
+      "title": "ISO 14224:2016",
+      "url": "https://www.iso.org/standard/64076.html",
+      "note": "recalled_to_be_verified; sold text not read; page returned 403"
+    },
+    {
+      "source_id": "idta-nameplate",
+      "organization": "Industrial Digital Twin Association",
+      "title": "Submodel template Digital Nameplate 3.0.2 (IRDIs in use)",
+      "url": "https://github.com/admin-shell-io/submodel-templates",
+      "note": "public_file_read; commit: 5285185; CC BY 4.0; retrieved: 2026-12-03"
+    },
+    {
+      "source_id": "eclass-page",
+      "organization": "ECLASS e.V.",
+      "title": "ECLASS standard, introduction page",
+      "url": "https://eclass.eu/en/eclass-standard/introduction",
+      "note": "public_page_read; retrieved: 2026-12-03"
+    },
+    {
+      "source_id": "iec61360-text",
+      "organization": "IEC / ISO",
+      "title": "IEC 61360-1, ISO/IEC 11179-6, ISO 29002-5",
+      "url": "https://cdd.iec.ch/",
+      "note": "recalled_to_be_verified; identifier structure is recalled and to be verified; CDD site returned an empty page"
+    },
+    {
+      "source_id": "idta-specs-page",
+      "organization": "Industrial Digital Twin Association",
+      "title": "AAS specifications page",
+      "url": "https://industrialdigitaltwin.org/en/content-hub/aasspecifications",
+      "note": "public_page_read; retrieved: 2026-12-03"
+    },
+    {
+      "source_id": "iec63278-text",
+      "organization": "IEC",
+      "title": "IEC 63278-1",
+      "url": "https://webstore.iec.ch/en/publication/65628",
+      "note": "recalled_to_be_verified; sold text not read"
+    },
+    {
+      "source_id": "haystack-defs",
+      "organization": "Project Haystack",
+      "title": "defs.json",
+      "url": "https://project-haystack.org/download/defs.json",
+      "note": "public_file_read; sha256: e4064cc9f72a3c83650c0d1cc37ca3922bc5e4a16ef20f221712e1fca124956c; retrieved: 2026-12-03"
+    },
+    {
+      "source_id": "haystack-home",
+      "organization": "Project Haystack",
+      "title": "Project Haystack home page",
+      "url": "https://project-haystack.org/",
+      "note": "public_page_read; retrieved: 2026-12-03"
+    },
+    {
+      "source_id": "brick-ttl",
+      "organization": "Brick Consortium",
+      "title": "Brick.ttl, version 1.4.0",
+      "url": "https://brickschema.org/schema/1.4/Brick.ttl",
+      "note": "public_file_read; sha256: c4a9a35355da6be158123f5dced3a7ad0714d3a2cab51c6a80c4720c3c8d28f0; retrieved: 2026-12-03"
+    },
+    {
+      "source_id": "ashrae-223p",
+      "organization": "ASHRAE",
+      "title": "Standard 223P",
+      "url": "https://www.ashrae.org/technical-resources/bookstore/bacnet",
+      "note": "recalled_to_be_verified; page returned 403"
+    },
+    {
+      "source_id": "sparkplug-proto",
+      "organization": "Eclipse Foundation (Tahu project)",
+      "title": "sparkplug_b.proto",
+      "url": "https://raw.githubusercontent.com/eclipse-tahu/tahu/master/sparkplug_b/sparkplug_b.proto",
+      "note": "public_file_read; sha256: 4432c5c483b7fb9732d0594c98a2e97dca5e517e39c5374a8b918d837f0b4a19; retrieved: 2026-12-03"
+    },
+    {
+      "source_id": "sparkplug-spec",
+      "organization": "Eclipse Foundation",
+      "title": "Sparkplug specification source, chapters 4 and 6",
+      "url": "https://github.com/eclipse-sparkplug/sparkplug",
+      "note": "public_file_read; commit: e45b610; retrieved: 2026-12-03"
+    },
+    {
+      "source_id": "sosa-ttl",
+      "organization": "W3C",
+      "title": "sosa.ttl",
+      "url": "https://www.w3.org/ns/sosa/",
+      "note": "public_file_read; sha256: c70b0d1c843c0047e4c98e0a89392e46a05752ff6365bda7f7f55303905a0392; retrieved: 2026-12-03"
+    },
+    {
+      "source_id": "sensorthings",
+      "organization": "Open Geospatial Consortium",
+      "title": "SensorThings API Part 1: Sensing",
+      "url": "https://docs.ogc.org/is/18-088/18-088.html",
+      "note": "public_file_read; sha256: 76d3bb035eabd6a690b93532ca94cc610dd868abe54d9988b07d24ec4cac25ae; retrieved: 2026-12-03"
+    },
+    {
+      "source_id": "waterml-page",
+      "organization": "Open Geospatial Consortium",
+      "title": "WaterML page",
+      "url": "https://www.ogc.org/standards/waterml/",
+      "note": "public_page_read; retrieved: 2026-12-03"
+    },
+    {
+      "source_id": "mtconnect-schema",
+      "organization": "MTConnect Institute",
+      "title": "MTConnectDevices_2.7.xsd",
+      "url": "https://github.com/mtconnect/schema",
+      "note": "public_file_read; commit: 4a151f8; Apache-2.0; retrieved: 2026-12-03"
+    },
+    {
+      "source_id": "sunspec-models",
+      "organization": "SunSpec Alliance",
+      "title": "models (JSON)",
+      "url": "https://github.com/sunspec/models",
+      "note": "public_file_read; commit: 90b4a33; retrieved: 2026-12-03"
+    },
+    {
+      "source_id": "epcis-schema",
+      "organization": "GS1",
+      "title": "EPCIS-JSON-Schema.json",
+      "url": "https://github.com/gs1/EPCIS",
+      "note": "public_file_read; commit: 6f71468; retrieved: 2026-12-03"
+    },
+    {
+      "source_id": "redfish-sensor",
+      "organization": "DMTF",
+      "title": "Sensor.v1_9_0.json",
+      "url": "https://redfish.dmtf.org/schemas/v1/Sensor.v1_9_0.json",
+      "note": "public_file_read; sha256: 5e24b9ebd785c0c5adea14dba753c8798b4d5d55dd021fe044a7e5479674306c; retrieved: 2026-12-03"
+    },
+    {
+      "source_id": "iec81346-text",
+      "organization": "IEC / vgbe energy",
+      "title": "IEC 81346-1, -2; KKS; RDS-PP",
+      "url": "https://webstore.iec.ch/en/publication/61203",
+      "note": "recalled_to_be_verified; sold text not read; vgbe pages returned 404"
+    },
+    {
+      "source_id": "railml-page",
+      "organization": "railML.org",
+      "title": "railML page",
+      "url": "https://www.railml.org/en/",
+      "note": "public_page_read; retrieved: 2026-12-03"
+    },
+    {
+      "source_id": "energistics-page",
+      "organization": "Energistics / The Open Group",
+      "title": "WITSML data standards page",
+      "url": "https://energistics.org/witsml-data-standards",
+      "note": "public_page_read; retrieved: 2026-12-03"
+    },
+    {
+      "source_id": "sector-texts",
+      "organization": "IEC, ISO, SAE, NAMUR, ASHRAE",
+      "title": "IEC 61400-25, ISO 15143-3, SAE J1939, NE 107, ISO 22400, ASHRAE 135",
+      "url": "https://webstore.iec.ch/en/publication/31583",
+      "note": "recalled_to_be_verified; not read"
+    },
+    {
+      "source_id": "nist-800-188",
+      "organization": "NIST",
+      "title": "SP 800-188, De-Identifying Government Datasets (September 2023), abstract page",
+      "url": "https://csrc.nist.gov/pubs/sp/800/188/final",
+      "note": "public_page_read; retrieved: 2026-12-03"
+    },
+    {
+      "source_id": "wp216",
+      "organization": "Article 29 Data Protection Working Party",
+      "title": "Opinion 05/2014 on Anonymisation Techniques (WP216)",
+      "url": "https://ec.europa.eu/justice/article-29/documentation/opinion-recommendation/files/2014/wp216_en.pdf",
+      "note": "public_file_read; sha256: 814a31fc9dc6b3369f18f23d84049374964003524d54fa6a53674527c5b4dbfa; retrieved: 2026-12-03"
+    },
+    {
+      "source_id": "ico-anonymisation",
+      "organization": "UK Information Commissioner's Office",
+      "title": "Anonymisation guidance: How do we ensure anonymisation is effective?",
+      "url": "https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/data-sharing/anonymisation/how-do-we-ensure-anonymisation-is-effective/",
+      "note": "public_page_read; retrieved: 2026-12-03"
+    },
+    {
+      "source_id": "iso20889",
+      "organization": "ISO/IEC",
+      "title": "ISO/IEC 20889:2018, ISO/IEC 27559:2022",
+      "url": "https://www.iso.org/standard/69373.html",
+      "note": "recalled_to_be_verified; sold text not read; pages returned 403"
+    }
+  ],
+  "standards_areas": [
+    {
+      "standard_id": "ucum",
+      "standard_label": "UCUM (Unified Code for Units of Measure)",
+      "scope_summary": "A code system for units of measure with a formal grammar, so that a unit code can be parsed and checked by a machine.",
+      "primary_source_refs": [
+        {
+          "source_id": "ucum-essence",
+          "organization": "Regenstrief Institute / UCUM Organization",
+          "title": "ucum-essence.xml, revision date 2024-06-17",
+          "url": "https://github.com/ucum-org/ucum/blob/main/ucum-essence.xml",
+          "note": "public_file_read; sha256: dfccea1b5dc284245ebae97edd1dc03c45864da4e87df55bc9851797b4fd0b61; commit: e6660c5745d460c2f5e98675594f7ae9c8efc2a3; retrieved: 2026-12-03"
+        },
+        {
+          "source_id": "ucum-spec",
+          "organization": "UCUM Organization",
+          "title": "The Unified Code for Units of Measure",
+          "url": "https://ucum.org/ucum",
+          "note": "public_page_read; retrieved: 2026-12-03"
+        }
+      ],
+      "mappings": [
+        {
+          "mapping_id": "ucum-unit-reference-code",
+          "ssom_object_or_field": "registry units[].reference_code, units[].references.ucum",
+          "external_standard_concept": "UCUM case-sensitive unit expression",
+          "mapping_relationship": "maps_to",
+          "mapping_direction": "bidirectional_semantic",
+          "transformation_requirement": "none",
+          "information_loss_risk": "none",
+          "required_profile": null,
+          "maturity": "fixture_backed",
+          "repo_evidence": [
+            {
+              "artifact_ref": "conformance/draft/rfc-0003/fixtures/valid/unit-registry-extract-pressure-and-length.json",
+              "evidence_type": "fixture"
+            },
+            {
+              "artifact_ref": "conformance/draft/rfc-0003/validate-draft.mjs",
+              "evidence_type": "validator"
+            }
+          ],
+          "known_limitation": "Basis: public file read. 73 of 73 SSOM unit codes parse as valid UCUM in the NLM parser (@lhncbc/ucum-lhc 8.0.1). Where QUDT lists a UCUM code for a unit, the registry uses that form.",
+          "test_fixture_refs": [
+            "conformance/draft/rfc-0003/fixtures/valid/unit-registry-extract-pressure-and-length.json"
+          ]
+        },
+        {
+          "mapping_id": "ucum-annotation-carries-no-meaning",
+          "ssom_object_or_field": "quantity_kinds[].code for relative humidity, turbidity, standard gas volume",
+          "external_standard_concept": "UCUM annotation in curly braces, for example %{RH}, {NTU}, m3/h{normal}",
+          "mapping_relationship": "requires_transformation",
+          "mapping_direction": "ssom_to_external",
+          "transformation_requirement": "lossy_transform",
+          "information_loss_risk": "medium",
+          "required_profile": null,
+          "maturity": "partial",
+          "repo_evidence": [
+            {
+              "artifact_ref": "conformance/draft/rfc-0003/fixtures/valid/unit-registry-extract-pressure-and-length.json",
+              "evidence_type": "fixture"
+            },
+            {
+              "artifact_ref": "conformance/draft/rfc-0003/validate-draft.mjs",
+              "evidence_type": "validator"
+            }
+          ],
+          "known_limitation": "Basis: public file read. UCUM defines an annotation as carrying no meaning. The reference conditions of a standard gas volume and the method behind NTU are not in the code. SSOM must carry them elsewhere and does not yet.",
+          "test_fixture_refs": [
+            "conformance/draft/rfc-0003/fixtures/valid/unit-registry-extract-pressure-and-length.json"
+          ]
+        }
+      ]
+    },
+    {
+      "standard_id": "qudt",
+      "standard_label": "QUDT (Quantities, Units, Dimensions and Types)",
+      "scope_summary": "A public vocabulary of units, quantity kinds and dimension vectors, with conversion multipliers and cross-references to UCUM and UNECE codes.",
+      "primary_source_refs": [
+        {
+          "source_id": "qudt-units",
+          "organization": "QUDT.org",
+          "title": "VOCAB_QUDT-UNITS-ALL.ttl",
+          "url": "https://github.com/qudt/qudt-public-repo",
+          "note": "public_file_read; sha256: 5f653c8a871253ef712ddea6d6212d6553304bc4465ddebd71d8c35e4676f245; commit: 930f0476ca7dbf5703bb7586d0426f640582ab77; retrieved: 2026-12-03"
+        },
+        {
+          "source_id": "qudt-kinds",
+          "organization": "QUDT.org",
+          "title": "VOCAB_QUDT-QUANTITY-KINDS-ALL.ttl",
+          "url": "https://github.com/qudt/qudt-public-repo",
+          "note": "public_file_read; sha256: 1e668e84f3ccc455277ad34f6793bedaf2cecd3db025dc309bba9dbfed8b9843; commit: 930f0476ca7dbf5703bb7586d0426f640582ab77; retrieved: 2026-12-03"
+        }
+      ],
+      "mappings": [
+        {
+          "mapping_id": "qudt-unit-identifier",
+          "ssom_object_or_field": "registry units[].references.qudt_unit, units[].dimension_vector",
+          "external_standard_concept": "qudt:Unit, qudt:hasDimensionVector, qudt:ucumCode",
+          "mapping_relationship": "maps_to",
+          "mapping_direction": "bidirectional_semantic",
+          "transformation_requirement": "none",
+          "information_loss_risk": "low",
+          "required_profile": null,
+          "maturity": "fixture_backed",
+          "repo_evidence": [
+            {
+              "artifact_ref": "conformance/draft/rfc-0003/fixtures/valid/unit-registry-extract-pressure-and-length.json",
+              "evidence_type": "fixture"
+            },
+            {
+              "artifact_ref": "conformance/draft/rfc-0003/validate-draft.mjs",
+              "evidence_type": "validator"
+            }
+          ],
+          "known_limitation": "Basis: public file read. 71 of 73 units have a QUDT unit. Thousand standard cubic feet per day and normal cubic metres per hour have none. For 68 of the 71 the SSOM UCUM code equals the one QUDT lists.",
+          "test_fixture_refs": [
+            "conformance/draft/rfc-0003/fixtures/valid/unit-registry-extract-pressure-and-length.json"
+          ]
+        },
+        {
+          "mapping_id": "qudt-quantity-kind-identifier",
+          "ssom_object_or_field": "registry quantity_kinds[].references.qudt_quantity_kind with match exact, close, broader, narrower or none",
+          "external_standard_concept": "qudt:QuantityKind",
+          "mapping_relationship": "maps_to",
+          "mapping_direction": "ssom_to_external",
+          "transformation_requirement": "normalization",
+          "information_loss_risk": "medium",
+          "required_profile": null,
+          "maturity": "fixture_backed",
+          "repo_evidence": [
+            {
+              "artifact_ref": "conformance/draft/rfc-0003/fixtures/valid/unit-registry-extract-pressure-and-length.json",
+              "evidence_type": "fixture"
+            },
+            {
+              "artifact_ref": "conformance/draft/rfc-0003/validate-draft.mjs",
+              "evidence_type": "validator"
+            }
+          ],
+          "known_limitation": "Basis: public file read. 39 of 40 kinds have a QUDT kind. SSOM `concentration` is not one QUDT kind (mass per volume and a ratio are different kinds in QUDT). `level` is a length or a percentage. Several SSOM kinds are narrower than the QUDT kind they point to.",
+          "test_fixture_refs": [
+            "conformance/draft/rfc-0003/fixtures/valid/unit-registry-extract-pressure-and-length.json"
+          ]
+        },
+        {
+          "mapping_id": "qudt-conversion-magnitude",
+          "ssom_object_or_field": "conversion_lineage, canonical_measurement",
+          "external_standard_concept": "qudt:conversionMultiplier, qudt:conversionOffset",
+          "mapping_relationship": "preserves_semantics_from",
+          "mapping_direction": "external_to_ssom",
+          "transformation_requirement": "normalization",
+          "information_loss_risk": "low",
+          "required_profile": null,
+          "maturity": "partial",
+          "repo_evidence": [
+            {
+              "artifact_ref": "conformance/draft/rfc-0003/fixtures/valid/observation-motor-current-ampere-normalized.json",
+              "evidence_type": "fixture"
+            },
+            {
+              "artifact_ref": "conformance/draft/rfc-0003/validate-draft.mjs",
+              "evidence_type": "validator"
+            }
+          ],
+          "known_limitation": "Basis: public file read. Magnitudes compared for 69 units: 66 agree. RPM differs because QUDT states it in radians per second. pH is logarithmic. QUDT gives NTU a multiplier of zero. SSOM's registry does not itself carry conversion factors.",
+          "test_fixture_refs": [
+            "conformance/draft/rfc-0003/fixtures/valid/observation-motor-current-ampere-normalized.json"
+          ]
+        }
+      ]
+    },
+    {
+      "standard_id": "unece-rec20",
+      "standard_label": "UNECE Recommendation 20 (codes for units of measure used in international trade)",
+      "scope_summary": "Short codes for units, used in trade documents and, as recalled and to be verified, as the unit identifier inside OPC UA engineering-unit information.",
+      "primary_source_refs": [
+        {
+          "source_id": "unece-via-qudt",
+          "organization": "QUDT.org",
+          "title": "qudt:uneceCommonCode values in VOCAB_QUDT-UNITS-ALL.ttl",
+          "url": "https://github.com/qudt/qudt-public-repo",
+          "note": "public_file_read; sha256: 5f653c8a871253ef712ddea6d6212d6553304bc4465ddebd71d8c35e4676f245; commit: 930f0476ca7dbf5703bb7586d0426f640582ab77; retrieved: 2026-12-03"
+        },
+        {
+          "source_id": "unece-rec20-list",
+          "organization": "UNECE",
+          "title": "Recommendation 20 code list",
+          "url": "https://unece.org/trade/uncefact/cl-recommendations",
+          "note": "recalled_to_be_verified; page returned 403; list not read"
+        }
+      ],
+      "mappings": [
+        {
+          "mapping_id": "unece-common-code",
+          "ssom_object_or_field": "registry units[].references.unece_rec20",
+          "external_standard_concept": "UNECE Recommendation 20 common code",
+          "mapping_relationship": "maps_to",
+          "mapping_direction": "bidirectional_semantic",
+          "transformation_requirement": "none",
+          "information_loss_risk": "low",
+          "required_profile": null,
+          "maturity": "partial",
+          "repo_evidence": [
+            {
+              "artifact_ref": "conformance/draft/rfc-0003/fixtures/valid/unit-registry-extract-pressure-and-length.json",
+              "evidence_type": "fixture"
+            },
+            {
+              "artifact_ref": "conformance/draft/rfc-0003/validate-draft.mjs",
+              "evidence_type": "validator"
+            }
+          ],
+          "known_limitation": "Basis: public file read. Every code is the one QUDT lists. None was checked against UNECE's own list.",
+          "test_fixture_refs": [
+            "conformance/draft/rfc-0003/fixtures/valid/unit-registry-extract-pressure-and-length.json"
+          ]
+        }
+      ]
+    },
+    {
+      "standard_id": "opc-ua",
+      "standard_label": "OPC UA (IEC 62541): data access, alarms and conditions, historical access, aggregates, and companion specifications for devices, process devices, machinery and packaging",
+      "scope_summary": "An information model and protocol for industrial data. The parts read define analogue and discrete items with ranges and units, limit alarms with shelving and suppression, history settings, and aggregates. Companion specifications define device nameplates, device health, process-device signals and machine states.",
+      "primary_source_refs": [
+        {
+          "source_id": "opcua-nodeset",
+          "organization": "OPC Foundation",
+          "title": "Opc.Ua.NodeSet2.xml (core)",
+          "url": "https://github.com/OPCFoundation/UA-Nodeset",
+          "note": "public_file_read; sha256: d29ad5eb20884935a6b7ef8f9b70a6ad72417411a3fd3e4e704dac5762d394c8; commit: ed0b821; retrieved: 2026-12-03"
+        },
+        {
+          "source_id": "opcua-part8",
+          "organization": "OPC Foundation",
+          "title": "OPC UA Part 8: Data Access, online reference v1.05",
+          "url": "https://reference.opcfoundation.org/Core/Part8/v105/docs/",
+          "note": "public_page_read; retrieved: 2026-12-03"
+        },
+        {
+          "source_id": "opcua-part9",
+          "organization": "OPC Foundation",
+          "title": "OPC UA Part 9: Alarms and Conditions, online reference v1.05 (sections 4.8 to 4.11, 5.8.2, 5.8.3)",
+          "url": "https://reference.opcfoundation.org/Core/Part9/v105/docs/",
+          "note": "public_page_read; retrieved: 2026-12-03"
+        },
+        {
+          "source_id": "opcua-companions",
+          "organization": "OPC Foundation",
+          "title": "Node sets DI, PADIM, Machinery, PackML, Robotics, IA",
+          "url": "https://github.com/OPCFoundation/UA-Nodeset",
+          "note": "public_file_read; commit: ed0b821; retrieved: 2026-12-03"
+        }
+      ],
+      "mappings": [
+        {
+          "mapping_id": "opcua-analog-ranges",
+          "ssom_object_or_field": "signal_context.engineering_range, signal_context.instrument_range, engineering_unit",
+          "external_standard_concept": "AnalogItemType: EURange, InstrumentRange, EngineeringUnits",
+          "mapping_relationship": "maps_to",
+          "mapping_direction": "bidirectional_semantic",
+          "transformation_requirement": "none",
+          "information_loss_risk": "low",
+          "required_profile": null,
+          "maturity": "fixture_backed",
+          "repo_evidence": [
+            {
+              "artifact_ref": "conformance/draft/rfc-0003/fixtures/valid/signal-limits-with-hysteresis-and-clear-delay.json",
+              "evidence_type": "fixture"
+            },
+            {
+              "artifact_ref": "conformance/draft/rfc-0003/fixtures/valid/observation-recloser-current-deadband-percent-of-range.json",
+              "evidence_type": "fixture"
+            },
+            {
+              "artifact_ref": "conformance/draft/rfc-0003/validate-draft.mjs",
+              "evidence_type": "validator"
+            }
+          ],
+          "known_limitation": "Basis: public file read. The OPC UA unit identifier scheme was not read in the pages saved; its link to UNECE codes is recalled and to be verified.",
+          "test_fixture_refs": [
+            "conformance/draft/rfc-0003/fixtures/valid/signal-limits-with-hysteresis-and-clear-delay.json",
+            "conformance/draft/rfc-0003/fixtures/valid/observation-recloser-current-deadband-percent-of-range.json"
+          ]
+        },
+        {
+          "mapping_id": "opcua-discrete-state-sets",
+          "ssom_object_or_field": "signal value_kind and state_set (C2)",
+          "external_standard_concept": "TwoStateDiscreteType, MultiStateDiscreteType, MultiStateValueDiscreteType",
+          "mapping_relationship": "maps_to",
+          "mapping_direction": "bidirectional_semantic",
+          "transformation_requirement": "normalization",
+          "information_loss_risk": "low",
+          "required_profile": null,
+          "maturity": "fixture_backed",
+          "repo_evidence": [
+            {
+              "artifact_ref": "conformance/draft/rfc-0003/fixtures/valid/observation-breaker-position-enumerated-state.json",
+              "evidence_type": "fixture"
+            },
+            {
+              "artifact_ref": "conformance/draft/rfc-0003/validate-draft.mjs",
+              "evidence_type": "validator"
+            }
+          ],
+          "known_limitation": "Basis: public file read. OPC UA carries display strings for states. SSOM requires a governed code and keeps the string in the source binding.",
+          "test_fixture_refs": [
+            "conformance/draft/rfc-0003/fixtures/valid/observation-breaker-position-enumerated-state.json"
+          ]
+        },
+        {
+          "mapping_id": "opcua-exception-reporting",
+          "ssom_object_or_field": "signal reporting and deadband with basis absolute, percent_of_range, percent_of_value (C2)",
+          "external_standard_concept": "HistoricalDataConfigurationType: Stepped, ExceptionDeviation, ExceptionDeviationFormat, MinTimeInterval, MaxTimeInterval",
+          "mapping_relationship": "maps_to",
+          "mapping_direction": "external_to_ssom",
+          "transformation_requirement": "normalization",
+          "information_loss_risk": "low",
+          "required_profile": null,
+          "maturity": "fixture_backed",
+          "repo_evidence": [
+            {
+              "artifact_ref": "conformance/draft/rfc-0003/fixtures/valid/observation-recloser-current-report-by-exception-deadband.json",
+              "evidence_type": "fixture"
+            },
+            {
+              "artifact_ref": "conformance/draft/rfc-0003/fixtures/valid/observation-recloser-current-deadband-percent-of-range.json",
+              "evidence_type": "fixture"
+            },
+            {
+              "artifact_ref": "conformance/draft/rfc-0003/validate-draft.mjs",
+              "evidence_type": "validator"
+            }
+          ],
+          "known_limitation": "Basis: public file read. The deadband of a live subscription is defined in another part that was not read.",
+          "test_fixture_refs": [
+            "conformance/draft/rfc-0003/fixtures/valid/observation-recloser-current-report-by-exception-deadband.json",
+            "conformance/draft/rfc-0003/fixtures/valid/observation-recloser-current-deadband-percent-of-range.json"
+          ]
+        },
+        {
+          "mapping_id": "opcua-limit-alarm",
+          "ssom_object_or_field": "signal limits, threshold_reference, clear_delay_duration (C5)",
+          "external_standard_concept": "LimitAlarmType: HighHighLimit, HighLimit, LowLimit, LowLowLimit; AlarmConditionType: OnDelay, OffDelay",
+          "mapping_relationship": "maps_to",
+          "mapping_direction": "bidirectional_semantic",
+          "transformation_requirement": "normalization",
+          "information_loss_risk": "low",
+          "required_profile": null,
+          "maturity": "fixture_backed",
+          "repo_evidence": [
+            {
+              "artifact_ref": "conformance/draft/rfc-0003/fixtures/valid/signal-limits-warning-and-breach-with-succession.json",
+              "evidence_type": "fixture"
+            },
+            {
+              "artifact_ref": "conformance/draft/rfc-0003/fixtures/valid/signal-limits-with-hysteresis-and-clear-delay.json",
+              "evidence_type": "fixture"
+            },
+            {
+              "artifact_ref": "conformance/draft/rfc-0003/validate-draft.mjs",
+              "evidence_type": "validator"
+            }
+          ],
+          "known_limitation": "Basis: public file read. SSOM names a limit by role and severity, not by four fixed slots. Latched state, re-alarm time and silence state have no SSOM field.",
+          "test_fixture_refs": [
+            "conformance/draft/rfc-0003/fixtures/valid/signal-limits-warning-and-breach-with-succession.json",
+            "conformance/draft/rfc-0003/fixtures/valid/signal-limits-with-hysteresis-and-clear-delay.json"
+          ]
+        },
+        {
+          "mapping_id": "opcua-shelving-suppression",
+          "ssom_object_or_field": "alarm suppression_context.suppression_kind: shelved_timed, shelved_one_shot, suppressed_by_design, out_of_service; max_time_shelved (C5)",
+          "external_standard_concept": "AlarmConditionType: ShelvingState (TimedShelved, OneShotShelved), SuppressedState, OutOfServiceState, MaxTimeShelved",
+          "mapping_relationship": "maps_to",
+          "mapping_direction": "bidirectional_semantic",
+          "transformation_requirement": "none",
+          "information_loss_risk": "low",
+          "required_profile": null,
+          "maturity": "fixture_backed",
+          "repo_evidence": [
+            {
+              "artifact_ref": "conformance/draft/rfc-0003/fixtures/valid/alarm-shelved-timed-within-longest-time.json",
+              "evidence_type": "fixture"
+            },
+            {
+              "artifact_ref": "conformance/draft/rfc-0003/fixtures/valid/alarm-suppressed-by-design-while-pump-stopped.json",
+              "evidence_type": "fixture"
+            },
+            {
+              "artifact_ref": "conformance/draft/rfc-0003/validate-draft.mjs",
+              "evidence_type": "validator"
+            }
+          ],
+          "known_limitation": "Basis: public page read. SSOM v1.0 requires an end time on a shelved alarm. A one-shot shelving that is still open cannot be stored faithfully. Recorded as a known gap.",
+          "test_fixture_refs": [
+            "conformance/draft/rfc-0003/fixtures/valid/alarm-shelved-timed-within-longest-time.json",
+            "conformance/draft/rfc-0003/fixtures/valid/alarm-suppressed-by-design-while-pump-stopped.json"
+          ]
+        },
+        {
+          "mapping_id": "opcua-aggregates",
+          "ssom_object_or_field": "derived measurement method and window (C9); observation_interval (C4)",
+          "external_standard_concept": "Aggregate functions: Average, TimeAverage, Minimum, Maximum, Range, Total, Count, Delta, Start, End, Interpolative, StandardDeviationSample, DurationGood, PercentGood, WorstQuality",
+          "mapping_relationship": "preserves_semantics_from",
+          "mapping_direction": "external_to_ssom",
+          "transformation_requirement": "normalization",
+          "information_loss_risk": "medium",
+          "required_profile": null,
+          "maturity": "partial",
+          "repo_evidence": [
+            {
+              "artifact_ref": "conformance/draft/rfc-0003/fixtures/valid/derived-assertion-peak-temperature-over-window.json",
+              "evidence_type": "fixture"
+            },
+            {
+              "artifact_ref": "conformance/draft/rfc-0003/fixtures/valid/observation-energy-interval-15-minutes.json",
+              "evidence_type": "fixture"
+            },
+            {
+              "artifact_ref": "conformance/draft/rfc-0003/validate-draft.mjs",
+              "evidence_type": "validator"
+            }
+          ],
+          "known_limitation": "Basis: public file read. The names are present in the node set. Their exact definitions are in a part that was not read, so SSOM method codes are not claimed to be equal to them.",
+          "test_fixture_refs": [
+            "conformance/draft/rfc-0003/fixtures/valid/derived-assertion-peak-temperature-over-window.json",
+            "conformance/draft/rfc-0003/fixtures/valid/observation-energy-interval-15-minutes.json"
+          ]
+        },
+        {
+          "mapping_id": "opcua-device-nameplate",
+          "ssom_object_or_field": "attribute_assertions on Asset and Equipment Model (C6); identifier_assignments",
+          "external_standard_concept": "DI: Manufacturer, Model, SerialNumber, HardwareRevision, SoftwareRevision, DeviceRevision, ProductCode, ProductInstanceUri, AssetId, DeviceClass",
+          "mapping_relationship": "maps_to",
+          "mapping_direction": "external_to_ssom",
+          "transformation_requirement": "structural_transform",
+          "information_loss_risk": "low",
+          "required_profile": null,
+          "maturity": "fixture_backed",
+          "repo_evidence": [
+            {
+              "artifact_ref": "conformance/draft/rfc-0003/fixtures/valid/equipment-model-nameplate-attributes-with-dictionary-references.json",
+              "evidence_type": "fixture"
+            },
+            {
+              "artifact_ref": "conformance/draft/rfc-0003/validate-draft.mjs",
+              "evidence_type": "validator"
+            }
+          ],
+          "known_limitation": "Basis: public file read. SSOM attribute codes are its own; the DI name is carried as a dictionary reference with scheme opc_ua_companion.",
+          "test_fixture_refs": [
+            "conformance/draft/rfc-0003/fixtures/valid/equipment-model-nameplate-attributes-with-dictionary-references.json"
+          ]
+        },
+        {
+          "mapping_id": "opcua-device-health",
+          "ssom_object_or_field": "Condition or state Observation with a governed state set",
+          "external_standard_concept": "DI DeviceHealthEnumeration: NORMAL, FAILURE, CHECK_FUNCTION, OFF_SPEC, MAINTENANCE_REQUIRED",
+          "mapping_relationship": "maps_to",
+          "mapping_direction": "external_to_ssom",
+          "transformation_requirement": "normalization",
+          "information_loss_risk": "low",
+          "required_profile": null,
+          "maturity": "documented_mapping",
+          "repo_evidence": [
+            {
+              "artifact_ref": "conformance/draft/rfc-0003/fixtures/valid/observation-breaker-position-enumerated-state.json",
+              "evidence_type": "fixture"
+            },
+            {
+              "artifact_ref": "conformance/draft/rfc-0003/validate-draft.mjs",
+              "evidence_type": "validator"
+            }
+          ],
+          "known_limitation": "Basis: public file read. No SSOM fixture uses this state set yet. That the five values come from NAMUR NE 107 is recalled and to be verified.",
+          "test_fixture_refs": [
+            "conformance/draft/rfc-0003/fixtures/valid/observation-breaker-position-enumerated-state.json"
+          ]
+        },
+        {
+          "mapping_id": "opcua-machine-states",
+          "ssom_object_or_field": "Operational Context (C7) and batch profile (P1)",
+          "external_standard_concept": "PackML node set states: Idle, Starting, Execute, Completing, Complete, Holding, Held, Unholding, Suspending, Suspended, Unsuspending, Stopping, Stopped, Aborting, Aborted, Clearing, Resetting",
+          "mapping_relationship": "requires_profile",
+          "mapping_direction": "external_to_ssom",
+          "transformation_requirement": "profile_constraint",
+          "information_loss_risk": "medium",
+          "required_profile": "batch-production-context-profile",
+          "maturity": "profile_required",
+          "repo_evidence": [
+            {
+              "artifact_ref": "conformance/draft/rfc-0003/fixtures/valid/operational-context-bundle-bioreactor-batch-and-phase.json",
+              "evidence_type": "fixture"
+            },
+            {
+              "artifact_ref": "conformance/draft/rfc-0003/validate-draft.mjs",
+              "evidence_type": "validator"
+            }
+          ],
+          "known_limitation": "Basis: public file read. No SSOM state set for machine states is registered. A packaging-machine profile would add it.",
+          "test_fixture_refs": [
+            "conformance/draft/rfc-0003/fixtures/valid/operational-context-bundle-bioreactor-batch-and-phase.json"
+          ]
+        }
+      ]
+    },
+    {
+      "standard_id": "isa95-iec62264",
+      "standard_label": "ISA-95 / IEC 62264 (enterprise-control integration) and its XML form B2MML",
+      "scope_summary": "Models for equipment, physical assets, material, personnel and operations between business systems and control systems. The role-based equipment hierarchy names the levels from enterprise down to control module.",
+      "primary_source_refs": [
+        {
+          "source_id": "b2mml",
+          "organization": "MESA International",
+          "title": "B2MML-BatchML schemas (B2MML-Common.xsd, B2MML-Equipment.xsd, B2MML-PhysicalAsset.xsd)",
+          "url": "https://github.com/MESAInternational/B2MML-BatchML",
+          "note": "public_file_read; commit: 65cc665. The Business To Manufacturing Markup Language (B2MML) is used courtesy of MESA International.; retrieved: 2026-12-03"
+        },
+        {
+          "source_id": "isa95-page",
+          "organization": "ISA",
+          "title": "ISA-95 standard, overview page",
+          "url": "https://www.isa.org/standards-and-publications/isa-standards/isa-95-standard",
+          "note": "public_page_read; retrieved: 2026-12-03"
+        },
+        {
+          "source_id": "iec62264-text",
+          "organization": "IEC",
+          "title": "IEC 62264-1 and -2",
+          "url": "https://webstore.iec.ch/en/publication/6675",
+          "note": "recalled_to_be_verified; sold text not read"
+        }
+      ],
+      "mappings": [
+        {
+          "mapping_id": "isa95-equipment-level",
+          "ssom_object_or_field": "functional_location.hierarchy_level with scheme iec62264_role_based_equipment (C6)",
+          "external_standard_concept": "B2MML EquipmentLevel: Enterprise, Site, Area, ProcessCell, Unit, ProductionLine, WorkCell, ProductionUnit, StorageZone, StorageUnit, WorkCenter, WorkUnit, EquipmentModule, ControlModule, Other",
+          "mapping_relationship": "maps_to",
+          "mapping_direction": "bidirectional_semantic",
+          "transformation_requirement": "none",
+          "information_loss_risk": "low",
+          "required_profile": null,
+          "maturity": "fixture_backed",
+          "repo_evidence": [
+            {
+              "artifact_ref": "conformance/draft/rfc-0003/fixtures/valid/functional-location-set-with-hierarchy-levels.json",
+              "evidence_type": "fixture"
+            },
+            {
+              "artifact_ref": "conformance/draft/rfc-0003/validate-draft.mjs",
+              "evidence_type": "validator"
+            }
+          ],
+          "known_limitation": "Basis: public file read. The order of the levels, used by the validator to reject a child above its parent, is recalled from the sold text and is to be verified. B2MML lists the names and not the order.",
+          "test_fixture_refs": [
+            "conformance/draft/rfc-0003/fixtures/valid/functional-location-set-with-hierarchy-levels.json"
+          ]
+        },
+        {
+          "mapping_id": "isa95-equipment-vs-physical-asset",
+          "ssom_object_or_field": "Functional Location and Asset, joined by an installation relationship",
+          "external_standard_concept": "B2MML Equipment and PhysicalAsset, EquipmentAssetMapping",
+          "mapping_relationship": "maps_to",
+          "mapping_direction": "bidirectional_semantic",
+          "transformation_requirement": "structural_transform",
+          "information_loss_risk": "low",
+          "required_profile": null,
+          "maturity": "schema_backed",
+          "repo_evidence": [
+            {
+              "artifact_ref": "conformance/draft/rfc-0003/fixtures/valid/signal-binding-bundle-transformer-top-oil-sensor-replaced.json",
+              "evidence_type": "fixture"
+            },
+            {
+              "artifact_ref": "conformance/draft/rfc-0003/validate-draft.mjs",
+              "evidence_type": "validator"
+            }
+          ],
+          "known_limitation": "Basis: public file read. SSOM already separates place from thing in v1.0. No B2MML exchange file is produced or read by this repository.",
+          "test_fixture_refs": [
+            "conformance/draft/rfc-0003/fixtures/valid/signal-binding-bundle-transformer-top-oil-sensor-replaced.json"
+          ]
+        },
+        {
+          "mapping_id": "isa95-class-property",
+          "ssom_object_or_field": "Asset Class, Equipment Model, attribute_assertions (C6)",
+          "external_standard_concept": "B2MML EquipmentClass, PhysicalAssetClass and their properties",
+          "mapping_relationship": "preserves_semantics_from",
+          "mapping_direction": "external_to_ssom",
+          "transformation_requirement": "structural_transform",
+          "information_loss_risk": "medium",
+          "required_profile": null,
+          "maturity": "documented_mapping",
+          "repo_evidence": [
+            {
+              "artifact_ref": "conformance/draft/rfc-0003/fixtures/valid/equipment-model-transformer-rated-attributes.json",
+              "evidence_type": "fixture"
+            },
+            {
+              "artifact_ref": "conformance/draft/rfc-0003/validate-draft.mjs",
+              "evidence_type": "validator"
+            }
+          ],
+          "known_limitation": "Basis: public file read. No fixture converts a B2MML class to SSOM.",
+          "test_fixture_refs": [
+            "conformance/draft/rfc-0003/fixtures/valid/equipment-model-transformer-rated-attributes.json"
+          ]
+        },
+        {
+          "mapping_id": "isa95-operations-records",
+          "ssom_object_or_field": "Work Request, Work Plan, Work Execution; Operational Context (C7)",
+          "external_standard_concept": "Operations schedule, performance, capability and definition",
+          "mapping_relationship": "requires_profile",
+          "mapping_direction": "external_to_ssom",
+          "transformation_requirement": "profile_constraint",
+          "information_loss_risk": "high",
+          "required_profile": "b2mml-interchange-profile",
+          "maturity": "profile_required",
+          "repo_evidence": [
+            {
+              "artifact_ref": "conformance/draft/rfc-0003/fixtures/valid/operational-context-bundle-bioreactor-batch-and-phase.json",
+              "evidence_type": "fixture"
+            },
+            {
+              "artifact_ref": "conformance/draft/rfc-0003/validate-draft.mjs",
+              "evidence_type": "validator"
+            }
+          ],
+          "known_limitation": "Basis: public file read. Material lots, personnel and production orders are outside this draft. SSOM carries a reference to an order or a lot, not the order itself.",
+          "test_fixture_refs": [
+            "conformance/draft/rfc-0003/fixtures/valid/operational-context-bundle-bioreactor-batch-and-phase.json"
+          ]
+        }
+      ]
+    },
+    {
+      "standard_id": "isa88-iec61512",
+      "standard_label": "ISA-88 / IEC 61512 (batch control), BatchML, and the machine-state report TR88.00.02 (PackML)",
+      "scope_summary": "Models and terms for batch production: the procedural levels of a recipe, the physical model of a batch plant, batch records, and a state model for units and machines.",
+      "primary_source_refs": [
+        {
+          "source_id": "batchml",
+          "organization": "MESA International",
+          "title": "BatchML schemas",
+          "url": "https://github.com/MESAInternational/B2MML-BatchML",
+          "note": "public_file_read; commit: 65cc665; retrieved: 2026-12-03"
+        },
+        {
+          "source_id": "isa88-page",
+          "organization": "ISA",
+          "title": "ISA-88 series, overview page",
+          "url": "https://www.isa.org/standards-and-publications/isa-standards/isa-88-standards",
+          "note": "public_page_read; retrieved: 2026-12-03"
+        },
+        {
+          "source_id": "isa88-text",
+          "organization": "ISA / IEC",
+          "title": "ISA-88.00.01 to .04, IEC 61512",
+          "url": "https://www.isa.org/standards-and-publications/isa-standards/isa-88-standards",
+          "note": "recalled_to_be_verified; sold text not read"
+        }
+      ],
+      "mappings": [
+        {
+          "mapping_id": "isa88-procedural-level",
+          "ssom_object_or_field": "Operational Context with context_kind batch, procedure, unit procedure, operation, phase (P1)",
+          "external_standard_concept": "BatchML procedural element levels and batch record entries",
+          "mapping_relationship": "requires_profile",
+          "mapping_direction": "external_to_ssom",
+          "transformation_requirement": "profile_constraint",
+          "information_loss_risk": "medium",
+          "required_profile": "batch-production-context-profile",
+          "maturity": "fixture_backed",
+          "repo_evidence": [
+            {
+              "artifact_ref": "conformance/draft/rfc-0003/fixtures/valid/batch-profile-bundle-bioreactor-batch-and-phase.json",
+              "evidence_type": "fixture"
+            },
+            {
+              "artifact_ref": "conformance/draft/rfc-0003/fixtures/valid/operational-context-bundle-bioreactor-batch-and-phase.json",
+              "evidence_type": "fixture"
+            },
+            {
+              "artifact_ref": "conformance/draft/rfc-0003/validate-draft.mjs",
+              "evidence_type": "validator"
+            }
+          ],
+          "known_limitation": "Basis: public file read. Recipes, formulas and equipment requirements are not modelled. SSOM records that a reading was taken during a phase of a batch.",
+          "test_fixture_refs": [
+            "conformance/draft/rfc-0003/fixtures/valid/batch-profile-bundle-bioreactor-batch-and-phase.json",
+            "conformance/draft/rfc-0003/fixtures/valid/operational-context-bundle-bioreactor-batch-and-phase.json"
+          ]
+        },
+        {
+          "mapping_id": "isa88-batch-state",
+          "ssom_object_or_field": "Operational Context state",
+          "external_standard_concept": "Batch and procedural element states, and the commands Start, Stop, Hold, Restart, Abort",
+          "mapping_relationship": "requires_profile",
+          "mapping_direction": "external_to_ssom",
+          "transformation_requirement": "profile_constraint",
+          "information_loss_risk": "medium",
+          "required_profile": "batch-production-context-profile",
+          "maturity": "profile_required",
+          "repo_evidence": [
+            {
+              "artifact_ref": "conformance/draft/rfc-0003/fixtures/valid/batch-profile-bundle-bioreactor-batch-and-phase.json",
+              "evidence_type": "fixture"
+            },
+            {
+              "artifact_ref": "conformance/draft/rfc-0003/validate-draft.mjs",
+              "evidence_type": "validator"
+            }
+          ],
+          "known_limitation": "Basis: public file read. No SSOM state set for batch states is registered yet.",
+          "test_fixture_refs": [
+            "conformance/draft/rfc-0003/fixtures/valid/batch-profile-bundle-bioreactor-batch-and-phase.json"
+          ]
+        }
+      ]
+    },
+    {
+      "standard_id": "isa18-iec62682",
+      "standard_label": "ISA-18.2 / IEC 62682 (management of alarm systems for the process industries)",
+      "scope_summary": "The life cycle of an alarm system and the states an alarm passes through, including the kinds of suppression an operator or a design may apply.",
+      "primary_source_refs": [
+        {
+          "source_id": "isa18-page",
+          "organization": "ISA",
+          "title": "ISA-18 series, overview page",
+          "url": "https://www.isa.org/standards-and-publications/isa-standards/isa-18-series-of-standards",
+          "note": "public_page_read; retrieved: 2026-12-03"
+        },
+        {
+          "source_id": "opcua-part9",
+          "organization": "OPC Foundation",
+          "title": "OPC UA Part 9, online reference v1.05, sections 4.8 to 4.11 and 5.8",
+          "url": "https://reference.opcfoundation.org/Core/Part9/v105/docs/",
+          "note": "public_page_read; retrieved: 2026-12-03"
+        },
+        {
+          "source_id": "isa18-text",
+          "organization": "ISA / IEC",
+          "title": "ANSI/ISA-18.2, IEC 62682",
+          "url": "https://webstore.iec.ch/en/publication/65543",
+          "note": "recalled_to_be_verified; sold text not read"
+        }
+      ],
+      "mappings": [
+        {
+          "mapping_id": "isa18-suppression-kinds",
+          "ssom_object_or_field": "alarm suppression_context.suppression_kind (C5)",
+          "external_standard_concept": "Shelving, suppression by design and out of service, as carried by OPC UA Part 9",
+          "mapping_relationship": "preserves_semantics_from",
+          "mapping_direction": "external_to_ssom",
+          "transformation_requirement": "normalization",
+          "information_loss_risk": "medium",
+          "required_profile": null,
+          "maturity": "fixture_backed",
+          "repo_evidence": [
+            {
+              "artifact_ref": "conformance/draft/rfc-0003/fixtures/valid/alarm-shelved-timed-within-longest-time.json",
+              "evidence_type": "fixture"
+            },
+            {
+              "artifact_ref": "conformance/draft/rfc-0003/fixtures/valid/alarm-suppressed-by-design-while-pump-stopped.json",
+              "evidence_type": "fixture"
+            },
+            {
+              "artifact_ref": "conformance/draft/rfc-0003/validate-draft.mjs",
+              "evidence_type": "validator"
+            }
+          ],
+          "known_limitation": "Basis: public page read. The definitions in ISA-18.2 itself were not read. The link is through OPC UA Part 9, whose section 4.8 refers to the alarm model defined in ISA 18.2.",
+          "test_fixture_refs": [
+            "conformance/draft/rfc-0003/fixtures/valid/alarm-shelved-timed-within-longest-time.json",
+            "conformance/draft/rfc-0003/fixtures/valid/alarm-suppressed-by-design-while-pump-stopped.json"
+          ]
+        },
+        {
+          "mapping_id": "isa18-alarm-states",
+          "ssom_object_or_field": "Alarm, State Transition",
+          "external_standard_concept": "The alarm state model of the standard",
+          "mapping_relationship": "preserves_semantics_from",
+          "mapping_direction": "external_to_ssom",
+          "transformation_requirement": "normalization",
+          "information_loss_risk": "medium",
+          "required_profile": null,
+          "maturity": "documented_mapping",
+          "repo_evidence": [
+            {
+              "artifact_ref": "conformance/draft/rfc-0003/fixtures/valid/alarm-shelved-timed-within-longest-time.json",
+              "evidence_type": "fixture"
+            },
+            {
+              "artifact_ref": "conformance/draft/rfc-0003/validate-draft.mjs",
+              "evidence_type": "validator"
+            }
+          ],
+          "known_limitation": "Basis: recalled, to be verified. SSOM's v0.9 crosswalk, as published with v1.0.0, claims `maps_to` with low loss and cites only a landing page. That claim is not shown.",
+          "test_fixture_refs": [
+            "conformance/draft/rfc-0003/fixtures/valid/alarm-shelved-timed-within-longest-time.json"
+          ]
+        },
+        {
+          "mapping_id": "isa18-alarm-setting-attributes",
+          "ssom_object_or_field": "signal limits: on-delay as a timed rule, clear_delay_duration, hysteresis (C5)",
+          "external_standard_concept": "Alarm attributes such as on-delay, off-delay and deadband",
+          "mapping_relationship": "preserves_semantics_from",
+          "mapping_direction": "external_to_ssom",
+          "transformation_requirement": "normalization",
+          "information_loss_risk": "medium",
+          "required_profile": null,
+          "maturity": "fixture_backed",
+          "repo_evidence": [
+            {
+              "artifact_ref": "conformance/draft/rfc-0003/fixtures/valid/signal-limits-with-hysteresis-and-clear-delay.json",
+              "evidence_type": "fixture"
+            },
+            {
+              "artifact_ref": "conformance/draft/rfc-0003/fixtures/valid/timed-rule-bundle-hot-spot-above-limit-for-ten-minutes.json",
+              "evidence_type": "fixture"
+            },
+            {
+              "artifact_ref": "conformance/draft/rfc-0003/validate-draft.mjs",
+              "evidence_type": "validator"
+            }
+          ],
+          "known_limitation": "Basis: public file read. The names come from OPC UA (OnDelay, OffDelay) and Redfish (dwell time, hysteresis); MIMOSA CCOM has corresponding concepts. The ISA terms are recalled and to be verified.",
+          "test_fixture_refs": [
+            "conformance/draft/rfc-0003/fixtures/valid/signal-limits-with-hysteresis-and-clear-delay.json",
+            "conformance/draft/rfc-0003/fixtures/valid/timed-rule-bundle-hot-spot-above-limit-for-ten-minutes.json"
+          ]
+        }
+      ]
+    },
+    {
+      "standard_id": "mimosa-ccom",
+      "standard_label": "MIMOSA CCOM and OSA-EAI (asset lifecycle information exchange)",
+      "scope_summary": "An information model for the exchange of asset lifecycle information: assets, models, the places they are installed in, measurement locations, measurements, events, health and remaining-life assessments, and a large library of reference data.",
+      "primary_source_refs": [
+        {
+          "source_id": "ccom-xsd",
+          "organization": "MIMOSA",
+          "title": "CCOM 4.0.0 schema and reference data",
+          "url": "https://www.mimosa.org/mimosa-ccom/",
+          "note": "public_file_read; sha256 over 2 files: 6ecbe0d6107ac6dcb9c585704b3c340fb5cc0a2abbb5016fcf23e3537838c455; available after accepting the MIMOSA licence agreement; retrieved: 2026-12-03"
+        },
+        {
+          "source_id": "ccom-page",
+          "organization": "MIMOSA",
+          "title": "MIMOSA CCOM page",
+          "url": "https://www.mimosa.org/mimosa-ccom/",
+          "note": "public_page_read; retrieved: 2026-12-03"
+        }
+      ],
+      "mappings": [
+        {
+          "mapping_id": "ccom-asset-segment-model",
+          "ssom_object_or_field": "Asset, Functional Location, Equipment Model, installation relationship with validity",
+          "external_standard_concept": "CCOM's concepts of an asset, the place it is installed, its model, and its installation history",
+          "mapping_relationship": "maps_to",
+          "mapping_direction": "bidirectional_semantic",
+          "transformation_requirement": "structural_transform",
+          "information_loss_risk": "low",
+          "required_profile": null,
+          "maturity": "fixture_backed",
+          "repo_evidence": [
+            {
+              "artifact_ref": "conformance/draft/rfc-0003/fixtures/valid/signal-binding-bundle-transformer-top-oil-sensor-replaced.json",
+              "evidence_type": "fixture"
+            },
+            {
+              "artifact_ref": "conformance/draft/rfc-0003/validate-draft.mjs",
+              "evidence_type": "validator"
+            }
+          ],
+          "known_limitation": "Basis: public file read. No CCOM exchange file is produced or read by this repository.",
+          "test_fixture_refs": [
+            "conformance/draft/rfc-0003/fixtures/valid/signal-binding-bundle-transformer-top-oil-sensor-replaced.json"
+          ]
+        },
+        {
+          "mapping_id": "ccom-measurement-location",
+          "ssom_object_or_field": "Signal record and source binding (C3)",
+          "external_standard_concept": "CCOM's concept of a measurement location",
+          "mapping_relationship": "maps_to",
+          "mapping_direction": "bidirectional_semantic",
+          "transformation_requirement": "structural_transform",
+          "information_loss_risk": "low",
+          "required_profile": null,
+          "maturity": "fixture_backed",
+          "repo_evidence": [
+            {
+              "artifact_ref": "conformance/draft/rfc-0003/fixtures/valid/observation-top-oil-by-signal-reference.json",
+              "evidence_type": "fixture"
+            },
+            {
+              "artifact_ref": "conformance/draft/rfc-0003/fixtures/valid/signal-binding-bundle-transformer-top-oil-sensor-replaced.json",
+              "evidence_type": "fixture"
+            },
+            {
+              "artifact_ref": "conformance/draft/rfc-0003/validate-draft.mjs",
+              "evidence_type": "validator"
+            }
+          ],
+          "known_limitation": "Basis: public file read. SSOM signal metrics are not mapped to CCOM reference data.",
+          "test_fixture_refs": [
+            "conformance/draft/rfc-0003/fixtures/valid/observation-top-oil-by-signal-reference.json",
+            "conformance/draft/rfc-0003/fixtures/valid/signal-binding-bundle-transformer-top-oil-sensor-replaced.json"
+          ]
+        },
+        {
+          "mapping_id": "ccom-measurement-kinds",
+          "ssom_object_or_field": "Observation with observation_interval and sample_series (C4)",
+          "external_standard_concept": "CCOM's concepts of a measurement and of the kinds of measured data",
+          "mapping_relationship": "maps_to",
+          "mapping_direction": "bidirectional_semantic",
+          "transformation_requirement": "structural_transform",
+          "information_loss_risk": "low",
+          "required_profile": null,
+          "maturity": "fixture_backed",
+          "repo_evidence": [
+            {
+              "artifact_ref": "conformance/draft/rfc-0003/fixtures/valid/observation-vibration-waveform-inline-sample-series.json",
+              "evidence_type": "fixture"
+            },
+            {
+              "artifact_ref": "conformance/draft/rfc-0003/fixtures/valid/observation-vibration-third-octave-band-spectrum.json",
+              "evidence_type": "fixture"
+            },
+            {
+              "artifact_ref": "conformance/draft/rfc-0003/fixtures/valid/observation-energy-interval-15-minutes.json",
+              "evidence_type": "fixture"
+            },
+            {
+              "artifact_ref": "conformance/draft/rfc-0003/validate-draft.mjs",
+              "evidence_type": "validator"
+            }
+          ],
+          "known_limitation": "Basis: public file read. SSOM method codes are not mapped one to one to CCOM's.",
+          "test_fixture_refs": [
+            "conformance/draft/rfc-0003/fixtures/valid/observation-vibration-waveform-inline-sample-series.json",
+            "conformance/draft/rfc-0003/fixtures/valid/observation-vibration-third-octave-band-spectrum.json",
+            "conformance/draft/rfc-0003/fixtures/valid/observation-energy-interval-15-minutes.json"
+          ]
+        },
+        {
+          "mapping_id": "ccom-region-limits",
+          "ssom_object_or_field": "signal limits with hysteresis and clear delay (C5)",
+          "external_standard_concept": "CCOM's concept of alarm regions on a measurement location",
+          "mapping_relationship": "maps_to",
+          "mapping_direction": "bidirectional_semantic",
+          "transformation_requirement": "normalization",
+          "information_loss_risk": "low",
+          "required_profile": null,
+          "maturity": "fixture_backed",
+          "repo_evidence": [
+            {
+              "artifact_ref": "conformance/draft/rfc-0003/fixtures/valid/signal-limits-with-hysteresis-and-clear-delay.json",
+              "evidence_type": "fixture"
+            },
+            {
+              "artifact_ref": "conformance/draft/rfc-0003/validate-draft.mjs",
+              "evidence_type": "validator"
+            }
+          ],
+          "known_limitation": "Basis: public file read. SSOM puts one hysteresis on a limit; CCOM arranges it differently.",
+          "test_fixture_refs": [
+            "conformance/draft/rfc-0003/fixtures/valid/signal-limits-with-hysteresis-and-clear-delay.json"
+          ]
+        },
+        {
+          "mapping_id": "ccom-attributes-units",
+          "ssom_object_or_field": "attribute_assertions (C6); unit registry (C1)",
+          "external_standard_concept": "CCOM's concepts of an attribute, a unit of measure and a quantity",
+          "mapping_relationship": "preserves_semantics_from",
+          "mapping_direction": "external_to_ssom",
+          "transformation_requirement": "normalization",
+          "information_loss_risk": "medium",
+          "required_profile": null,
+          "maturity": "documented_mapping",
+          "repo_evidence": [
+            {
+              "artifact_ref": "conformance/draft/rfc-0003/fixtures/valid/equipment-model-transformer-rated-attributes.json",
+              "evidence_type": "fixture"
+            },
+            {
+              "artifact_ref": "conformance/draft/rfc-0003/validate-draft.mjs",
+              "evidence_type": "validator"
+            }
+          ],
+          "known_limitation": "Basis: public file read. No term-by-term mapping of attribute types or units was made.",
+          "test_fixture_refs": [
+            "conformance/draft/rfc-0003/fixtures/valid/equipment-model-transformer-rated-attributes.json"
+          ]
+        },
+        {
+          "mapping_id": "ccom-health-prognosis",
+          "ssom_object_or_field": "Condition, Diagnostic, Prognostic, Recommendation, Derived Assertion",
+          "external_standard_concept": "CCOM's concepts of a health assessment, a remaining-life assessment and a recommendation",
+          "mapping_relationship": "maps_to",
+          "mapping_direction": "bidirectional_semantic",
+          "transformation_requirement": "structural_transform",
+          "information_loss_risk": "low",
+          "required_profile": null,
+          "maturity": "schema_backed",
+          "repo_evidence": [
+            {
+              "artifact_ref": "conformance/draft/rfc-0003/fixtures/valid/derived-assertion-with-condition-monitoring-block.json",
+              "evidence_type": "fixture"
+            },
+            {
+              "artifact_ref": "conformance/draft/rfc-0003/validate-draft.mjs",
+              "evidence_type": "validator"
+            }
+          ],
+          "known_limitation": "Basis: public file read. Existing v1.0 constructs. Not re-tested for this draft beyond the fixture named.",
+          "test_fixture_refs": [
+            "conformance/draft/rfc-0003/fixtures/valid/derived-assertion-with-condition-monitoring-block.json"
+          ]
+        }
+      ]
+    },
+    {
+      "standard_id": "osa-cbm-iso13374",
+      "standard_label": "MIMOSA OSA-CBM and ISO 13374 (condition monitoring and diagnostics: data processing)",
+      "scope_summary": "Six blocks of processing in a condition-monitoring system: data acquisition, data manipulation, state detection, health assessment, prognostic assessment, advisory generation. OSA-CBM is MIMOSA's implementation of the ISO functional specification.",
+      "primary_source_refs": [
+        {
+          "source_id": "osacbm-xsd",
+          "organization": "MIMOSA",
+          "title": "OSA-CBM 3.3.1 schemas",
+          "url": "https://www.mimosa.org/mimosa-osa-cbm/",
+          "note": "public_file_read; sha256 over 1 files: 490bc2d4e6339658f759655a7a66b9b23b71eb701fcfdc16a4eb9767523d90df; retrieved: 2026-12-03"
+        },
+        {
+          "source_id": "osacbm-page",
+          "organization": "MIMOSA",
+          "title": "MIMOSA OSA-CBM page",
+          "url": "https://www.mimosa.org/mimosa-osa-cbm/",
+          "note": "public_page_read; retrieved: 2026-12-03"
+        },
+        {
+          "source_id": "iso13374-text",
+          "organization": "ISO",
+          "title": "ISO 13374-1 to -4",
+          "url": "https://www.iso.org/standard/21832.html",
+          "note": "recalled_to_be_verified; sold text not read; page returned 403"
+        }
+      ],
+      "mappings": [
+        {
+          "mapping_id": "osacbm-six-blocks",
+          "ssom_object_or_field": "Observation (data acquisition); Derived Assertion with processing_block data_manipulation or state_detection; Condition, Diagnostic (health assessment); Prognostic (prognostic assessment); Recommendation (advisory generation)",
+          "external_standard_concept": "OSA-CBM's functional layers, one for each processing block of a condition-monitoring system",
+          "mapping_relationship": "maps_to",
+          "mapping_direction": "bidirectional_semantic",
+          "transformation_requirement": "structural_transform",
+          "information_loss_risk": "low",
+          "required_profile": null,
+          "maturity": "fixture_backed",
+          "repo_evidence": [
+            {
+              "artifact_ref": "conformance/draft/rfc-0003/fixtures/valid/derived-assertion-with-condition-monitoring-block.json",
+              "evidence_type": "fixture"
+            },
+            {
+              "artifact_ref": "conformance/draft/rfc-0003/validate-draft.mjs",
+              "evidence_type": "validator"
+            }
+          ],
+          "known_limitation": "Basis: public file read. The statement that the six blocks are those of ISO 13374 rests on MIMOSA's public page, not on the ISO text.",
+          "test_fixture_refs": [
+            "conformance/draft/rfc-0003/fixtures/valid/derived-assertion-with-condition-monitoring-block.json"
+          ]
+        },
+        {
+          "mapping_id": "osacbm-data-shapes",
+          "ssom_object_or_field": "sample_series: waveform, spectrum, band spectrum (C4)",
+          "external_standard_concept": "OSA-CBM's concepts of waveform and spectrum data",
+          "mapping_relationship": "maps_to",
+          "mapping_direction": "bidirectional_semantic",
+          "transformation_requirement": "structural_transform",
+          "information_loss_risk": "low",
+          "required_profile": null,
+          "maturity": "fixture_backed",
+          "repo_evidence": [
+            {
+              "artifact_ref": "conformance/draft/rfc-0003/fixtures/valid/observation-vibration-waveform-inline-sample-series.json",
+              "evidence_type": "fixture"
+            },
+            {
+              "artifact_ref": "conformance/draft/rfc-0003/fixtures/valid/observation-vibration-spectrum-referenced-sample-series.json",
+              "evidence_type": "fixture"
+            },
+            {
+              "artifact_ref": "conformance/draft/rfc-0003/fixtures/valid/observation-vibration-third-octave-band-spectrum.json",
+              "evidence_type": "fixture"
+            },
+            {
+              "artifact_ref": "conformance/draft/rfc-0003/validate-draft.mjs",
+              "evidence_type": "validator"
+            }
+          ],
+          "known_limitation": "Basis: public file read. A complex spectrum (magnitude and phase per line) has no SSOM fixture.",
+          "test_fixture_refs": [
+            "conformance/draft/rfc-0003/fixtures/valid/observation-vibration-waveform-inline-sample-series.json",
+            "conformance/draft/rfc-0003/fixtures/valid/observation-vibration-spectrum-referenced-sample-series.json",
+            "conformance/draft/rfc-0003/fixtures/valid/observation-vibration-third-octave-band-spectrum.json"
+          ]
+        },
+        {
+          "mapping_id": "osacbm-prognosis",
+          "ssom_object_or_field": "Prognostic",
+          "external_standard_concept": "OSA-CBM's concepts of remaining useful life and future health",
+          "mapping_relationship": "preserves_semantics_from",
+          "mapping_direction": "external_to_ssom",
+          "transformation_requirement": "structural_transform",
+          "information_loss_risk": "medium",
+          "required_profile": null,
+          "maturity": "documented_mapping",
+          "repo_evidence": [
+            {
+              "artifact_ref": "conformance/draft/rfc-0003/fixtures/valid/derived-assertion-with-condition-monitoring-block.json",
+              "evidence_type": "fixture"
+            },
+            {
+              "artifact_ref": "conformance/draft/rfc-0003/validate-draft.mjs",
+              "evidence_type": "validator"
+            }
+          ],
+          "known_limitation": "Basis: public file read. A remaining-life distribution has no SSOM fixture.",
+          "test_fixture_refs": [
+            "conformance/draft/rfc-0003/fixtures/valid/derived-assertion-with-condition-monitoring-block.json"
+          ]
+        }
+      ]
+    },
+    {
+      "standard_id": "opas",
+      "standard_label": "The Open Group O-PAS (Open Process Automation Standard)",
+      "scope_summary": "An architecture for open, interoperable process automation, described by its forum as a standard of standards. It selects existing standards (OPC UA among them, as recalled and to be verified) for its interfaces.",
+      "primary_source_refs": [
+        {
+          "source_id": "opas-page",
+          "organization": "The Open Group",
+          "title": "Open Process Automation Forum page",
+          "url": "https://www.opengroup.org/forum/open-process-automation-forum",
+          "note": "public_page_read; retrieved: 2026-12-03"
+        },
+        {
+          "source_id": "opas-text",
+          "organization": "The Open Group",
+          "title": "O-PAS Standard, parts 1 to 9",
+          "url": "https://www.opengroup.org/forum/open-process-automation-forum",
+          "note": "recalled_to_be_verified; standard text not read"
+        }
+      ],
+      "mappings": [
+        {
+          "mapping_id": "opas-through-selected-standards",
+          "ssom_object_or_field": "Signal, Observation, Alarm as mapped to OPC UA",
+          "external_standard_concept": "O-PAS connectivity and information model parts, which, as recalled and to be verified build on OPC UA",
+          "mapping_relationship": "supports_interoperability_with",
+          "mapping_direction": "projection_only",
+          "transformation_requirement": "structural_transform",
+          "information_loss_risk": "medium",
+          "required_profile": null,
+          "maturity": "documented_mapping",
+          "repo_evidence": [
+            {
+              "artifact_ref": "conformance/draft/rfc-0003/fixtures/valid/observation-top-oil-by-signal-reference.json",
+              "evidence_type": "fixture"
+            },
+            {
+              "artifact_ref": "conformance/draft/rfc-0003/validate-draft.mjs",
+              "evidence_type": "validator"
+            }
+          ],
+          "known_limitation": "Basis: recalled, to be verified. Recalled only, for what O-PAS selects. SSOM's README names O-PAS; the claim can be no stronger than conceptual alignment.",
+          "test_fixture_refs": [
+            "conformance/draft/rfc-0003/fixtures/valid/observation-top-oil-by-signal-reference.json"
+          ]
+        }
+      ]
+    },
+    {
+      "standard_id": "osdu",
+      "standard_label": "The Open Group OSDU Data Platform (energy data)",
+      "scope_summary": "A data platform standard for the energy industry with well-known schemas for wells, wellbores, seismic and, as recalled and to be verified, production and equipment reference data.",
+      "primary_source_refs": [
+        {
+          "source_id": "osdu-listing",
+          "organization": "The Open Group OSDU Forum",
+          "title": "OSDU data definitions repository, directory listing of Generated (abstract, master-data, reference-data, work-product-component and others)",
+          "url": "https://community.opengroup.org/api/v4/projects/osdu%2Fdata%2Fdata-definitions/repository/tree?path=Generated",
+          "note": "public_file_read; sha256: c441ba970c7f30f7853ca5883f2c58a231897cafcceaa2baa47b22090521980c; listing only, no schema read; retrieved: 2026-12-03"
+        },
+        {
+          "source_id": "osdu-text",
+          "organization": "The Open Group OSDU Forum",
+          "title": "OSDU well-known schemas",
+          "url": "https://osduforum.org/",
+          "note": "recalled_to_be_verified; schema content not read"
+        }
+      ],
+      "mappings": [
+        {
+          "mapping_id": "osdu-master-and-reference-data",
+          "ssom_object_or_field": "Asset Class, Equipment Model, registry terms (C10)",
+          "external_standard_concept": "OSDU master-data and reference-data schemas",
+          "mapping_relationship": "supports_interoperability_with",
+          "mapping_direction": "external_to_ssom",
+          "transformation_requirement": "structural_transform",
+          "information_loss_risk": "high",
+          "required_profile": null,
+          "maturity": "documented_mapping",
+          "repo_evidence": [
+            {
+              "artifact_ref": "conformance/draft/rfc-0003/fixtures/valid/vocabulary-growth-bundle-new-industry-quantity-kind-proposed.json",
+              "evidence_type": "fixture"
+            },
+            {
+              "artifact_ref": "conformance/draft/rfc-0003/validate-draft.mjs",
+              "evidence_type": "validator"
+            }
+          ],
+          "known_limitation": "Basis: recalled, to be verified. No OSDU schema was read.",
+          "test_fixture_refs": [
+            "conformance/draft/rfc-0003/fixtures/valid/vocabulary-growth-bundle-new-industry-quantity-kind-proposed.json"
+          ]
+        }
+      ]
+    },
+    {
+      "standard_id": "iec61850",
+      "standard_label": "IEC 61850 (communication networks and systems for power utility automation)",
+      "scope_summary": "A data model for substations and, by extension, other power plant: logical nodes, data objects, common data classes, quality bits and time stamps.",
+      "primary_source_refs": [
+        {
+          "source_id": "iec61850-text",
+          "organization": "IEC",
+          "title": "IEC 61850-7-2, -7-3, -7-4",
+          "url": "https://iec61850.dvl.iec.ch/",
+          "note": "recalled_to_be_verified; sold text not read"
+        },
+        {
+          "source_id": "cim-quality61850",
+          "organization": "sogno-platform (open-source rendering of CGMES 2.4.15)",
+          "title": "cimpy class Quality61850",
+          "url": "https://github.com/sogno-platform/cimpy",
+          "note": "public_file_read; commit: ac400d4; a third-party class library, not the IEC text; retrieved: 2026-12-03"
+        }
+      ],
+      "mappings": [
+        {
+          "mapping_id": "iec61850-quality-flags",
+          "ssom_object_or_field": "measurement_quality, quality.reasons",
+          "external_standard_concept": "Quality flags badReference, estimatorReplaced, failure, oldData, operatorBlocked, oscillatory, outOfRange, overFlow, source, suspect, test, validity",
+          "mapping_relationship": "preserves_semantics_from",
+          "mapping_direction": "external_to_ssom",
+          "transformation_requirement": "normalization",
+          "information_loss_risk": "medium",
+          "required_profile": null,
+          "maturity": "documented_mapping",
+          "repo_evidence": [
+            {
+              "artifact_ref": "conformance/draft/rfc-0003/fixtures/valid/observation-breaker-position-no-value-bad-quality.json",
+              "evidence_type": "fixture"
+            },
+            {
+              "artifact_ref": "conformance/draft/rfc-0003/validate-draft.mjs",
+              "evidence_type": "validator"
+            }
+          ],
+          "known_limitation": "Basis: public file read. The flag names were read in an open-source class library generated from the CIM, which names the class after IEC 61850. No SSOM reason codes are registered for them.",
+          "test_fixture_refs": [
+            "conformance/draft/rfc-0003/fixtures/valid/observation-breaker-position-no-value-bad-quality.json"
+          ]
+        },
+        {
+          "mapping_id": "iec61850-logical-node-naming",
+          "ssom_object_or_field": "Signal source binding (C3), signal metric",
+          "external_standard_concept": "Logical node and data object names, for example a measurement node and its data objects",
+          "mapping_relationship": "requires_profile",
+          "mapping_direction": "external_to_ssom",
+          "transformation_requirement": "profile_constraint",
+          "information_loss_risk": "medium",
+          "required_profile": "electric-power-naming-profile",
+          "maturity": "profile_required",
+          "repo_evidence": [
+            {
+              "artifact_ref": "conformance/draft/rfc-0003/fixtures/valid/signal-binding-bundle-transformer-top-oil-sensor-replaced.json",
+              "evidence_type": "fixture"
+            },
+            {
+              "artifact_ref": "conformance/draft/rfc-0003/validate-draft.mjs",
+              "evidence_type": "validator"
+            }
+          ],
+          "known_limitation": "Basis: recalled, to be verified. An electric-power profile would register the names.",
+          "test_fixture_refs": [
+            "conformance/draft/rfc-0003/fixtures/valid/signal-binding-bundle-transformer-top-oil-sensor-replaced.json"
+          ]
+        }
+      ]
+    },
+    {
+      "standard_id": "iec-cim",
+      "standard_label": "IEC CIM (IEC 61970 and IEC 61968: common information model for electric power)",
+      "scope_summary": "A model of the electric network and its equipment, with measurements, measurement values and their quality, limits, controls and a global identifier for every object.",
+      "primary_source_refs": [
+        {
+          "source_id": "cimpy",
+          "organization": "sogno-platform (open-source rendering of CGMES 2.4.15)",
+          "title": "cimpy cgmes_v2_4_15 classes",
+          "url": "https://github.com/sogno-platform/cimpy",
+          "note": "public_file_read; commit: ac400d4; a third-party class library, not the IEC text; retrieved: 2026-12-03"
+        },
+        {
+          "source_id": "iec61970-text",
+          "organization": "IEC",
+          "title": "IEC 61970-301, IEC 61968-11",
+          "url": "https://webstore.iec.ch/en/publication/62698",
+          "note": "recalled_to_be_verified; sold text not read"
+        }
+      ],
+      "mappings": [
+        {
+          "mapping_id": "cim-identity",
+          "ssom_object_or_field": "identity.identifier_assignments with role cim_mrid (C3)",
+          "external_standard_concept": "IdentifiedObject.mRID",
+          "mapping_relationship": "maps_to",
+          "mapping_direction": "bidirectional_semantic",
+          "transformation_requirement": "none",
+          "information_loss_risk": "none",
+          "required_profile": null,
+          "maturity": "schema_backed",
+          "repo_evidence": [
+            {
+              "artifact_ref": "conformance/draft/rfc-0003/fixtures/valid/equipment-model-nameplate-attributes-with-dictionary-references.json",
+              "evidence_type": "fixture"
+            },
+            {
+              "artifact_ref": "conformance/draft/rfc-0003/validate-draft.mjs",
+              "evidence_type": "validator"
+            }
+          ],
+          "known_limitation": "Basis: public file read. The role is in the schema. No fixture carries an mRID yet.",
+          "test_fixture_refs": [
+            "conformance/draft/rfc-0003/fixtures/valid/equipment-model-nameplate-attributes-with-dictionary-references.json"
+          ]
+        },
+        {
+          "mapping_id": "cim-measurement",
+          "ssom_object_or_field": "Signal (C3) with value kind (C2); Observation",
+          "external_standard_concept": "Measurement (measurementType, phases, unitSymbol, unitMultiplier) with subclasses Analog, Discrete, Accumulator; AnalogValue, AccumulatorValue; MeasurementValueSource, MeasurementValueQuality",
+          "mapping_relationship": "maps_to",
+          "mapping_direction": "bidirectional_semantic",
+          "transformation_requirement": "structural_transform",
+          "information_loss_risk": "low",
+          "required_profile": null,
+          "maturity": "fixture_backed",
+          "repo_evidence": [
+            {
+              "artifact_ref": "conformance/draft/rfc-0003/fixtures/valid/observation-top-oil-by-signal-reference.json",
+              "evidence_type": "fixture"
+            },
+            {
+              "artifact_ref": "conformance/draft/rfc-0003/fixtures/valid/signal-behaviour-bundle-energy-register-rollover.json",
+              "evidence_type": "fixture"
+            },
+            {
+              "artifact_ref": "conformance/draft/rfc-0003/validate-draft.mjs",
+              "evidence_type": "validator"
+            }
+          ],
+          "known_limitation": "Basis: public file read. CIM states a unit as a symbol and a multiplier. SSOM states one unit code.",
+          "test_fixture_refs": [
+            "conformance/draft/rfc-0003/fixtures/valid/observation-top-oil-by-signal-reference.json",
+            "conformance/draft/rfc-0003/fixtures/valid/signal-behaviour-bundle-energy-register-rollover.json"
+          ]
+        },
+        {
+          "mapping_id": "cim-limits",
+          "ssom_object_or_field": "signal limits (C5)",
+          "external_standard_concept": "AnalogLimit, AnalogLimitSet; OperationalLimit, OperationalLimitSet, OperationalLimitType (acceptableDuration, direction, limitType)",
+          "mapping_relationship": "maps_to",
+          "mapping_direction": "bidirectional_semantic",
+          "transformation_requirement": "normalization",
+          "information_loss_risk": "low",
+          "required_profile": null,
+          "maturity": "fixture_backed",
+          "repo_evidence": [
+            {
+              "artifact_ref": "conformance/draft/rfc-0003/fixtures/valid/signal-limits-warning-and-breach-with-succession.json",
+              "evidence_type": "fixture"
+            },
+            {
+              "artifact_ref": "conformance/draft/rfc-0003/fixtures/valid/timed-rule-bundle-hot-spot-above-limit-for-ten-minutes.json",
+              "evidence_type": "fixture"
+            },
+            {
+              "artifact_ref": "conformance/draft/rfc-0003/validate-draft.mjs",
+              "evidence_type": "validator"
+            }
+          ],
+          "known_limitation": "Basis: public file read. A limit with an acceptable duration is close to an SSOM timed rule. No conversion fixture exists.",
+          "test_fixture_refs": [
+            "conformance/draft/rfc-0003/fixtures/valid/signal-limits-warning-and-breach-with-succession.json",
+            "conformance/draft/rfc-0003/fixtures/valid/timed-rule-bundle-hot-spot-above-limit-for-ten-minutes.json"
+          ]
+        },
+        {
+          "mapping_id": "cim-controls",
+          "ssom_object_or_field": "Observation with signal role command or setpoint (C2)",
+          "external_standard_concept": "Control, Command, SetPoint",
+          "mapping_relationship": "preserves_semantics_from",
+          "mapping_direction": "external_to_ssom",
+          "transformation_requirement": "structural_transform",
+          "information_loss_risk": "low",
+          "required_profile": null,
+          "maturity": "fixture_backed",
+          "repo_evidence": [
+            {
+              "artifact_ref": "conformance/draft/rfc-0003/fixtures/valid/observation-pump-run-command-series.json",
+              "evidence_type": "fixture"
+            },
+            {
+              "artifact_ref": "conformance/draft/rfc-0003/fixtures/valid/observation-pump-speed-setpoint-series.json",
+              "evidence_type": "fixture"
+            },
+            {
+              "artifact_ref": "conformance/draft/rfc-0003/validate-draft.mjs",
+              "evidence_type": "validator"
+            }
+          ],
+          "known_limitation": "Basis: public file read. SSOM stores what was commanded. It issues nothing.",
+          "test_fixture_refs": [
+            "conformance/draft/rfc-0003/fixtures/valid/observation-pump-run-command-series.json",
+            "conformance/draft/rfc-0003/fixtures/valid/observation-pump-speed-setpoint-series.json"
+          ]
+        }
+      ]
+    },
+    {
+      "standard_id": "iso15926-cfihos",
+      "standard_label": "ISO 15926 (lifecycle data for process plants), its reference data library, and CFIHOS",
+      "scope_summary": "A data model and a reference data library for process-plant equipment classes and properties. CFIHOS is an industry handover specification with its own reference data library that builds on the same idea.",
+      "primary_source_refs": [
+        {
+          "source_id": "cfihos-page",
+          "organization": "IOGP JIP36 CFIHOS",
+          "title": "CFIHOS page",
+          "url": "https://www.jip36-cfihos.org/",
+          "note": "public_page_read; retrieved: 2026-12-03"
+        },
+        {
+          "source_id": "pca-page",
+          "organization": "POSC Caesar Association",
+          "title": "POSC Caesar page",
+          "url": "https://www.posccaesar.org/",
+          "note": "public_page_read; retrieved: 2026-12-03"
+        },
+        {
+          "source_id": "iso15926-text",
+          "organization": "ISO",
+          "title": "ISO 15926-2, -4",
+          "url": "https://www.iso.org/standard/29557.html",
+          "note": "recalled_to_be_verified; sold text not read; page returned 403"
+        }
+      ],
+      "mappings": [
+        {
+          "mapping_id": "iso15926-class-and-property",
+          "ssom_object_or_field": "Asset Class, Equipment Model, attribute_assertions.dictionary_reference with scheme cfihos or other (C6)",
+          "external_standard_concept": "Equipment classes and property definitions of the reference data libraries",
+          "mapping_relationship": "supports_interoperability_with",
+          "mapping_direction": "external_to_ssom",
+          "transformation_requirement": "normalization",
+          "information_loss_risk": "medium",
+          "required_profile": null,
+          "maturity": "schema_backed",
+          "repo_evidence": [
+            {
+              "artifact_ref": "conformance/draft/rfc-0003/fixtures/valid/equipment-model-nameplate-attributes-with-dictionary-references.json",
+              "evidence_type": "fixture"
+            },
+            {
+              "artifact_ref": "conformance/draft/rfc-0003/validate-draft.mjs",
+              "evidence_type": "validator"
+            }
+          ],
+          "known_limitation": "Basis: public page read. No class or property of either library was read or mapped.",
+          "test_fixture_refs": [
+            "conformance/draft/rfc-0003/fixtures/valid/equipment-model-nameplate-attributes-with-dictionary-references.json"
+          ]
+        }
+      ]
+    },
+    {
+      "standard_id": "iso14224",
+      "standard_label": "ISO 14224 (collection and exchange of reliability and maintenance data for equipment, petroleum and gas industries)",
+      "scope_summary": "As recalled, to be verified: an equipment taxonomy with class boundaries, and code lists for failure modes, failure mechanisms, failure causes, detection methods and maintenance activities.",
+      "primary_source_refs": [
+        {
+          "source_id": "iso14224-text",
+          "organization": "ISO",
+          "title": "ISO 14224:2016",
+          "url": "https://www.iso.org/standard/64076.html",
+          "note": "recalled_to_be_verified; sold text not read; page returned 403"
+        }
+      ],
+      "mappings": [
+        {
+          "mapping_id": "iso14224-failure-codes",
+          "ssom_object_or_field": "Failure Mode, Failure Mechanism, Failure Cause, Failure Event, Work Execution, Work Outcome",
+          "external_standard_concept": "Failure mode, mechanism and cause code lists; maintenance activity codes; equipment class boundaries",
+          "mapping_relationship": "preserves_semantics_from",
+          "mapping_direction": "external_to_ssom",
+          "transformation_requirement": "normalization",
+          "information_loss_risk": "medium",
+          "required_profile": null,
+          "maturity": "documented_mapping",
+          "repo_evidence": [
+            {
+              "artifact_ref": "conformance/fixtures/v0.7/valid/reliability-bundle-motor-bearing-degradation.json",
+              "evidence_type": "fixture"
+            },
+            {
+              "artifact_ref": "conformance/draft/rfc-0003/validate-draft.mjs",
+              "evidence_type": "validator"
+            }
+          ],
+          "known_limitation": "Basis: recalled, to be verified. SSOM's v0.9 crosswalk, as published with v1.0.0, claims `maps_to`, low loss, fixture backed, and cites one ISO address. No fixture in the repository carries an ISO 14224 code. The claim is not shown.",
+          "test_fixture_refs": [
+            "conformance/fixtures/v0.7/valid/reliability-bundle-motor-bearing-degradation.json"
+          ]
+        }
+      ]
+    },
+    {
+      "standard_id": "iec61360-eclass",
+      "standard_label": "IEC 61360 / IEC CDD (common data dictionary), ECLASS, and the identifier form IRDI",
+      "scope_summary": "Dictionaries of product classes and properties, each with a global identifier (IRDI), a definition, a data type and a unit. ECLASS is a cross-industry product classification that uses the same identifier form.",
+      "primary_source_refs": [
+        {
+          "source_id": "idta-nameplate",
+          "organization": "Industrial Digital Twin Association",
+          "title": "Submodel template Digital Nameplate 3.0.2 (IRDIs in use)",
+          "url": "https://github.com/admin-shell-io/submodel-templates",
+          "note": "public_file_read; commit: 5285185; CC BY 4.0; retrieved: 2026-12-03"
+        },
+        {
+          "source_id": "eclass-page",
+          "organization": "ECLASS e.V.",
+          "title": "ECLASS standard, introduction page",
+          "url": "https://eclass.eu/en/eclass-standard/introduction",
+          "note": "public_page_read; retrieved: 2026-12-03"
+        },
+        {
+          "source_id": "iec61360-text",
+          "organization": "IEC / ISO",
+          "title": "IEC 61360-1, ISO/IEC 11179-6, ISO 29002-5",
+          "url": "https://cdd.iec.ch/",
+          "note": "recalled_to_be_verified; identifier structure is recalled and to be verified; CDD site returned an empty page"
+        }
+      ],
+      "mappings": [
+        {
+          "mapping_id": "irdi-on-attribute",
+          "ssom_object_or_field": "attribute_assertions[].dictionary_reference {scheme: irdi, identifier, dictionary_version} (C6)",
+          "external_standard_concept": "IRDI of a property: registration authority, item code and version",
+          "mapping_relationship": "maps_to",
+          "mapping_direction": "bidirectional_semantic",
+          "transformation_requirement": "none",
+          "information_loss_risk": "low",
+          "required_profile": null,
+          "maturity": "fixture_backed",
+          "repo_evidence": [
+            {
+              "artifact_ref": "conformance/draft/rfc-0003/fixtures/valid/equipment-model-nameplate-attributes-with-dictionary-references.json",
+              "evidence_type": "fixture"
+            },
+            {
+              "artifact_ref": "conformance/draft/rfc-0003/validate-draft.mjs",
+              "evidence_type": "validator"
+            }
+          ],
+          "known_limitation": "Basis: public file read. The validator checks the shape of an IRDI with a pattern written from recollection of the identifier structure. It does not check that the identifier exists in a dictionary.",
+          "test_fixture_refs": [
+            "conformance/draft/rfc-0003/fixtures/valid/equipment-model-nameplate-attributes-with-dictionary-references.json"
+          ]
+        },
+        {
+          "mapping_id": "eclass-class-of-product",
+          "ssom_object_or_field": "Asset Class class_scheme and class_code",
+          "external_standard_concept": "ECLASS classification class of a product",
+          "mapping_relationship": "supports_interoperability_with",
+          "mapping_direction": "external_to_ssom",
+          "transformation_requirement": "normalization",
+          "information_loss_risk": "medium",
+          "required_profile": null,
+          "maturity": "documented_mapping",
+          "repo_evidence": [
+            {
+              "artifact_ref": "conformance/draft/rfc-0003/fixtures/valid/equipment-model-nameplate-attributes-with-dictionary-references.json",
+              "evidence_type": "fixture"
+            },
+            {
+              "artifact_ref": "conformance/draft/rfc-0003/validate-draft.mjs",
+              "evidence_type": "validator"
+            }
+          ],
+          "known_limitation": "Basis: public page read. No ECLASS class was read. ECLASS content needs a licence.",
+          "test_fixture_refs": [
+            "conformance/draft/rfc-0003/fixtures/valid/equipment-model-nameplate-attributes-with-dictionary-references.json"
+          ]
+        }
+      ]
+    },
+    {
+      "standard_id": "aas-iec63278",
+      "standard_label": "Asset Administration Shell (IEC 63278) and IDTA submodel templates",
+      "scope_summary": "A standard digital representation of an asset as a shell with submodels. The IDTA publishes submodel templates such as the Digital Nameplate and Technical Data, whose properties carry dictionary identifiers.",
+      "primary_source_refs": [
+        {
+          "source_id": "idta-nameplate",
+          "organization": "Industrial Digital Twin Association",
+          "title": "Submodel template Digital Nameplate 3.0.2",
+          "url": "https://github.com/admin-shell-io/submodel-templates",
+          "note": "public_file_read; commit: 5285185; CC BY 4.0; retrieved: 2026-12-03"
+        },
+        {
+          "source_id": "idta-specs-page",
+          "organization": "Industrial Digital Twin Association",
+          "title": "AAS specifications page",
+          "url": "https://industrialdigitaltwin.org/en/content-hub/aasspecifications",
+          "note": "public_page_read; retrieved: 2026-12-03"
+        },
+        {
+          "source_id": "iec63278-text",
+          "organization": "IEC",
+          "title": "IEC 63278-1",
+          "url": "https://webstore.iec.ch/en/publication/65628",
+          "note": "recalled_to_be_verified; sold text not read"
+        }
+      ],
+      "mappings": [
+        {
+          "mapping_id": "aas-digital-nameplate",
+          "ssom_object_or_field": "Equipment Model and Asset attribute_assertions with dictionary references (C6)",
+          "external_standard_concept": "Digital Nameplate: ManufacturerName, ManufacturerProductDesignation, ManufacturerProductFamily, ManufacturerProductType, OrderCodeOfManufacturer, SerialNumber, YearOfConstruction, DateOfManufacture, HardwareVersion, FirmwareVersion, SoftwareVersion, CountryOfOrigin",
+          "mapping_relationship": "maps_to",
+          "mapping_direction": "bidirectional_semantic",
+          "transformation_requirement": "structural_transform",
+          "information_loss_risk": "low",
+          "required_profile": null,
+          "maturity": "fixture_backed",
+          "repo_evidence": [
+            {
+              "artifact_ref": "conformance/draft/rfc-0003/fixtures/valid/equipment-model-nameplate-attributes-with-dictionary-references.json",
+              "evidence_type": "fixture"
+            },
+            {
+              "artifact_ref": "conformance/draft/rfc-0003/validate-draft.mjs",
+              "evidence_type": "validator"
+            }
+          ],
+          "known_limitation": "Basis: public file read. The nameplate also carries an address and markings. Under the origin-free profile (P6) the serial number and the address are not released.",
+          "test_fixture_refs": [
+            "conformance/draft/rfc-0003/fixtures/valid/equipment-model-nameplate-attributes-with-dictionary-references.json"
+          ]
+        },
+        {
+          "mapping_id": "aas-global-asset-id",
+          "ssom_object_or_field": "identity.identifier_assignments with role aas_global_asset_id (C3)",
+          "external_standard_concept": "AssetInformation globalAssetId",
+          "mapping_relationship": "maps_to",
+          "mapping_direction": "bidirectional_semantic",
+          "transformation_requirement": "none",
+          "information_loss_risk": "none",
+          "required_profile": null,
+          "maturity": "schema_backed",
+          "repo_evidence": [
+            {
+              "artifact_ref": "conformance/draft/rfc-0003/fixtures/valid/equipment-model-nameplate-attributes-with-dictionary-references.json",
+              "evidence_type": "fixture"
+            },
+            {
+              "artifact_ref": "conformance/draft/rfc-0003/validate-draft.mjs",
+              "evidence_type": "validator"
+            }
+          ],
+          "known_limitation": "Basis: public file read. The role is in the schema. No fixture carries one yet.",
+          "test_fixture_refs": [
+            "conformance/draft/rfc-0003/fixtures/valid/equipment-model-nameplate-attributes-with-dictionary-references.json"
+          ]
+        }
+      ]
+    },
+    {
+      "standard_id": "haystack",
+      "standard_label": "Project Haystack (tagging for building and energy data)",
+      "scope_summary": "A public tag vocabulary for sites, equipment and points in buildings, with units, point kinds and current-value and history tags.",
+      "primary_source_refs": [
+        {
+          "source_id": "haystack-defs",
+          "organization": "Project Haystack",
+          "title": "defs.json",
+          "url": "https://project-haystack.org/download/defs.json",
+          "note": "public_file_read; sha256: e4064cc9f72a3c83650c0d1cc37ca3922bc5e4a16ef20f221712e1fca124956c; retrieved: 2026-12-03"
+        },
+        {
+          "source_id": "haystack-home",
+          "organization": "Project Haystack",
+          "title": "Project Haystack home page",
+          "url": "https://project-haystack.org/",
+          "note": "public_page_read; retrieved: 2026-12-03"
+        }
+      ],
+      "mappings": [
+        {
+          "mapping_id": "haystack-point-role-kind",
+          "ssom_object_or_field": "signal role and value_kind (C2); state_set",
+          "external_standard_concept": "point with sensor, cmd or sp; kind; enum; unit; minVal, maxVal",
+          "mapping_relationship": "maps_to",
+          "mapping_direction": "bidirectional_semantic",
+          "transformation_requirement": "normalization",
+          "information_loss_risk": "low",
+          "required_profile": null,
+          "maturity": "fixture_backed",
+          "repo_evidence": [
+            {
+              "artifact_ref": "conformance/draft/rfc-0003/fixtures/valid/observation-pump-run-command-series.json",
+              "evidence_type": "fixture"
+            },
+            {
+              "artifact_ref": "conformance/draft/rfc-0003/fixtures/valid/observation-pump-speed-setpoint-series.json",
+              "evidence_type": "fixture"
+            },
+            {
+              "artifact_ref": "conformance/draft/rfc-0003/fixtures/valid/observation-breaker-position-enumerated-state.json",
+              "evidence_type": "fixture"
+            },
+            {
+              "artifact_ref": "conformance/draft/rfc-0003/validate-draft.mjs",
+              "evidence_type": "validator"
+            }
+          ],
+          "known_limitation": "Basis: public file read. Haystack unit names are its own list and were not mapped to UCUM.",
+          "test_fixture_refs": [
+            "conformance/draft/rfc-0003/fixtures/valid/observation-pump-run-command-series.json",
+            "conformance/draft/rfc-0003/fixtures/valid/observation-pump-speed-setpoint-series.json",
+            "conformance/draft/rfc-0003/fixtures/valid/observation-breaker-position-enumerated-state.json"
+          ]
+        },
+        {
+          "mapping_id": "haystack-refs",
+          "ssom_object_or_field": "Signal subject, Functional Location, relationships",
+          "external_standard_concept": "equipRef, siteRef, spaceRef; site, equip, space",
+          "mapping_relationship": "maps_to",
+          "mapping_direction": "bidirectional_semantic",
+          "transformation_requirement": "structural_transform",
+          "information_loss_risk": "low",
+          "required_profile": null,
+          "maturity": "documented_mapping",
+          "repo_evidence": [
+            {
+              "artifact_ref": "conformance/draft/rfc-0003/fixtures/valid/signal-binding-bundle-transformer-top-oil-sensor-replaced.json",
+              "evidence_type": "fixture"
+            },
+            {
+              "artifact_ref": "conformance/draft/rfc-0003/validate-draft.mjs",
+              "evidence_type": "validator"
+            }
+          ],
+          "known_limitation": "Basis: public file read. No Haystack grid is read or written by the repository.",
+          "test_fixture_refs": [
+            "conformance/draft/rfc-0003/fixtures/valid/signal-binding-bundle-transformer-top-oil-sensor-replaced.json"
+          ]
+        },
+        {
+          "mapping_id": "haystack-location-tags",
+          "ssom_object_or_field": "position profile (P2); never in an origin-free release (P6)",
+          "external_standard_concept": "geoCoord, geoAddr, tz, weatherStationRef",
+          "mapping_relationship": "requires_profile",
+          "mapping_direction": "external_to_ssom",
+          "transformation_requirement": "profile_constraint",
+          "information_loss_risk": "low",
+          "required_profile": "mobile-asset-geographic-position-profile",
+          "maturity": "profile_required",
+          "repo_evidence": [
+            {
+              "artifact_ref": "conformance/draft/rfc-0003/fixtures/valid/position-profile-observation-haul-truck-fix.json",
+              "evidence_type": "fixture"
+            },
+            {
+              "artifact_ref": "conformance/draft/rfc-0003/validate-draft.mjs",
+              "evidence_type": "validator"
+            }
+          ],
+          "known_limitation": "Basis: public file read. These tags locate a site, so none of them is released under the origin-free profile (P6).",
+          "test_fixture_refs": [
+            "conformance/draft/rfc-0003/fixtures/valid/position-profile-observation-haul-truck-fix.json"
+          ]
+        }
+      ]
+    },
+    {
+      "standard_id": "brick",
+      "standard_label": "Brick Schema (and ASHRAE Standard 223P, as recalled and to be verified)",
+      "scope_summary": "A public ontology of building equipment, locations and points, with classes for sensors, setpoints, commands, alarms, statuses and parameters, and relations such as has-point, is-part-of and feeds. Brick uses QUDT for units.",
+      "primary_source_refs": [
+        {
+          "source_id": "brick-ttl",
+          "organization": "Brick Consortium",
+          "title": "Brick.ttl, version 1.4.0",
+          "url": "https://brickschema.org/schema/1.4/Brick.ttl",
+          "note": "public_file_read; sha256: c4a9a35355da6be158123f5dced3a7ad0714d3a2cab51c6a80c4720c3c8d28f0; retrieved: 2026-12-03"
+        },
+        {
+          "source_id": "ashrae-223p",
+          "organization": "ASHRAE",
+          "title": "Standard 223P",
+          "url": "https://www.ashrae.org/technical-resources/bookstore/bacnet",
+          "note": "recalled_to_be_verified; page returned 403"
+        }
+      ],
+      "mappings": [
+        {
+          "mapping_id": "brick-point-classes",
+          "ssom_object_or_field": "signal role (C2)",
+          "external_standard_concept": "brick:Point with subclasses Sensor, Setpoint, Command, Alarm, Status, Parameter",
+          "mapping_relationship": "maps_to",
+          "mapping_direction": "bidirectional_semantic",
+          "transformation_requirement": "normalization",
+          "information_loss_risk": "low",
+          "required_profile": null,
+          "maturity": "documented_mapping",
+          "repo_evidence": [
+            {
+              "artifact_ref": "conformance/draft/rfc-0003/fixtures/valid/observation-pump-speed-setpoint-series.json",
+              "evidence_type": "fixture"
+            },
+            {
+              "artifact_ref": "conformance/draft/rfc-0003/validate-draft.mjs",
+              "evidence_type": "validator"
+            }
+          ],
+          "known_limitation": "Basis: public file read. SSOM signal roles were not compared one by one with Brick classes.",
+          "test_fixture_refs": [
+            "conformance/draft/rfc-0003/fixtures/valid/observation-pump-speed-setpoint-series.json"
+          ]
+        },
+        {
+          "mapping_id": "brick-relations",
+          "ssom_object_or_field": "relationships contains, is_part_of, feeds, measures",
+          "external_standard_concept": "brick:hasPoint, brick:isPartOf, brick:feeds, brick:hasLocation",
+          "mapping_relationship": "maps_to",
+          "mapping_direction": "bidirectional_semantic",
+          "transformation_requirement": "none",
+          "information_loss_risk": "low",
+          "required_profile": null,
+          "maturity": "documented_mapping",
+          "repo_evidence": [
+            {
+              "artifact_ref": "conformance/draft/rfc-0003/fixtures/valid/signal-binding-bundle-transformer-top-oil-sensor-replaced.json",
+              "evidence_type": "fixture"
+            },
+            {
+              "artifact_ref": "conformance/draft/rfc-0003/validate-draft.mjs",
+              "evidence_type": "validator"
+            }
+          ],
+          "known_limitation": "Basis: public file read. No conversion fixture exists.",
+          "test_fixture_refs": [
+            "conformance/draft/rfc-0003/fixtures/valid/signal-binding-bundle-transformer-top-oil-sensor-replaced.json"
+          ]
+        },
+        {
+          "mapping_id": "brick-units",
+          "ssom_object_or_field": "unit registry references to QUDT (C1)",
+          "external_standard_concept": "brick:hasUnit pointing to a QUDT unit, brick:hasQuantity",
+          "mapping_relationship": "maps_to",
+          "mapping_direction": "bidirectional_semantic",
+          "transformation_requirement": "none",
+          "information_loss_risk": "none",
+          "required_profile": null,
+          "maturity": "fixture_backed",
+          "repo_evidence": [
+            {
+              "artifact_ref": "conformance/draft/rfc-0003/fixtures/valid/unit-registry-extract-pressure-and-length.json",
+              "evidence_type": "fixture"
+            },
+            {
+              "artifact_ref": "conformance/draft/rfc-0003/validate-draft.mjs",
+              "evidence_type": "validator"
+            }
+          ],
+          "known_limitation": "Basis: public file read. Both sides point to QUDT, so the join needs no table.",
+          "test_fixture_refs": [
+            "conformance/draft/rfc-0003/fixtures/valid/unit-registry-extract-pressure-and-length.json"
+          ]
+        }
+      ]
+    },
+    {
+      "standard_id": "sparkplug",
+      "standard_label": "Eclipse Sparkplug B",
+      "scope_summary": "A message format and session rules for MQTT in industry: births and deaths, metrics with a name, alias, data type, time stamp and flags, and free property sets.",
+      "primary_source_refs": [
+        {
+          "source_id": "sparkplug-proto",
+          "organization": "Eclipse Foundation (Tahu project)",
+          "title": "sparkplug_b.proto",
+          "url": "https://raw.githubusercontent.com/eclipse-tahu/tahu/master/sparkplug_b/sparkplug_b.proto",
+          "note": "public_file_read; sha256: 4432c5c483b7fb9732d0594c98a2e97dca5e517e39c5374a8b918d837f0b4a19; retrieved: 2026-12-03"
+        },
+        {
+          "source_id": "sparkplug-spec",
+          "organization": "Eclipse Foundation",
+          "title": "Sparkplug specification source, chapters 4 and 6",
+          "url": "https://github.com/eclipse-sparkplug/sparkplug",
+          "note": "public_file_read; commit: e45b610; retrieved: 2026-12-03"
+        }
+      ],
+      "mappings": [
+        {
+          "mapping_id": "sparkplug-metric",
+          "ssom_object_or_field": "Observation with source binding (C3)",
+          "external_standard_concept": "Metric: name, alias, timestamp, datatype, is_historical, is_transient, is_null, properties",
+          "mapping_relationship": "preserves_semantics_from",
+          "mapping_direction": "external_to_ssom",
+          "transformation_requirement": "structural_transform",
+          "information_loss_risk": "low",
+          "required_profile": null,
+          "maturity": "fixture_backed",
+          "repo_evidence": [
+            {
+              "artifact_ref": "conformance/draft/rfc-0003/fixtures/valid/signal-binding-bundle-source-point-not-yet-identified.json",
+              "evidence_type": "fixture"
+            },
+            {
+              "artifact_ref": "conformance/draft/rfc-0003/fixtures/valid/observation-breaker-position-no-value-bad-quality.json",
+              "evidence_type": "fixture"
+            },
+            {
+              "artifact_ref": "conformance/draft/rfc-0003/validate-draft.mjs",
+              "evidence_type": "validator"
+            }
+          ],
+          "known_limitation": "Basis: public file read. is_historical maps to a replayed delivery; is_null to a reading with no value.",
+          "test_fixture_refs": [
+            "conformance/draft/rfc-0003/fixtures/valid/signal-binding-bundle-source-point-not-yet-identified.json",
+            "conformance/draft/rfc-0003/fixtures/valid/observation-breaker-position-no-value-bad-quality.json"
+          ]
+        },
+        {
+          "mapping_id": "sparkplug-no-unit",
+          "ssom_object_or_field": "original_measurement.source_unit_state not_stated (C8)",
+          "external_standard_concept": "No unit field in the payload; a unit may sit in a free property",
+          "mapping_relationship": "extends",
+          "mapping_direction": "external_to_ssom",
+          "transformation_requirement": "normalization",
+          "information_loss_risk": "none",
+          "required_profile": null,
+          "maturity": "fixture_backed",
+          "repo_evidence": [
+            {
+              "artifact_ref": "conformance/draft/rfc-0003/fixtures/valid/observation-modbus-register-unit-not-stated.json",
+              "evidence_type": "fixture"
+            },
+            {
+              "artifact_ref": "conformance/draft/rfc-0003/fixtures/valid/vocabulary-growth-bundle-vendor-register-without-unit.json",
+              "evidence_type": "fixture"
+            },
+            {
+              "artifact_ref": "conformance/draft/rfc-0003/validate-draft.mjs",
+              "evidence_type": "validator"
+            }
+          ],
+          "known_limitation": "Basis: public file read. A property named engUnit is a common habit and not part of the payload definition read.",
+          "test_fixture_refs": [
+            "conformance/draft/rfc-0003/fixtures/valid/observation-modbus-register-unit-not-stated.json",
+            "conformance/draft/rfc-0003/fixtures/valid/vocabulary-growth-bundle-vendor-register-without-unit.json"
+          ]
+        },
+        {
+          "mapping_id": "sparkplug-quality",
+          "ssom_object_or_field": "quality.status",
+          "external_standard_concept": "Quality property: 0 bad, 192 good, 500 stale",
+          "mapping_relationship": "maps_to",
+          "mapping_direction": "external_to_ssom",
+          "transformation_requirement": "normalization",
+          "information_loss_risk": "low",
+          "required_profile": null,
+          "maturity": "documented_mapping",
+          "repo_evidence": [
+            {
+              "artifact_ref": "conformance/draft/rfc-0003/fixtures/valid/observation-breaker-position-no-value-bad-quality.json",
+              "evidence_type": "fixture"
+            },
+            {
+              "artifact_ref": "conformance/draft/rfc-0003/validate-draft.mjs",
+              "evidence_type": "validator"
+            }
+          ],
+          "known_limitation": "Basis: public file read. Sparkplug B defines this one optional quality property with three values.",
+          "test_fixture_refs": [
+            "conformance/draft/rfc-0003/fixtures/valid/observation-breaker-position-no-value-bad-quality.json"
+          ]
+        },
+        {
+          "mapping_id": "sparkplug-session",
+          "ssom_object_or_field": "data completeness profile (P3)",
+          "external_standard_concept": "Birth and death certificates, sequence numbers",
+          "mapping_relationship": "requires_profile",
+          "mapping_direction": "external_to_ssom",
+          "transformation_requirement": "profile_constraint",
+          "information_loss_risk": "medium",
+          "required_profile": "data-completeness-profile",
+          "maturity": "profile_required",
+          "repo_evidence": [
+            {
+              "artifact_ref": "conformance/draft/rfc-0003/fixtures/valid/data-completeness-bundle-96-of-96.json",
+              "evidence_type": "fixture"
+            },
+            {
+              "artifact_ref": "conformance/draft/rfc-0003/validate-draft.mjs",
+              "evidence_type": "validator"
+            }
+          ],
+          "known_limitation": "Basis: public file read. Session state is transport. SSOM records only what it implies for completeness.",
+          "test_fixture_refs": [
+            "conformance/draft/rfc-0003/fixtures/valid/data-completeness-bundle-96-of-96.json"
+          ]
+        }
+      ]
+    },
+    {
+      "standard_id": "sosa-sensorthings",
+      "standard_label": "W3C SOSA/SSN and OGC SensorThings (with OGC WaterML by its public page)",
+      "scope_summary": "A public ontology and a public API model for sensors and observations: the thing, the sensor, the observed property, the feature of interest, the observation with its phenomenon time and result time, and actuation.",
+      "primary_source_refs": [
+        {
+          "source_id": "sosa-ttl",
+          "organization": "W3C",
+          "title": "sosa.ttl",
+          "url": "https://www.w3.org/ns/sosa/",
+          "note": "public_file_read; sha256: c70b0d1c843c0047e4c98e0a89392e46a05752ff6365bda7f7f55303905a0392; retrieved: 2026-12-03"
+        },
+        {
+          "source_id": "sensorthings",
+          "organization": "Open Geospatial Consortium",
+          "title": "SensorThings API Part 1: Sensing",
+          "url": "https://docs.ogc.org/is/18-088/18-088.html",
+          "note": "public_file_read; sha256: 76d3bb035eabd6a690b93532ca94cc610dd868abe54d9988b07d24ec4cac25ae; retrieved: 2026-12-03"
+        },
+        {
+          "source_id": "waterml-page",
+          "organization": "Open Geospatial Consortium",
+          "title": "WaterML page",
+          "url": "https://www.ogc.org/standards/waterml/",
+          "note": "public_page_read; retrieved: 2026-12-03"
+        }
+      ],
+      "mappings": [
+        {
+          "mapping_id": "sosa-observation",
+          "ssom_object_or_field": "Observation: subject_ref, metric, value, event_time, provenance.processing_time",
+          "external_standard_concept": "sosa:Observation with hasFeatureOfInterest, observedProperty, hasSimpleResult, phenomenonTime, resultTime, madeBySensor; SensorThings Observation, Datastream, ObservedProperty, FeatureOfInterest",
+          "mapping_relationship": "maps_to",
+          "mapping_direction": "bidirectional_semantic",
+          "transformation_requirement": "structural_transform",
+          "information_loss_risk": "low",
+          "required_profile": null,
+          "maturity": "documented_mapping",
+          "repo_evidence": [
+            {
+              "artifact_ref": "conformance/draft/rfc-0003/fixtures/valid/observation-top-oil-by-signal-reference.json",
+              "evidence_type": "fixture"
+            },
+            {
+              "artifact_ref": "conformance/draft/rfc-0003/validate-draft.mjs",
+              "evidence_type": "validator"
+            }
+          ],
+          "known_limitation": "Basis: public file read. No conversion fixture exists.",
+          "test_fixture_refs": [
+            "conformance/draft/rfc-0003/fixtures/valid/observation-top-oil-by-signal-reference.json"
+          ]
+        },
+        {
+          "mapping_id": "sensorthings-datastream",
+          "ssom_object_or_field": "Signal record (C3)",
+          "external_standard_concept": "SensorThings Datastream with unitOfMeasurement, Sensor, Thing",
+          "mapping_relationship": "maps_to",
+          "mapping_direction": "bidirectional_semantic",
+          "transformation_requirement": "structural_transform",
+          "information_loss_risk": "low",
+          "required_profile": null,
+          "maturity": "documented_mapping",
+          "repo_evidence": [
+            {
+              "artifact_ref": "conformance/draft/rfc-0003/fixtures/valid/observation-top-oil-by-signal-reference.json",
+              "evidence_type": "fixture"
+            },
+            {
+              "artifact_ref": "conformance/draft/rfc-0003/validate-draft.mjs",
+              "evidence_type": "validator"
+            }
+          ],
+          "known_limitation": "Basis: public file read. A Datastream fixes one unit. SSOM lets a signal version change its unit with a validity period.",
+          "test_fixture_refs": [
+            "conformance/draft/rfc-0003/fixtures/valid/observation-top-oil-by-signal-reference.json"
+          ]
+        },
+        {
+          "mapping_id": "sosa-actuation",
+          "ssom_object_or_field": "Observation with signal role command (C2)",
+          "external_standard_concept": "sosa:Actuation, sosa:Actuator",
+          "mapping_relationship": "preserves_semantics_from",
+          "mapping_direction": "external_to_ssom",
+          "transformation_requirement": "structural_transform",
+          "information_loss_risk": "low",
+          "required_profile": null,
+          "maturity": "documented_mapping",
+          "repo_evidence": [
+            {
+              "artifact_ref": "conformance/draft/rfc-0003/fixtures/valid/observation-pump-run-command-series.json",
+              "evidence_type": "fixture"
+            },
+            {
+              "artifact_ref": "conformance/draft/rfc-0003/validate-draft.mjs",
+              "evidence_type": "validator"
+            }
+          ],
+          "known_limitation": "Basis: public file read. SSOM records the command; it does not actuate.",
+          "test_fixture_refs": [
+            "conformance/draft/rfc-0003/fixtures/valid/observation-pump-run-command-series.json"
+          ]
+        },
+        {
+          "mapping_id": "sensorthings-location",
+          "ssom_object_or_field": "position profile (P2); never in an origin-free release (P6)",
+          "external_standard_concept": "SensorThings Location, HistoricalLocation",
+          "mapping_relationship": "requires_profile",
+          "mapping_direction": "external_to_ssom",
+          "transformation_requirement": "profile_constraint",
+          "information_loss_risk": "low",
+          "required_profile": "mobile-asset-geographic-position-profile",
+          "maturity": "profile_required",
+          "repo_evidence": [
+            {
+              "artifact_ref": "conformance/draft/rfc-0003/fixtures/valid/position-profile-observation-haul-truck-fix.json",
+              "evidence_type": "fixture"
+            },
+            {
+              "artifact_ref": "conformance/draft/rfc-0003/validate-draft.mjs",
+              "evidence_type": "validator"
+            }
+          ],
+          "known_limitation": "Basis: public file read. A location is the most direct trace of origin.",
+          "test_fixture_refs": [
+            "conformance/draft/rfc-0003/fixtures/valid/position-profile-observation-haul-truck-fix.json"
+          ]
+        }
+      ]
+    },
+    {
+      "standard_id": "mtconnect",
+      "standard_label": "MTConnect (ANSI/MTC1.4, machine tools and discrete manufacturing)",
+      "scope_summary": "A public vocabulary and schema for machine-tool data: components, data items by type, units and native units, statistics, reset triggers for counters, and conditions.",
+      "primary_source_refs": [
+        {
+          "source_id": "mtconnect-schema",
+          "organization": "MTConnect Institute",
+          "title": "MTConnectDevices_2.7.xsd",
+          "url": "https://github.com/mtconnect/schema",
+          "note": "public_file_read; commit: 4a151f8; Apache-2.0; retrieved: 2026-12-03"
+        }
+      ],
+      "mappings": [
+        {
+          "mapping_id": "mtconnect-statistic",
+          "ssom_object_or_field": "derived measurement method (C9)",
+          "external_standard_concept": "DataItemStatisticsEnum: AVERAGE, KURTOSIS, MAXIMUM, MEDIAN, MINIMUM, MODE, RANGE, ROOT_MEAN_SQUARE, STANDARD_DEVIATION",
+          "mapping_relationship": "maps_to",
+          "mapping_direction": "external_to_ssom",
+          "transformation_requirement": "normalization",
+          "information_loss_risk": "low",
+          "required_profile": null,
+          "maturity": "documented_mapping",
+          "repo_evidence": [
+            {
+              "artifact_ref": "conformance/draft/rfc-0003/fixtures/valid/derived-assertion-peak-temperature-over-window.json",
+              "evidence_type": "fixture"
+            },
+            {
+              "artifact_ref": "conformance/draft/rfc-0003/validate-draft.mjs",
+              "evidence_type": "validator"
+            }
+          ],
+          "known_limitation": "Basis: public file read. SSOM method codes were not compared one by one.",
+          "test_fixture_refs": [
+            "conformance/draft/rfc-0003/fixtures/valid/derived-assertion-peak-temperature-over-window.json"
+          ]
+        },
+        {
+          "mapping_id": "mtconnect-reset-trigger",
+          "ssom_object_or_field": "signal counter behaviour: reset and rollover (C2)",
+          "external_standard_concept": "DataItemResetValueEnum: ACTION_COMPLETE, ANNUAL, DAY, LIFE, MAINTENANCE, MONTH, POWER_ON, SHIFT, WEEK",
+          "mapping_relationship": "preserves_semantics_from",
+          "mapping_direction": "external_to_ssom",
+          "transformation_requirement": "normalization",
+          "information_loss_risk": "medium",
+          "required_profile": null,
+          "maturity": "partial",
+          "repo_evidence": [
+            {
+              "artifact_ref": "conformance/draft/rfc-0003/fixtures/valid/signal-behaviour-bundle-energy-register-rollover.json",
+              "evidence_type": "fixture"
+            },
+            {
+              "artifact_ref": "conformance/draft/rfc-0003/validate-draft.mjs",
+              "evidence_type": "validator"
+            }
+          ],
+          "known_limitation": "Basis: public file read. SSOM states that a counter resets or wraps. It has no code list for why or when it resets. Candidate addition.",
+          "test_fixture_refs": [
+            "conformance/draft/rfc-0003/fixtures/valid/signal-behaviour-bundle-energy-register-rollover.json"
+          ]
+        },
+        {
+          "mapping_id": "mtconnect-units",
+          "ssom_object_or_field": "unit registry (C1); source unit kept beside the canonical one",
+          "external_standard_concept": "UnitsEnum (53 values) and NativeUnitsEnum (97 values)",
+          "mapping_relationship": "requires_transformation",
+          "mapping_direction": "external_to_ssom",
+          "transformation_requirement": "normalization",
+          "information_loss_risk": "low",
+          "required_profile": null,
+          "maturity": "documented_mapping",
+          "repo_evidence": [
+            {
+              "artifact_ref": "conformance/draft/rfc-0003/fixtures/valid/unit-registry-extract-pressure-and-length.json",
+              "evidence_type": "fixture"
+            },
+            {
+              "artifact_ref": "conformance/draft/rfc-0003/validate-draft.mjs",
+              "evidence_type": "validator"
+            }
+          ],
+          "known_limitation": "Basis: public file read. MTConnect unit names were not mapped to UCUM.",
+          "test_fixture_refs": [
+            "conformance/draft/rfc-0003/fixtures/valid/unit-registry-extract-pressure-and-length.json"
+          ]
+        }
+      ]
+    },
+    {
+      "standard_id": "sunspec",
+      "standard_label": "SunSpec Modbus information models (solar, storage, inverters)",
+      "scope_summary": "Public register models for solar and storage equipment: 112 models and about 3,800 points, with types for accumulators, enumerations, bit fields and scale factors.",
+      "primary_source_refs": [
+        {
+          "source_id": "sunspec-models",
+          "organization": "SunSpec Alliance",
+          "title": "models (JSON)",
+          "url": "https://github.com/sunspec/models",
+          "note": "public_file_read; commit: 90b4a33; retrieved: 2026-12-03"
+        }
+      ],
+      "mappings": [
+        {
+          "mapping_id": "sunspec-point-types",
+          "ssom_object_or_field": "signal value_kind, counter behaviour, state set (C2)",
+          "external_standard_concept": "Point types acc32, acc64, enum16, bitfield16, bitfield32, sunssf",
+          "mapping_relationship": "maps_to",
+          "mapping_direction": "external_to_ssom",
+          "transformation_requirement": "normalization",
+          "information_loss_risk": "low",
+          "required_profile": null,
+          "maturity": "documented_mapping",
+          "repo_evidence": [
+            {
+              "artifact_ref": "conformance/draft/rfc-0003/fixtures/valid/signal-behaviour-bundle-energy-register-rollover.json",
+              "evidence_type": "fixture"
+            },
+            {
+              "artifact_ref": "conformance/draft/rfc-0003/fixtures/valid/observation-breaker-position-enumerated-state.json",
+              "evidence_type": "fixture"
+            },
+            {
+              "artifact_ref": "conformance/draft/rfc-0003/validate-draft.mjs",
+              "evidence_type": "validator"
+            }
+          ],
+          "known_limitation": "Basis: public file read. A bit field becomes several state signals. No conversion fixture exists.",
+          "test_fixture_refs": [
+            "conformance/draft/rfc-0003/fixtures/valid/signal-behaviour-bundle-energy-register-rollover.json",
+            "conformance/draft/rfc-0003/fixtures/valid/observation-breaker-position-enumerated-state.json"
+          ]
+        },
+        {
+          "mapping_id": "sunspec-scale-factor",
+          "ssom_object_or_field": "source value and conversion lineage; value_transform of a Vocabulary Mapping (C10)",
+          "external_standard_concept": "Scale factor point (sunssf) applied to a value point",
+          "mapping_relationship": "requires_transformation",
+          "mapping_direction": "external_to_ssom",
+          "transformation_requirement": "normalization",
+          "information_loss_risk": "low",
+          "required_profile": null,
+          "maturity": "fixture_backed",
+          "repo_evidence": [
+            {
+              "artifact_ref": "conformance/draft/rfc-0003/fixtures/valid/vocabulary-growth-bundle-vendor-register-without-unit.json",
+              "evidence_type": "fixture"
+            },
+            {
+              "artifact_ref": "conformance/draft/rfc-0003/validate-draft.mjs",
+              "evidence_type": "validator"
+            }
+          ],
+          "known_limitation": "Basis: public file read. The fixture shows a scale applied by an accepted mapping, on a register from another vendor.",
+          "test_fixture_refs": [
+            "conformance/draft/rfc-0003/fixtures/valid/vocabulary-growth-bundle-vendor-register-without-unit.json"
+          ]
+        },
+        {
+          "mapping_id": "sunspec-units",
+          "ssom_object_or_field": "unit registry (C1)",
+          "external_standard_concept": "Free unit strings: V, A, W, VA, var, Wh, Hz, Pct, and both Var and var, Wh and WH, W/m2 and W/m^2",
+          "mapping_relationship": "requires_transformation",
+          "mapping_direction": "external_to_ssom",
+          "transformation_requirement": "normalization",
+          "information_loss_risk": "medium",
+          "required_profile": null,
+          "maturity": "documented_mapping",
+          "repo_evidence": [
+            {
+              "artifact_ref": "conformance/draft/rfc-0003/fixtures/valid/unit-registry-extract-pressure-and-length.json",
+              "evidence_type": "fixture"
+            },
+            {
+              "artifact_ref": "conformance/draft/rfc-0003/validate-draft.mjs",
+              "evidence_type": "validator"
+            }
+          ],
+          "known_limitation": "Basis: public file read. A mapping table from SunSpec strings to UCUM is not written.",
+          "test_fixture_refs": [
+            "conformance/draft/rfc-0003/fixtures/valid/unit-registry-extract-pressure-and-length.json"
+          ]
+        }
+      ]
+    },
+    {
+      "standard_id": "gs1-epcis",
+      "standard_label": "GS1 EPCIS 2.0 (supply chain events with sensor data)",
+      "scope_summary": "A public event model for goods moving through a supply chain. Version 2.0 adds sensor reports with a type, a value, minimum, maximum, mean, standard deviation, a unit, and the time span they cover.",
+      "primary_source_refs": [
+        {
+          "source_id": "epcis-schema",
+          "organization": "GS1",
+          "title": "EPCIS-JSON-Schema.json",
+          "url": "https://github.com/gs1/EPCIS",
+          "note": "public_file_read; commit: 6f71468; retrieved: 2026-12-03"
+        }
+      ],
+      "mappings": [
+        {
+          "mapping_id": "epcis-sensor-report",
+          "ssom_object_or_field": "Observation with observation_interval and a derived method (C4, C9)",
+          "external_standard_concept": "sensorReport: type, value, minValue, maxValue, meanValue, sDev, percRank, percValue, uom; sensorMetadata: time, startTime, endTime, deviceID, dataProcessingMethod",
+          "mapping_relationship": "maps_to",
+          "mapping_direction": "bidirectional_semantic",
+          "transformation_requirement": "structural_transform",
+          "information_loss_risk": "low",
+          "required_profile": null,
+          "maturity": "documented_mapping",
+          "repo_evidence": [
+            {
+              "artifact_ref": "conformance/draft/rfc-0003/fixtures/valid/observation-energy-interval-15-minutes.json",
+              "evidence_type": "fixture"
+            },
+            {
+              "artifact_ref": "conformance/draft/rfc-0003/fixtures/valid/derived-assertion-peak-temperature-over-window.json",
+              "evidence_type": "fixture"
+            },
+            {
+              "artifact_ref": "conformance/draft/rfc-0003/validate-draft.mjs",
+              "evidence_type": "validator"
+            }
+          ],
+          "known_limitation": "Basis: public file read. No conversion fixture exists. The unit code list EPCIS uses was not checked.",
+          "test_fixture_refs": [
+            "conformance/draft/rfc-0003/fixtures/valid/observation-energy-interval-15-minutes.json",
+            "conformance/draft/rfc-0003/fixtures/valid/derived-assertion-peak-temperature-over-window.json"
+          ]
+        },
+        {
+          "mapping_id": "epcis-business-context",
+          "ssom_object_or_field": "Operational Context (C7): lot, shipment",
+          "external_standard_concept": "EPCIS event dimensions what, where, why (business step, disposition)",
+          "mapping_relationship": "requires_profile",
+          "mapping_direction": "external_to_ssom",
+          "transformation_requirement": "profile_constraint",
+          "information_loss_risk": "medium",
+          "required_profile": "cold-chain-context-profile",
+          "maturity": "profile_required",
+          "repo_evidence": [
+            {
+              "artifact_ref": "conformance/draft/rfc-0003/fixtures/valid/operational-context-bundle-bioreactor-batch-and-phase.json",
+              "evidence_type": "fixture"
+            },
+            {
+              "artifact_ref": "conformance/draft/rfc-0003/validate-draft.mjs",
+              "evidence_type": "validator"
+            }
+          ],
+          "known_limitation": "Basis: public file read. A lot or shipment context kind is not registered. Candidate profile for food and cold chain.",
+          "test_fixture_refs": [
+            "conformance/draft/rfc-0003/fixtures/valid/operational-context-bundle-bioreactor-batch-and-phase.json"
+          ]
+        }
+      ]
+    },
+    {
+      "standard_id": "redfish",
+      "standard_label": "DMTF Redfish (data centre equipment: sensors and thresholds)",
+      "scope_summary": "A public schema for data-centre hardware. The Sensor schema defines a reading, its unit and type, its range, accuracy, sensing and averaging intervals, peak and lifetime readings, and thresholds with dwell time and hysteresis.",
+      "primary_source_refs": [
+        {
+          "source_id": "redfish-sensor",
+          "organization": "DMTF",
+          "title": "Sensor.v1_9_0.json",
+          "url": "https://redfish.dmtf.org/schemas/v1/Sensor.v1_9_0.json",
+          "note": "public_file_read; sha256: 5e24b9ebd785c0c5adea14dba753c8798b4d5d55dd021fe044a7e5479674306c; retrieved: 2026-12-03"
+        }
+      ],
+      "mappings": [
+        {
+          "mapping_id": "redfish-thresholds",
+          "ssom_object_or_field": "signal limits with timed rule, hysteresis and clear delay (C5)",
+          "external_standard_concept": "Thresholds: LowerCaution, LowerCritical, LowerFatal, UpperCaution, UpperCritical, UpperFatal, each with Reading, Activation, DwellTime, HysteresisReading, HysteresisDuration",
+          "mapping_relationship": "maps_to",
+          "mapping_direction": "bidirectional_semantic",
+          "transformation_requirement": "normalization",
+          "information_loss_risk": "low",
+          "required_profile": null,
+          "maturity": "fixture_backed",
+          "repo_evidence": [
+            {
+              "artifact_ref": "conformance/draft/rfc-0003/fixtures/valid/signal-limits-with-hysteresis-and-clear-delay.json",
+              "evidence_type": "fixture"
+            },
+            {
+              "artifact_ref": "conformance/draft/rfc-0003/fixtures/valid/timed-rule-bundle-hot-spot-above-limit-for-ten-minutes.json",
+              "evidence_type": "fixture"
+            },
+            {
+              "artifact_ref": "conformance/draft/rfc-0003/validate-draft.mjs",
+              "evidence_type": "validator"
+            }
+          ],
+          "known_limitation": "Basis: public file read. No conversion fixture from a Redfish document exists.",
+          "test_fixture_refs": [
+            "conformance/draft/rfc-0003/fixtures/valid/signal-limits-with-hysteresis-and-clear-delay.json",
+            "conformance/draft/rfc-0003/fixtures/valid/timed-rule-bundle-hot-spot-above-limit-for-ten-minutes.json"
+          ]
+        },
+        {
+          "mapping_id": "redfish-reading-context",
+          "ssom_object_or_field": "signal_context ranges, sampling interval; counters (C2)",
+          "external_standard_concept": "ReadingRangeMin, ReadingRangeMax, Accuracy, Precision, SensingInterval, AveragingInterval, PeakReading, LifetimeReading, SensorResetTime, ReadingBasis",
+          "mapping_relationship": "maps_to",
+          "mapping_direction": "external_to_ssom",
+          "transformation_requirement": "normalization",
+          "information_loss_risk": "low",
+          "required_profile": null,
+          "maturity": "documented_mapping",
+          "repo_evidence": [
+            {
+              "artifact_ref": "conformance/draft/rfc-0003/fixtures/valid/signal-limits-with-hysteresis-and-clear-delay.json",
+              "evidence_type": "fixture"
+            },
+            {
+              "artifact_ref": "conformance/draft/rfc-0003/validate-draft.mjs",
+              "evidence_type": "validator"
+            }
+          ],
+          "known_limitation": "Basis: public file read. ReadingBasis (zero, delta, headroom) has no SSOM field.",
+          "test_fixture_refs": [
+            "conformance/draft/rfc-0003/fixtures/valid/signal-limits-with-hysteresis-and-clear-delay.json"
+          ]
+        }
+      ]
+    },
+    {
+      "standard_id": "designation-systems",
+      "standard_label": "Reference designation systems: IEC 81346, KKS and RDS-PP for power plants",
+      "scope_summary": "As recalled, to be verified: rules for a structured tag that tells what function, product and location a thing has in a plant. KKS and RDS-PP are the power-plant forms.",
+      "primary_source_refs": [
+        {
+          "source_id": "iec81346-text",
+          "organization": "IEC / vgbe energy",
+          "title": "IEC 81346-1, -2; KKS; RDS-PP",
+          "url": "https://webstore.iec.ch/en/publication/61203",
+          "note": "recalled_to_be_verified; sold text not read; vgbe pages returned 404"
+        }
+      ],
+      "mappings": [
+        {
+          "mapping_id": "reference-designation-as-identifier",
+          "ssom_object_or_field": "identity.identifier_assignments with role reference_designation (C3)",
+          "external_standard_concept": "A reference designation of a plant item",
+          "mapping_relationship": "supports_interoperability_with",
+          "mapping_direction": "external_to_ssom",
+          "transformation_requirement": "none",
+          "information_loss_risk": "medium",
+          "required_profile": null,
+          "maturity": "partial",
+          "repo_evidence": [
+            {
+              "artifact_ref": "conformance/draft/rfc-0003/fixtures/valid/functional-location-set-with-hierarchy-levels.json",
+              "evidence_type": "fixture"
+            },
+            {
+              "artifact_ref": "conformance/draft/rfc-0003/validate-draft.mjs",
+              "evidence_type": "validator"
+            }
+          ],
+          "known_limitation": "Basis: recalled, to be verified. The designation is kept as a string. Its aspects (function, product, location) are not split. A designation names a place in one plant and must never leave the contributing organisation under P6.",
+          "test_fixture_refs": [
+            "conformance/draft/rfc-0003/fixtures/valid/functional-location-set-with-hierarchy-levels.json"
+          ]
+        }
+      ]
+    },
+    {
+      "standard_id": "other-sector",
+      "standard_label": "Other sector standards noted and not read: IEC 61400-25 (wind), ISO 15143-3 / AEMP (mobile equipment telematics), SAE J1939 (vehicle networks), railML (rail), Energistics WITSML and PRODML (drilling and production), NAMUR NE 107 (device status), ISO 22400 (manufacturing indicators), BACnet (buildings)",
+      "scope_summary": "Each defines names, and often units, for the readings of one sector.",
+      "primary_source_refs": [
+        {
+          "source_id": "railml-page",
+          "organization": "railML.org",
+          "title": "railML page",
+          "url": "https://www.railml.org/en/",
+          "note": "public_page_read; retrieved: 2026-12-03"
+        },
+        {
+          "source_id": "energistics-page",
+          "organization": "Energistics / The Open Group",
+          "title": "WITSML data standards page",
+          "url": "https://energistics.org/witsml-data-standards",
+          "note": "public_page_read; retrieved: 2026-12-03"
+        },
+        {
+          "source_id": "sector-texts",
+          "organization": "IEC, ISO, SAE, NAMUR, ASHRAE",
+          "title": "IEC 61400-25, ISO 15143-3, SAE J1939, NE 107, ISO 22400, ASHRAE 135",
+          "url": "https://webstore.iec.ch/en/publication/31583",
+          "note": "recalled_to_be_verified; not read"
+        }
+      ],
+      "mappings": [
+        {
+          "mapping_id": "sector-point-names",
+          "ssom_object_or_field": "signal metric and source binding (C3); Vocabulary Mapping (C10)",
+          "external_standard_concept": "Sector point names, for example the logical nodes of a wind turbine or the parameter groups of a vehicle network",
+          "mapping_relationship": "supports_interoperability_with",
+          "mapping_direction": "external_to_ssom",
+          "transformation_requirement": "normalization",
+          "information_loss_risk": "high",
+          "required_profile": null,
+          "maturity": "documented_mapping",
+          "repo_evidence": [
+            {
+              "artifact_ref": "conformance/draft/rfc-0003/fixtures/valid/vocabulary-growth-bundle-new-industry-quantity-kind-proposed.json",
+              "evidence_type": "fixture"
+            },
+            {
+              "artifact_ref": "conformance/draft/rfc-0003/validate-draft.mjs",
+              "evidence_type": "validator"
+            }
+          ],
+          "known_limitation": "Basis: recalled, to be verified. No sector name list was read.",
+          "test_fixture_refs": [
+            "conformance/draft/rfc-0003/fixtures/valid/vocabulary-growth-bundle-new-industry-quantity-kind-proposed.json"
+          ]
+        }
+      ]
+    },
+    {
+      "standard_id": "deidentification-guidance",
+      "standard_label": "De-identification guidance: NIST SP 800-188, the Article 29 Working Party Opinion 05/2014, the UK ICO anonymisation guidance, and ISO/IEC 20889 and 27559, as recalled and to be verified",
+      "scope_summary": "How to remove the link between data and its subject, how such data has been traced back, and how to test a release. NIST's text covers establishments as well as individuals. The European and UK texts concern personal data.",
+      "primary_source_refs": [
+        {
+          "source_id": "nist-800-188",
+          "organization": "NIST",
+          "title": "SP 800-188, De-Identifying Government Datasets (September 2023), abstract page",
+          "url": "https://csrc.nist.gov/pubs/sp/800/188/final",
+          "note": "public_page_read; retrieved: 2026-12-03"
+        },
+        {
+          "source_id": "wp216",
+          "organization": "Article 29 Data Protection Working Party",
+          "title": "Opinion 05/2014 on Anonymisation Techniques (WP216)",
+          "url": "https://ec.europa.eu/justice/article-29/documentation/opinion-recommendation/files/2014/wp216_en.pdf",
+          "note": "public_file_read; sha256: 814a31fc9dc6b3369f18f23d84049374964003524d54fa6a53674527c5b4dbfa; retrieved: 2026-12-03"
+        },
+        {
+          "source_id": "ico-anonymisation",
+          "organization": "UK Information Commissioner's Office",
+          "title": "Anonymisation guidance: How do we ensure anonymisation is effective?",
+          "url": "https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/data-sharing/anonymisation/how-do-we-ensure-anonymisation-is-effective/",
+          "note": "public_page_read; retrieved: 2026-12-03"
+        },
+        {
+          "source_id": "iso20889",
+          "organization": "ISO/IEC",
+          "title": "ISO/IEC 20889:2018, ISO/IEC 27559:2022",
+          "url": "https://www.iso.org/standard/69373.html",
+          "note": "recalled_to_be_verified; sold text not read; pages returned 403"
+        }
+      ],
+      "mappings": [
+        {
+          "mapping_id": "reidentification-test-record",
+          "ssom_object_or_field": "origin-free release manifest: reserve option reidentification_test (P6)",
+          "external_standard_concept": "Re-identification study (NIST); motivated intruder test (ICO); singling out, linkability, inference (Working Party)",
+          "mapping_relationship": "preserves_semantics_from",
+          "mapping_direction": "external_to_ssom",
+          "transformation_requirement": "structural_transform",
+          "information_loss_risk": "medium",
+          "required_profile": "origin-free-release-profile",
+          "maturity": "fixture_backed",
+          "repo_evidence": [
+            {
+              "artifact_ref": "conformance/draft/rfc-0003/fixtures/valid/origin-free-release-pump-set.json",
+              "evidence_type": "fixture"
+            },
+            {
+              "artifact_ref": "conformance/draft/rfc-0003/validate-draft.mjs",
+              "evidence_type": "validator"
+            }
+          ],
+          "known_limitation": "Basis: public page read. These texts are about people. Applying them to an organisation as the subject is a proposal of this draft, supported only by NIST's mention of establishments. The test is a reserve option and is not a condition of a release.",
+          "test_fixture_refs": [
+            "conformance/draft/rfc-0003/fixtures/valid/origin-free-release-pump-set.json"
+          ]
+        },
+        {
+          "mapping_id": "generalisation-and-suppression",
+          "ssom_object_or_field": "release groups, version detail and banded properties; reserve option group_threshold (P6)",
+          "external_standard_concept": "Transforming quasi-identifiers; generalisation; suppression of small groups",
+          "mapping_relationship": "preserves_semantics_from",
+          "mapping_direction": "external_to_ssom",
+          "transformation_requirement": "structural_transform",
+          "information_loss_risk": "medium",
+          "required_profile": "origin-free-release-profile",
+          "maturity": "fixture_backed",
+          "repo_evidence": [
+            {
+              "artifact_ref": "conformance/draft/rfc-0003/fixtures/valid/origin-free-release-pump-set.json",
+              "evidence_type": "fixture"
+            },
+            {
+              "artifact_ref": "conformance/draft/rfc-0003/validate-draft.mjs",
+              "evidence_type": "validator"
+            }
+          ],
+          "known_limitation": "Basis: public page read. The right minimum number of parties is not given by any text read. The technique names in ISO/IEC 20889 are recalled and to be verified. The control is a reserve option; a base-level release states the party counts and applies no minimum.",
+          "test_fixture_refs": [
+            "conformance/draft/rfc-0003/fixtures/valid/origin-free-release-pump-set.json"
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,139 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://ssom.dev/schema/profile-origin-free-asset.json",
+  "title": "SSOM Origin-free Release Profile: Asset",
+  "description": "An Asset as released under the origin-free release profile: a token, a class, a lifecycle state, at most a registered model, and exactly the properties of its release group. It has no place for a name, a serial number, a tag, a place, an owner, or a grouping token. Unknown properties are rejected.",
+  "allOf": [
+    {
+      "$ref": "asset.json"
+    }
+  ],
+  "type": "object",
+  "required": [
+    "asset_id",
+    "asset_type",
+    "display_name",
+    "lifecycle_state",
+    "ssom_version",
+    "identity"
+  ],
+  "properties": {
+    "asset_id": {
+      "type": "string",
+      "pattern": "^urn:ssom:asset:tok:[0-9a-f]{32,64}$"
+    },
+    "asset_type": {
+      "type": "string",
+      "pattern": "^[a-z][a-z0-9_]*$"
+    },
+    "display_name": {
+      "type": "string",
+      "pattern": "^urn:ssom:asset:tok:[0-9a-f]{32,64}$"
+    },
+    "lifecycle_state": {
+      "type": "string",
+      "pattern": "^[a-z][a-z0-9_]*$"
+    },
+    "equipment_model_ref": {
+      "type": "string",
+      "pattern": "^urn:ssom:equipment-model:[a-z0-9-]+$"
+    },
+    "ssom_version": {
+      "type": "string",
+      "pattern": "^[A-Za-z0-9][A-Za-z0-9._+-]*$"
+    },
+    "identity": {
+      "type": "object",
+      "required": [
+        "source_references",
+        "confidence"
+      ],
+      "properties": {
+        "source_references": {
+          "type": "array",
+          "minItems": 1,
+          "maxItems": 1,
+          "items": {
+            "type": "object",
+            "required": [
+              "source_platform",
+              "source_reference"
+            ],
+            "properties": {
+              "source_platform": {
+                "const": "origin_free_release"
+              },
+              "source_reference": {
+                "type": "string",
+                "pattern": "^urn:ssom:release:tok:[0-9a-f]{32,64}$"
+              }
+            },
+            "additionalProperties": false
+          }
+        },
+        "confidence": {
+          "type": "number"
+        }
+      },
+      "additionalProperties": false
+    },
+    "attribute_assertions": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "attribute_code",
+          "value",
+          "confidence"
+        ],
+        "properties": {
+          "attribute_code": {
+            "type": "string",
+            "pattern": "^[a-z][a-z0-9_]*$"
+          },
+          "value": {
+            "oneOf": [
+              {
+                "type": "number"
+              },
+              {
+                "type": "boolean"
+              },
+              {
+                "type": "null"
+              },
+              {
+                "type": "string",
+                "pattern": "^[a-z][a-z0-9_]*$"
+              }
+            ]
+          },
+          "unit": {
+            "type": "object",
+            "required": [
+              "unit_code",
+              "vocabulary_id"
+            ],
+            "properties": {
+              "unit_code": {
+                "type": "string",
+                "pattern": "^[A-Z][A-Z0-9_]*$"
+              },
+              "vocabulary_id": {
+                "type": "string",
+                "pattern": "^[a-z][a-z0-9-]*$"
+              }
+            },
+            "additionalProperties": false
+          },
+          "quantity_kind": {},
+          "confidence": {
+            "type": "number"
+          }
+        },
+        "additionalProperties": false
+      }
+    }
+  },
+  "additionalProperties": false
+}
