@@ -1,7 +1,7 @@
 # SSOM RFC-0003 Telemetry Coverage And Standards Alignment Review
 
 - Date: 2026-12-03
-- Repository: `LastMile-Inc/Singularity-Semantic-Object-Model-SSOM`
+- Repository: `LastMile-Inc/Standardized-Semantic-Object-Model-SSOM`
 - Baseline reviewed: `SSOM Core v1.0.0` as published on `main`
 - Draft reviewed: `RFC-0003-SSOM-Telemetry-Coverage-and-Extensions.md` and the draft material it names
 

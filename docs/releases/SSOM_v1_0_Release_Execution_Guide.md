@@ -29,7 +29,7 @@ Expected state:
 
 - Branch: `feature/ssom-equipment-device-roles`
 - Remote: `origin`
-- Remote URL: `https://github.com/LastMile-Inc/Singularity-Semantic-Object-Model-SSOM`
+- Remote URL: `https://github.com/LastMile-Inc/Standardized-Semantic-Object-Model-SSOM`
 
 ## Intended synchronization flow
 
