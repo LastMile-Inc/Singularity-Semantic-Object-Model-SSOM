@@ -1,5 +1,7 @@
 # SSOM Candidate Specification Package v0.9
 
+**Self-assessment.** This paper is a self-assessment by the maintainer, prepared with automated assistance. It is not an independent audit.
+
 Historical note: this document is retained as a pre-v1.0 promotion input. The current release-decision artifact is `docs/reviews/SSOM_v1_0_Release_Acceptance_Audit.md`.
 
 ## 1. Executive Overview

@@ -1,5 +1,7 @@
 # SSOM Release Candidate Acceptance Audit
 
+**Self-assessment.** This paper is a self-assessment by the maintainer, prepared with automated assistance. It is not an independent audit.
+
 Historical note: this draft-stage audit is superseded by `docs/reviews/SSOM_v1_0_Release_Acceptance_Audit.md` as the current authoritative release-gate artifact.
 
 - Date: 2026-06-29
@@ -17,9 +19,9 @@ Rationale:
 - The remaining gaps are not release-critical semantic defects, but they are material enough that the repository should not be described as a full release candidate or a stable specification.
 - The most important qualifications are limited operational automation, uneven adversarial coverage in the newest profile families, a stale conformance reference in RFC-0001, and incomplete fixture-backed proof for cross-site AI normalization and full chiller multi-system interoperability.
 
-## 2. Prompt-by-Prompt Completion Traceability
+## 2. Step-by-Step Completion Traceability
 
-| Prompt | Required Outcome | Evidence | Validation Coverage | Status | Remaining Limitation |
+| Work step | Required Outcome | Evidence | Validation Coverage | Status | Remaining Limitation |
 | --- | --- | --- | --- | --- | --- |
 | 1 | Equipment and Device overlap | `RFC-0002`, `schemas/jsonschema/asset.json`, `docs/examples-v0.3-equipment-device-roles.md` | `npm run validate`; `conformance/fixtures/v0.3/valid/*`; `conformance/fixtures/v0.3/invalid/asset-invalid-role.json` | Complete | Smart-pump overlap is validated structurally, but not as one dedicated end-to-end cyber-aware bundle. |
 | 2 | Semantic truth and decision lifecycle | `RFC-0002`, `schemas/jsonschema/source-assertion.json`, `derived-assertion.json`, `inference.json`, `prediction.json`, `recommendation.json`, `decision.json`, `action.json`, `outcome.json` | `npm run validate`; `conformance/fixtures/v0.4/valid/truth-state-lineage-corrections-and-supersession.json`; v0.4 invalid fixtures | Complete | Contradiction coverage is strong, but not every multi-source contradiction is packaged into one named adversarial matrix. |

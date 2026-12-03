@@ -93,14 +93,14 @@ Patch release. It corrects the address under which the schemas are identified an
 
 ### Added: Traceable Standards Crosswalks And Claims Boundaries
 
-- Added a reusable standards-mapping artifact schema and structured Prompt 8 artifacts for the standards crosswalk matrix, source-system mapping guidance, transformation-loss register, profile applicability matrix, and standards claims matrix.
+- Added a reusable standards-mapping artifact schema and structured artifacts for the standards crosswalk matrix, source-system mapping guidance, transformation-loss register, profile applicability matrix, and standards claims matrix.
 - Added field-level, qualified mapping entries for MIMOSA, ISA-95, OPC UA, O-PAS, ISO 14224, ISO 55000, IEC 81346, IEC 62443, IEC 61511, ISA-18 or IEC 62682, ISA-88, B2MML, and AutomationML.
 - Added validator checks proving mapping artifacts include maturity and limitation fields, profile-dependent mappings identify required profiles, and README standards language stays within the allowed claim boundary.
 
 ### Changed: Standards Documentation
 
 - README now positions SSOM as an AI-native semantic bridge and links to the new structured crosswalk artifacts.
-- ServiceNow coexistence guidance now points to the structured Prompt 8 source-system mapping artifact.
+- ServiceNow coexistence guidance now points to the structured source-system mapping artifact.
 
 ### Added: Capability Manifest And Topology Coverage
 

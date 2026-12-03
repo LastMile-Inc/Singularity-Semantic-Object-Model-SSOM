@@ -4,7 +4,7 @@
 
 This guide describes the release transition from the audited `v0.9.0` draft surface to `SSOM Core v1.0.0`.
 
-Later note, added with SSOM Core v1.0.1: the current release is `SSOM Core v1.0.1`, a patch release that corrects the schema identifier base and changes no meaning. The transition from `v1.0.0` to `v1.0.1` is described in `docs/migration-v1.0.1.md`. The rest of this guide is unchanged.
+Later note, added with SSOM Core v1.0.1: where this guide says "audited" or "stable", it reports the maintainer's own assessment at the v1.0.0 release, prepared with automated assistance, and not an independent audit; stability commitments are to be confirmed after the public comment period. The current release is `SSOM Core v1.0.1`, a patch release that corrects the schema identifier base and changes no meaning. The transition from `v1.0.0` to `v1.0.1` is described in `docs/migration-v1.0.1.md`. The rest of this guide is unchanged.
 
 The `Last Mile Platform Operations and SSOM Master Profile v1.0.0` remains proprietary, optional, and explicitly outside portable SSOM Core semantics.
 

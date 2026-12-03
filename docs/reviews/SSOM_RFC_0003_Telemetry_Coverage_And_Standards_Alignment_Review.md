@@ -1,5 +1,7 @@
 # SSOM RFC-0003 Telemetry Coverage And Standards Alignment Review
 
+**Self-assessment.** This paper is a self-assessment by the maintainer, prepared with automated assistance. It is not an independent audit.
+
 - Date: 2026-12-03
 - Repository: `LastMile-Inc/Standardized-Semantic-Object-Model-SSOM`
 - Baseline reviewed: `SSOM Core v1.0.0` as published on `main`

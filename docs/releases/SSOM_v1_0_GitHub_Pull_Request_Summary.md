@@ -1,5 +1,7 @@
 # SSOM Core v1.0.0 Release Pull Request
 
+**Self-assessment.** This paper is the maintainer's own record of the release, prepared with automated assistance. Where it says "approved", "audited" or "stable", it reports the maintainer's self-assessment and not an independent audit.
+
 ## Summary
 
 This pull request prepares the approved `SSOM Core v1.0.0` release state for merge into `main`.

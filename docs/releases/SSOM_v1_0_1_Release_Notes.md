@@ -1,9 +1,13 @@
 # SSOM v1.0.1 Release Notes
 
+**Self-assessment.** These notes are the maintainer's own record of the release, prepared with automated assistance. The checks they report are the repository's own. No independent audit was made.
+
 - Date: the date in the heading `## v1.0.1` of `CHANGELOG.md`, which is the one place where the release date is stated
 - Kind: patch release of `SSOM Core v1.0.0`
 
 ## Overview
+
+Standing of the release: SSOM Core v1.0 is the first public release line. It is self-assessed by the maintainer and open for public review, with compatibility rules as RFC-0002 section 9 states them. Stability commitments are to be confirmed after the comment period that `CONTRIBUTING.md` states.
 
 `SSOM Core v1.0.1` corrects the base address of the schema identifiers. It changes no field, rule, vocabulary, fixture, or checklist requirement. A record that is valid under `SSOM Core v1.0.0` is valid under `SSOM Core v1.0.1`.
 
