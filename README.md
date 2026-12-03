@@ -11,7 +11,7 @@ Start here:
 - [SSOM in ten minutes](docs/overview.md): what it is, one worked example with the actual records, and what has and has not been shown
 - [Why SSOM, and how it relates to the standards you already use](docs/why-ssom.md)
 - [How to comment](CONTRIBUTING.md), and the [ten open questions on RFC-0003](docs/rfc-0003-open-questions-for-comment.md)
-- The RFCs: [RFC-0002](RFC-0002-SSOM-Core-Operational-Context-and-Conformance.md), the specification of the release; [RFC-0003](RFC-0003-SSOM-Telemetry-Coverage-and-Extensions.md), the draft open for comment; [RFC-0001](RFC-0001-SSOM.md), the foundation
+- The RFCs: [RFC-0002](RFC-0002-SSOM-Core-Operational-Context-and-Conformance.md), the specification of the release; [RFC-0003](RFC-0003-SSOM-Telemetry-Coverage-and-Extensions.md), the draft open for comment; [RFC-0004](RFC-0004-SSOM-Operating-History-Episodes-and-Class-Templates.md), a first draft of the follow-ups to it; [RFC-0001](RFC-0001-SSOM.md), the foundation
 - [Design decision register](docs/design-decision-register.md): what was decided, why, and what was set aside
 
 Check it yourself:
@@ -166,6 +166,7 @@ The placeholder XSD files under `schemas/` are deprecated, non-normative compati
 - RFC-0001: Draft / Experimental foundation
 - RFC-0002: Accepted / Standards Track for v1.0.0, and unchanged as the specification of v1.0.1
 - RFC-0003: Draft, not part of the standard, open for comment
+- RFC-0004: First draft, not part of the standard. It depends on RFC-0003 and nothing has been built against it
 
 Each published schema is identified by `https://openssom.org/schema/<file>.json`. [.github/workflows/pages.yml](.github/workflows/pages.yml) builds the site that serves each schema at that address, and the build fails if an identifier and an address differ. The earlier base, `https://ssom.dev/schema/`, was a placeholder address that the project never registered and does not control; see the [v1.0.1 release notes](docs/releases/SSOM_v1_0_1_Release_Notes.md).
 
@@ -231,6 +232,8 @@ Each published schema is identified by `https://openssom.org/schema/<file>.json`
 - [RFC-0003-SSOM-Telemetry-Coverage-and-Extensions.md](RFC-0003-SSOM-Telemetry-Coverage-and-Extensions.md) is a draft. It is not part of the standard and changes nothing in SSOM Core v1.0.1.
 - Review and evidence: [docs/reviews/SSOM_RFC_0003_Telemetry_Coverage_And_Standards_Alignment_Review.md](docs/reviews/SSOM_RFC_0003_Telemetry_Coverage_And_Standards_Alignment_Review.md)
 - Draft schemas: [schemas/draft/rfc-0003/](schemas/draft/rfc-0003/README.md). Draft fixtures, harness, and examples: [conformance/draft/rfc-0003/](conformance/draft/rfc-0003/README.md)
+- [RFC-0004-SSOM-Operating-History-Episodes-and-Class-Templates.md](RFC-0004-SSOM-Operating-History-Episodes-and-Class-Templates.md) is a first draft of three follow-ups to RFC-0003: alarms, failures, work and outcomes in an origin-free release; the episode; and class templates. It is not part of the standard and changes nothing in SSOM Core v1.0.1 or in the RFC-0003 draft. Draft schemas: [schemas/draft/rfc-0004/](schemas/draft/rfc-0004/README.md). Draft fixtures and harness: [conformance/draft/rfc-0004/](conformance/draft/rfc-0004/README.md). The comment period stated in CONTRIBUTING.md names the released core and RFC-0003; a comment on RFC-0004 is made in the same way and is read.
+- [docs/opentelemetry-and-ssom.md](docs/opentelemetry-and-ssom.md) is a study paper on where SSOM meets OpenTelemetry. It proposes no field and changes no schema.
 - Design decisions and their rationale: [docs/design-decision-register.md](docs/design-decision-register.md). It states what SSOM is intended to be, indexes the released ADRs, records the decisions behind the draft, which can change through comment, and lists what the design asks of an implementation for integrity, safety, security and performance.
 
 ## Participation
