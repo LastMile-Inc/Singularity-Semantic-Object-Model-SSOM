@@ -24,6 +24,10 @@ Nothing under this heading is part of a release. It changes nothing in SSOM Core
 - Added `docs/opentelemetry-and-ssom.md`, a study paper on where SSOM meets OpenTelemetry: how programs and hosts are described apart from plant assets, where a trace context is carried, and what survives when an Observation is expressed as a metric point and back. It proposes no field.
 - Added a fourth batch to `docs/design-decision-register.md`: DD-58, which records the RFC-0004 draft and replaces the planned items DD-43 to DD-45, and DD-59 to DD-65, seven open points on the RFC-0003 draft.
 
+### Added: Open Points From A First Build Of The Storage Binding (Design Decision Register, Fifth Batch)
+
+- Added part L to `docs/design-decision-register.md`: DD-66 to DD-70, five open points on the RFC-0003 draft from a first build of the storage binding (P5) and of the Signal and Asset records behind it, and a short account, "What a first implementation found", of what running the draft checks against stores written by that build showed. Dated notes are added to DD-33, DD-34, DD-62, DD-63 and DD-65. No schema, fixture or harness changes; the entries record gaps and decide nothing.
+
 ### Changed: Draft Schema Identifiers Follow The Published Base
 
 - The `$id` of each of the 22 draft schemas under `schemas/draft/rfc-0003/jsonschema/` moves from `https://ssom.dev/schema/<file>.json` to `https://openssom.org/schema/<file>.json`, with the published schemas (see v1.0.1). The `$id` line is the only line that changes in each file. A draft schema that replaces a published schema still has the same file name and the same `$id`. `npm run validate:draft` gives the same 151 results.
